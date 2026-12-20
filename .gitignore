@@ -1,0 +1,13 @@
+# Build / local caches
+/build/
+/.gradle/
+/.toolchain/
+hs_err_pid*.log
+javac.*.args
+
+# Large artifacts / native payloads (kept local; > GitHub file size limits)
+/*.jar
+/*.zip
+*.diy
+
+replay_pid*.log

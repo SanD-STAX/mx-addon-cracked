@@ -1,0 +1,25 @@
+{
+  "blend": {
+    "func": "add",
+    "srcrgb": "srcalpha",
+    "dstrgb": "1-srcalpha"
+  },
+  "vertex": "minecraft:godrays",
+  "fragment": "minecraft:godrays",
+  "attributes": [],
+  "samplers": [],
+  "uniforms": [
+    { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "uTime", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "uSunDir", "type": "float", "count": 3, "values": [ 0.0, 0.2, -1.0 ] },
+    { "name": "uBeamStrength", "type": "float", "count": 1, "values": [ 0.35 ] },
+    { "name": "uCloudCoverage", "type": "float", "count": 1, "values": [ 0.55 ] },
+    { "name": "uCloudScale", "type": "float", "count": 1, "values": [ 0.6 ] },
+    { "name": "uZenithColor", "type": "float", "count": 3, "values": [ 0.28, 0.16, 0.38 ] },
+    { "name": "uHorizonColor", "type": "float", "count": 3, "values": [ 1.0, 0.62, 0.25 ] },
+    { "name": "uNadirColor", "type": "float", "count": 3, "values": [ 0.55, 0.25, 0.15 ] },
+    { "name": "uSunColor", "type": "float", "count": 3, "values": [ 1.0, 0.85, 0.5 ] },
+    { "name": "uBeamColor", "type": "float", "count": 3, "values": [ 1.0, 0.85, 0.45 ] }
+  ]
+}

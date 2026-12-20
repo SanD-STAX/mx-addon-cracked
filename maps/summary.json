@@ -1,0 +1,262 @@
+{
+  "sample_jar": {
+    "file": "mx-addon-2.1.4-fix.jar",
+    "bytes": 159113870,
+    "sha256": "abaa8b732f4432ff7b431a9609ab3721e9302a49b41ee09b6c5963f704413e16"
+  },
+  "classes": {
+    "total_classes": 970,
+    "top_level_classes": 870,
+    "classes_with_native_methods": 421,
+    "native_methods_total": 2421,
+    "classes_with_registration": 509,
+    "classes_with_des_pool": 101,
+    "classes_with_native_string_decryptor": 358,
+    "mixins": 107
+  },
+  "case_collisions": {
+    "pairs": 195,
+    "both_referenced": 183,
+    "only_one_referenced": 9,
+    "neither_referenced": 3
+  },
+  "string_pools": {
+    "java_des_classes": 101,
+    "java_des_strings": 523,
+    "des_call_sites": 784,
+    "native_decryptor_classes": 358,
+    "native_call_like_sites": 4452,
+    "native_literal_char_calls": 4396,
+    "native_unique_literal_slots": 4178
+  },
+  "mixins": {
+    "configured_mixin_classes": 71,
+    "configured_accessor_classes": 36,
+    "injector_annotations": 214
+  },
+  "runtime_modules": {
+    "module_keys_in_bindings": 196,
+    "modules_with_language_entries": 187,
+    "module_classes_extending_base": 203,
+    "category_counts": {
+      "Mace": 9,
+      "Misc": 30,
+      "Player": 20,
+      "Exploit": 20,
+      "HUD": 13,
+      "Render": 30,
+      "Movement": 32,
+      "Combat": 33,
+      "Client": 16
+    }
+  },
+  "renaming": {
+    "classes_mapped": 970,
+    "top_level_classes_mapped": 0,
+    "inner_classes_mapped": 970,
+    "old_packages": 51,
+    "new_packages": 29,
+    "named_source_files": 962,
+    "javaparser_parse_ok": 962,
+    "javaparser_parse_fail": 0
+  },
+  "module_renaming": {
+    "module_classes_renamed": 203,
+    "runtime_module_keys": 196,
+    "runtime_keys_covered": 196,
+    "sanitized_names": {
+      "AutoCrystal+": "AutoCrystalPlus"
+    },
+    "duplicate_names": {
+      "Enemy": [
+        "EnemyMisc",
+        "EnemyClient"
+      ],
+      "Friend": [
+        "FriendMisc",
+        "FriendClient"
+      ]
+    },
+    "extra_classes_not_in_runtime_bindings": [
+      "AntiDismount",
+      "Baritone",
+      "EnvironmentTest",
+      "ExplosionFly",
+      "WindChargeBreaker"
+    ],
+    "inner_class_files_renamed": 20
+  },
+  "semantic_names": {
+    "setting_fields_renamed": 2018,
+    "setting_field_files": 174,
+    "enum_classes_renamed": 113,
+    "runtime_trace_classes_renamed": 195,
+    "runtime_trace_methods": 2349,
+    "runtime_trace_edges": 5327,
+    "runtime_trace_fields": 9886,
+    "runtime_trace_role_numbered_traced_remaining": 0,
+    "role_numbered_top_level_remaining": 0,
+    "inner_named_remaining": 0,
+    "short_methods_remaining": 11174,
+    "short_fields_remaining": 4256,
+    "local_varN_remaining": 25392
+  },
+  "native_strings": {
+    "resolved_slots": 4178,
+    "resolved_call_sites": 4396,
+    "resolved_classes": 221,
+    "unique_values": 2821,
+    "empty_values": 21,
+    "remaining_call_sites_in_named_sources": 0
+  },
+  "minecraft_naming": {
+    "intermediary_class_tokens_before": 8401,
+    "intermediary_method_tokens_before": 7905,
+    "intermediary_field_tokens_before": 5197,
+    "remaining_in_named_sources": 0,
+    "mapping_file": "analysis/minecraft_map.json"
+  },
+  "deobfuscation_audit": {
+    "java_files": 962,
+    "native_char_calls": 0,
+    "class_": 0,
+    "method_": 0,
+    "field_": 0,
+    "old_pkg_refs": 0,
+    "unresolved_dynamic": 0,
+    "vf_comments": 0,
+    "local_varN": 25392,
+    "role_numbered_top": 0,
+    "inner_named": 0,
+    "synthetic_filler_inner": 100,
+    "member_methods_total": 13188,
+    "member_methods_short": 11174,
+    "member_fields_total": 12763,
+    "member_fields_short": 4256
+  },
+  "verification_bypass": {
+    "check_fn": "skidonion.ZZovm.a.a()I",
+    "patch_method": "JNI RegisterNatives -> JNA callback returning 1",
+    "jar": "dist/mx-addon-2.1.4-noverify.jar",
+    "bytes": 159102791,
+    "sha256": "556d77f111c53bc368f5b44042fd50db7cb61fd4f658569e341561365aa912ec",
+    "added_classes": [
+      "mx/addon/bypass/VerificationBypass.class",
+      "mx/addon/bypass/JniOverride.class",
+      "mx/addon/bypass/JniOverride$IntCallback.class"
+    ],
+    "modified_entries": [
+      "fabric.mod.json"
+    ],
+    "prelaunch_entrypoint": "mx.addon.bypass.VerificationBypass",
+    "native_library_modified": false
+  },
+  "native_library": {
+    "container_file": "skidonion/ZZovm/PhantomShieldX64.diy",
+    "unpacked_file": "native/PhantomShieldX64.dll",
+    "unpacked_bytes": 118214672,
+    "unpacked_sha256": "b9bd70afc516db63def22166287e6254c02041470f43bcb65b6209965b688d53",
+    "machine": "0x8664",
+    "entry_rva": "0xbb4f058",
+    "entry_va": "0x1bb4f058",
+    "image_base": "0x10000000",
+    "sections": [
+      {
+        "name": "        ",
+        "virtual_address": "0x1000",
+        "virtual_size": "0x266c4f6",
+        "raw_pointer": "0x400",
+        "raw_size": "0xb56c00"
+      },
+      {
+        "name": "        ",
+        "virtual_address": "0x266e000",
+        "virtual_size": "0xda700",
+        "raw_pointer": "0xb57000",
+        "raw_size": "0x47400"
+      },
+      {
+        "name": "        ",
+        "virtual_address": "0x2749000",
+        "virtual_size": "0xa55b0",
+        "raw_pointer": "0xb9e400",
+        "raw_size": "0x23400"
+      },
+      {
+        "name": "        ",
+        "virtual_address": "0x27ef000",
+        "virtual_size": "0x15aec",
+        "raw_pointer": "0xbc1800",
+        "raw_size": "0xe400"
+      },
+      {
+        "name": "        ",
+        "virtual_address": "0x2805000",
+        "virtual_size": "0x10",
+        "raw_pointer": "0xbcfc00",
+        "raw_size": "0x200"
+      },
+      {
+        "name": "        ",
+        "virtual_address": "0x2806000",
+        "virtual_size": "0x11cc",
+        "raw_pointer": "0xbcfe00",
+        "raw_size": "0xa00"
+      },
+      {
+        "name": ".edata",
+        "virtual_address": "0x2808000",
+        "virtual_size": "0x1000",
+        "raw_pointer": "0xbd0800",
+        "raw_size": "0x400"
+      },
+      {
+        "name": ".idata",
+        "virtual_address": "0x2809000",
+        "virtual_size": "0x1000",
+        "raw_pointer": "0xbd0c00",
+        "raw_size": "0x400"
+      },
+      {
+        "name": ".tls",
+        "virtual_address": "0x280a000",
+        "virtual_size": "0x1000",
+        "raw_pointer": "0xbd1000",
+        "raw_size": "0x200"
+      },
+      {
+        "name": ".themida",
+        "virtual_address": "0x280b000",
+        "virtual_size": "0x9344000",
+        "raw_pointer": "0xbd1200",
+        "raw_size": "0x0"
+      },
+      {
+        "name": ".boot",
+        "virtual_address": "0xbb4f000",
+        "virtual_size": "0x64ebe00",
+        "raw_pointer": "0xbd1200",
+        "raw_size": "0x64ebe00"
+      },
+      {
+        "name": ".reloc",
+        "virtual_address": "0x1203b000",
+        "virtual_size": "0x1000",
+        "raw_pointer": "0x70bd000",
+        "raw_size": "0x10"
+      }
+    ]
+  },
+  "native_runtime_dump": {
+    "image_base": "0x10000000",
+    "image_size": 302235648,
+    "jni_onload_rva": "0x25b5a10",
+    "embedded_class_methods": 517,
+    "registered_native_methods": 2398,
+    "direct_methods": 2356,
+    "virtualized_methods": 42,
+    "helper_registrations": 508,
+    "disassembly_files": 413,
+    "disassembly_instructions": 1420823
+  }
+}

@@ -1,0 +1,25 @@
+﻿{
+  "blend": {
+    "func": "add",
+    "srcrgb": "srcalpha",
+    "dstrgb": "1-srcalpha"
+  },
+  "vertex": "minecraft:clouds",
+  "fragment": "minecraft:clouds",
+  "attributes": [],
+  "samplers": [],
+  "uniforms": [
+    { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "camPos", "type": "float", "count": 3, "values": [ 0.0, 0.0, 0.0 ] },
+    { "name": "uTime", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "uWind", "type": "float", "count": 3, "values": [ 1.0, 0.0, 0.5 ] },
+    { "name": "sunDir", "type": "float", "count": 3, "values": [ 0.3, 0.8, 0.4 ] },
+    { "name": "uColorA", "type": "float", "count": 3, "values": [ 1.0, 1.0, 1.0 ] },
+    { "name": "uColorB", "type": "float", "count": 3, "values": [ 0.55, 0.6, 0.7 ] },
+    { "name": "coverage", "type": "float", "count": 1, "values": [ 0.45 ] },
+    { "name": "density", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "cloudAltitude", "type": "float", "count": 1, "values": [ 100.0 ] },
+    { "name": "cloudThickness", "type": "float", "count": 1, "values": [ 40.0 ] }
+  ]
+}

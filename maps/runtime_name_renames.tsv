@@ -1,0 +1,196 @@
+old_simple	new_simple	kind	evidence
+MathHelper02	AnimationTimer	helper	Timer fields/methods d(long), a(), g(EasingFunction); used by MathHelper10/MathHelper05
+MathHelper10	EasingAnimator	helper	wraps MathHelper02 and animates a(double target,long length,EasingFunction)
+MathHelper05	CooldownTimer	helper	cooldown methods d(double)/e(double)/f(int)/g(long)/h(long)
+ColorHelper02	CombatTargetUtils	helper	trace DS()/DR() hotspot; target selection/rotation/placement helpers around Player/Entity/AABB
+ManagerSupport02	ServerTpsManager	helper	measures ClientboundSetTimePacket intervals and exposes TPS (MxAddon.w.IC()/ID())
+ModuleSupport178	HudArrayListEntry	helper	HUD array-list entry: constructor(HUD, Callable info, BooleanSupplier drawn, int color)
+ModuleSupport204	HudModuleListLoader	helper	EventMarker handler populates HUD.sF with ModuleSupport178 entries for modules
+RenderHelper06	TargetRingRenderer	helper	on(PoseStack, Entity, Color) draws animated target ring; called by Aura/AutoCrystal
+PacketEvent04	PacketEvent	event	base class of PacketEvent01/02/03 with Packet field o()
+PacketEvent01	PacketSendEvent	event	ConnectionMixin send HEAD event carrying outbound Packet
+PacketEvent02	PacketSendPostEvent	event	ConnectionMixin send RETURN event carrying Packet
+PacketEvent03	PacketReceiveEvent	event	ConnectionMixin handlePacket HEAD cancellable receive event
+BlockEvent01	BlockBreakProgressEvent	event	BlockPlacementManager fires with pos, block id and destroy progress
+BlockEvent02	BlockStateEvent	event	BlockStateMixin fires with BlockState
+BlockEvent03	BlockPlaceEvent	event	BlockItemMixin fires with clickedPos and placed Block
+BlockEvent04	BlockDestroyEvent	event	MultiPlayerGameModeMixin fires with pos/direction; PacketMine handles
+ClientEvent03	AttackEvent	event	MinecraftMixin doAttack pre/post/new cancellable event
+ClientEvent06	ScreenChangeEvent	event	MinecraftMixin setScreen HEAD cancellable event with Screen
+ClientEvent08	TimerEvent	event	DeltaTrackerTimerMixin beginRenderTick event controlling timer speed
+ClientEvent09	SoundPlayEvent	event	SoundEngineMixin play(SoundInstance) cancellable event
+ClientEvent10	ClientUpdateEvent	event	TaskScheduler fires singleton each client update/tick; many modules handle
+ClientEvent13	WindowResizeEvent	event	MinecraftMixin onResolutionChanged fires with Window
+ClientEvent14	ChatReceiveEvent	event	ClientPacketListenerMixin chat packet event with message
+ClientEvent15	TotemParticleEvent	event	TotemParticleMixin fires with velocity X/Y/Z
+ClientEvent16	ContainerContentEvent	event	ClientPacketListenerMixin onInventory fires with ClientboundContainerSetContentPacket
+ClientEvent17	WorldChangeEvent	event	ClientPacketListenerMixin reconfiguration/game join event; reset managers
+ClientEvent19	BlockEntityRenderEvent	event	BlockEntityRenderDispatcherMixin fires with BlockEntity
+ClientEvent20	ItemUseEvent	event	MultiPlayerGameModeMixin useItem/useItemOn pre/post hand event
+ClientEvent21	ServerConnectEvent	event	ConnectScreenMixin fires with ServerAddress and ServerData
+ClientEvent22	VisGraphEvent	event	VisGraphMixin fired event with no payload
+ClientEvent23	KeyboardInputEvent	event	KeyboardInputMixin tick event before/after sneak handling
+ClientEvent24	PlayerTickEvent	event	LocalPlayerMixin tick HEAD/RETURN event
+ClientEvent25	MinecraftTickEvent	event	MinecraftMixin tick HEAD/TAIL event with EventPhase
+ClientEvent26	BlockAmbientLightEvent	event	BlockBehaviourMixin getAmbientOcclusionLightLevel override event
+ClientEvent27	ParticleAddEvent	event	ParticleEngineMixin addParticle event with Particle
+EntityEvent01	EntityVelocityEvent	event	ClientPacketListenerMixin velocity/explosion hook with x/y/z and explosion flag
+EntityEvent02	EntityTickEvent	event	ClientLevelMixin tickEntity HEAD cancellable event with Entity
+EntityEvent03	FireworkRotationEvent	event	FireworkRocketEntityMixin fires with yaw/pitch
+EntityEvent04	EntityPositionEvent	event	LivingEntityMixin fires with entity, x/y/z, yaw/pitch and lerp flag
+EntityEvent05	EntityRenderEvent	event	EntityRenderDispatcherMixin fires with Entity
+EntityEvent06	EntityAddEvent	event	ClientLevelMixin addEntity HEAD cancellable event with Entity
+EntityEvent07	EntityAddedEvent	event	ClientLevelMixin addEntity TAIL event with Entity
+MovementEvent01	PlayerPositionEvent	event	ClientPacketListenerMixin onPlayerPositionLook fires with x/y/z
+PlayerEvent01	PlayerDeathEvent	event	PlayerStatsManager fires when tracked player becomes dead/dying
+PlayerEvent02	PlayerTravelEvent	event	PlayerMixin travel HEAD/RETURN pre/post event with Player
+PlayerEvent03	PlayerKillEvent	event	PlayerStatsManager fires after kill/death stat increment
+RenderEvent01	GuiRenderEvent	event	GuiMixin fires with GuiGraphics
+RenderEvent02	WorldRenderEvent	event	ModuleManager fires with PoseStack and tickDelta
+MathHelper01	LineSegment	helper	holds start/end Vec3 segment (Q/R, X()/Y())
+MathHelper03	Triple	helper	three Object fields a/b/c
+MathHelper06	Pair	helper	two Object fields a/b
+MathHelper08	MovementPredictor	helper	native movement simulation: ln(Entity...)/lo(Vec3,Entity)/lm(Player,ticks)
+MathHelper09	ExplosionPredictor	helper	native explosion damage/knockback prediction lF(BlockPos,LivingEntity,...)/lG(Vec3,...)
+MathHelper11	InterpolationUtils	helper	smooth interpolation helpers uV(float...)/uW(double...)
+RenderSupport01	MinecraftHolder	helper	marker interface exposing static Minecraft Bh = Minecraft.getInstance()
+RenderSupport02	NamedToggle	helper	name/enabled value object used in RenderSupport03 set
+RenderSupport03	EnemyNameList	helper	named set of enemy player names with add/remove/update and EnemyClient refresh
+RenderSupport04	CameraRotationState	helper	camera yaw/pitch/rotation state fields and accessors
+ManagerSupport01	BlockBreakEntry	helper	BlockPlacementManager entry: BlockPos, entityId, extraBreak, progress timers
+ManagerSupport03	RateCounter	helper	timestamp list counting events in the last 1000ms
+BaritoneCompat05	PathVec3	compat	path position x/y/z with distance/add/sub and Vec3 conversion
+BaritoneCompat06	BaritoneBridge	compat	Baritone facade checking enabled flag HI and delegating to Baritone module
+BaritoneCompat07	PathNodeComparator	compat	Comparator ordering BaritoneCompat08 nodes by cost + f
+BaritoneCompat08	PathNode	compat	path node: location, parent, path, distances and costs
+RenderHelper05	WindowTitleBuilder	render	builds MXTOP window title from version/server info
+ClientEvent01	PlayerTickMovementEvent	event	LocalPlayerMixin tickMovement HEAD fires singleton each movement tick
+ClientEvent02	PlayerRotationEvent	event	LocalPlayerMixin rotation() fires mutable yaw/pitch before movement packet
+ClientEvent04	PlayerSprintEvent	event	EntityMixin/LivingEntityMixin setSprinting HEAD event with sprint boolean
+ClientEvent05	PlayerJumpEvent	event	PlayerMixin jump HEAD/RETURN event with EventPhase
+ClientEvent07	HandSwingEvent	event	MultiPlayerGameModeMixin swing pre/post event carrying InteractionHand
+ClientEvent11	PlayerMoveEvent	event	LocalPlayerMixin move fires x/y/z movement vector
+ClientEvent12	RotationApplyEvent	event	RotationMathManager fires mutable yaw/pitch rotation update
+MovementEvent02	RotationRequestEvent	event	RotationMathManager request carrying yaw/pitch/speed/priority or Vec3 target
+ColorHelper01	BlockStatePos	helper	holds BlockPos + BlockState pair (n()/H() and constructor)
+CompatHelper01	InteractionCallback	compat	implements static Handler with onInteraction(hand,pos) and onAttack()
+CompatHelper03	InteractPacketFilter	compat	static a(Entity)/b(ServerboundInteractPacket) used by ConnectionMixin to cancel interaction packets
+CompatHelper04	NamedBooleanFlag	compat	name + enabled value object with equals/hashCode and accessors
+BaritoneCompat01	BaritonePathfinder	compat	builds ArrayList paths from entities/Vec3/PathVec3 using Baritone path helpers
+BaritoneCompat03	BaritoneGoalController	compat	static goal/path setters sg/sb/sc/sd/sf/se with Vec3 and PathVec3 types
+BaritoneCompat04	AStarPathFinder	compat	A* open/closed path lists, PathNode/PathVec3 expansion and cost update methods
+ManagerSupport04	EntityTracker	manager	tracks EntityAdded/EntityRemove events and computes entity-id prediction sets
+RenderHelper07	CustomBakedModel	render	implements BakedModel with custom quad list and particle sprite
+RenderHelper08	ColorMultiplier	render	static Color a(Color, float multiplier) brightness helper
+RenderHelper09	ImageBlurFilter	render	image convolution/blur kernel and BufferedImage filter methods
+RenderHelper10	PlaceStyleRenderer	render	renders PlaceStyle visuals from Vec3 center, color, radius, speed and time
+RenderHelper11	ColorGradientUtils	render	static color alpha and animated gradient string/value helpers
+RenderHelper12	PlayerChamsRenderer	render	extends PlayerModel and renders player model fill/outline with ColorSetting
+RenderHelper13	TextRenderer	render	static text drawing helpers with GuiGraphics/String/position/color/scale
+RenderHelper14	WorldRenderHelper	render	3D line/box/text rendering helpers around Vec3/AABB/PoseStack
+RenderHelper15	ScreenRect	render	float rectangle with x/y/x1/y1 bounds, contains and getters
+BaritoneCompat02	BaritonePathType	compat	enum with recovered constants Legacy/New and native name lookup
+CompatHelper02	FriendGroupEntry	compat	friend group name/enabled + Set<NamedBooleanFlag>, special 8zx_ handling and FriendClient refresh
+ModuleSupport21	ServerConnectListener	module	@EventSubscribe handler for ServerConnectEvent
+ModuleSupport33	AutoPotTickHandler	module	inner AutoPot this$0; @EventSubscribe MinecraftTickEvent handler
+ModuleSupport55	WaterMarkMode	module	EnumSetting("WaterMark...", ModuleSupport55.xx) in WaterMark
+ModuleSupport60	ZoomRenderListener	module	inner Zoom this$0; @EventSubscribe WorldRenderEvent handler
+ModuleSupport85	ElytraFlyTickHandler	module	inner ElytraFly this$0; @EventSubscribe MinecraftTickEvent handler
+ModuleSupport100	JiaFeiTickHandler	module	inner JiaFei this$0; @EventSubscribe MinecraftTickEvent handler
+ModuleSupport125	SelfTrapTickHandler	module	inner SelfTrap this$0; @EventSubscribe MinecraftTickEvent handler
+ModuleSupport132	WorldRenderListener	module	@EventSubscribe WorldRenderEvent handler
+ModuleSupport151	AutoAnchorRenderListener	module	inner AutoAnchor this$0; @EventSubscribe WorldRenderEvent handler
+ModuleSupport185	ClickGuiHudListener	module	inner ClickGui this$0; @EventSubscribe RenderHudEvent handler
+ModuleSupport71	SkyboxRenderer	module	static renderer used by Skybox module (static final ModuleSupport71 Ui; GL/shader matrix fields)
+RenderHelper04	ElytraRenderHelper	render	JiaFei elytra fallback: returns fake netherite chestplate/armor value when JiaFei active
+ModuleSupport52	NotificationType	module	enum type used by ModuleSupport56 notification constructors
+ModuleSupport56	NotificationEntry	module	notification/ toast data: type,title,text,icon,totalTime,reversed,id; used by DynamicIsland/Module
+ModuleSupport18	FakePlayerEntity	module	extends RemotePlayer; constructed by FakePlayer module with custom GameProfile
+ModuleSupport57	TargetHudBackAnimation	module	TargetHud easeOutBack animation (constants 1.70158/2.70158)
+ModuleSupport58	TargetHudSmoothAnimation	module	TargetHud smooth step/spring interpolation helper
+ModuleSupport63	PopChamsAnimator	module	PopChams helper animating PlayerChamsRenderer from EasingAnimator
+ModuleSupport72	SkyboxMeshBuilder	module	Skybox mesh/vertex-buffer builder used only by Skybox module
+ModuleSupport74	SkyboxShaderRenderer	module	Skybox shader uniform/vertex renderer (ManagedCoreShader/Uniform1f/Uniform3f)
+ModuleSupport75	PlaceRenderEntry	module	PlaceRender entry: BlockPos, cooldown/animation timers, AABB render
+ModuleSupport191	ClientSettingAnimator	module	ClientSetting helper with CooldownTimer/EasingAnimator and banner scroll state
+ModuleSupport26	TimedPosition	module	immutable x/y/z + timestamp record used by module helpers
+ManagerSupport05	DualFontRenderer	manager	ClientFontManager with primary+alternate font constructor (FontManager.g)
+ManagerSupport06	CompositeFontRenderer	manager	ClientFontManager with wrapped resource+alternate fonts (FontManager.d)
+ManagerSupport08	ResourceFontRenderer	manager	ClientFontManager wrapping resource-derived Font (FontManager.f)
+ManagerSupport09	NamedFontRenderer	manager	ClientFontManager wrapping named font/style (FontManager.h)
+MathHelper04	RaycastFactory	helper	BiFunction passed as raycastFactory to NativeMathUtils explosion ray tracing
+MathHelper07	DifficultySwitchMap	helper	synthetic switch map for Level difficulty in NativeMathUtils
+MathHelper12	DirectionSwitchMap	helper	synthetic switch map for Direction in GeometryUtils
+RenderHelper01	DynamicFontTexture	render	wraps FontResource + BufferedImage and binds shader texture
+ModuleSupport04	MaceSequenceTracker	module	MaceGodPlus sequence state with AtomicLong/AtomicInteger and h(sequence,targetId,...)
+ModuleSupport05	MaceSpoofAction	module	MaceSpoof state enum
+ModuleSupport07	VClipMacePhase	module	VClipMace setting enum
+ModuleSupport09	AutoMaceState	module	AutoMace state enum (field cV)
+ModuleSupport10	VoidHammerPhase	module	VoidHammer state enum (field Oy)
+ModuleSupport11	AutoMaceState	module	AutoMace state enum (field df)
+ModuleSupport13	AutoMaceTargetMode	module	AutoMace phase enum (field df transitions)
+ModuleSupport14	CrystalHammerPosition	module	CrystalHammer Vec3+timestamp record
+ModuleSupport111	CombatAssistantState	module	CombatAssistant state enum (field Qs)
+ModuleSupport114	AntiRegearPlusStage	module	AntiRegearPlus state enum (field KP)
+ModuleSupport115	AutoCrystalPlusPlacement	module	AutoCrystalPlus placement: BlockPos, damage, selfDamage, needBasePlace
+ModuleSupport123	AutoSpearDirection	module	AutoSpear mode enum (field LN)
+ModuleSupport149	AutoRegearLalaStage	module	AutoRegearLala state enum (field eR)
+ModuleSupport20	ShulkerViewerEntry	module	ShulkerViewer preview entry: ItemStack, name, CooldownTimer
+ModuleSupport23	AutoWitherStage	module	AutoWither setting enum
+ModuleSupport24	PunctuationMarker	module	Punctuation tracked marker: name, BlockPos, Color, CooldownTimer
+ModuleSupport28	AlienPunctuationMarker	module	AlienPunctuation tracked marker: name, BlockPos, Color, CooldownTimer
+ModuleSupport29	AutoDupeStage	module	AutoDupe setting enum
+ModuleSupport31	FakePlayerPose	module	FakePlayer position/yaw/pitch pose record
+ModuleSupport44	TeleportLogEntry	module	TeleportLogger entry: Vec3 + CooldownTimer
+ModuleSupport48	PingSpoofEntry	module	PingSpoof packet/timer entry
+ModuleSupport54	PotionStatus	module	Potions entry: MobEffectInstance derived fields
+ModuleSupport61	JumpCirclePhase	module	JumpCircle enum type
+ModuleSupport65	LogoutSpotEntry	module	LogoutSpots entry: name, PlayerChamsRenderer, BlockPos, timer
+ModuleSupport67	HoleESPBlockType	module	HoleESP setting enum
+ModuleSupport68	JumpCircleEffect	module	JumpCircle effect: Vec3, JumpCircleType, impact
+ModuleSupport69	SkyboxStarField	module	Skybox star/particle tessellator builder
+ModuleSupport78	CrystalESPEntry	module	CrystalESP entry: EndCrystal + timestamp
+ModuleSupport84	PacketFlyPosition	module	PacketFly Vec3+timestamp position
+ModuleSupport112	TrackedEntityBounds	module	UUID + AABB + timestamp tracked entity record
+ModuleSupport127	PlacementFacePair	module	two Directions + two BlockPos placement face data
+ModuleSupport161	AutoPushPlacement	module	AutoPush placement: place/push directions, base/cursor positions, flag
+ModuleSupport169	TrackedEntityBox	module	entityId + AABB + timestamp tracked entity record
+ModuleSupport176	AutoPushTarget	module	AutoPush target: Direction, BlockPos, timestamp
+ModuleSupport184	EnvironmentTestMode	module	EnvironmentTest setting enum
+ModuleSupport197	IrcPosition	module	x/y/z JsonObject codec + Vec3 conversion
+ModuleSupport199	IrcPlayerData	module	IRC tracked player: name/uuid/worldId/pos/health/timers
+ModuleSupport203	IrcUserData	module	IRC user data: IrcPosition, name, map, state fields
+ModuleSupport30	MinecraftTriviaMap	module	HashMap of Minecraft trivia questions/answers initialized in constructor
+ModuleSupport64	PlacementBlockMode	module	enum None/Air/Normal/Bedrock placement block mode
+ModuleSupport77	MobType	module	84-entry mob registry enum with string ids (pig/cow/zombie/...)
+ModuleSupport83	PacketFlyTypeXZ	module	PacketFlyType enum constant subclass XZ
+ModuleSupport91	PacketFlyTypeUp	module	PacketFlyType enum constant subclass Up
+ModuleSupport94	PacketFlyTypeDown	module	PacketFlyType enum constant subclass Down
+ModuleSupport97	PacketFlyTypeZ	module	PacketFlyType enum constant subclass Z
+ModuleSupport98	PacketFlyTypeSwitch	module	PacketFlyType enum constant subclass Switch
+ModuleSupport103	PacketFlyTypeX	module	PacketFlyType enum constant subclass X
+ModuleSupport107	PearlTrackerResult	module	Vec3 landing + boolean blocked result returned by PearlTracker
+ModuleSupport108	PacketFlyTypePreserve	module	PacketFlyType enum constant subclass Preserve
+ModuleSupport130	WeaponType	module	enum Mace/Axe/Sword weapon type
+ModuleSupport135	AutoSpearPhase	module	AutoSpear phase enum VERTICAL_SYNC/APPROACH/THROUGH
+RenderHelper03	WindowResizeCallback	render	Fabric window-resize callback lambda registered in RenderPipeline05
+ManagerSupport07	ClientSettingStyleSwitchMap	manager	synthetic enum switch map referencing ClientSettingStyle
+ModuleSupport02	AutoMaceSwitchMap	module	synthetic enum switch map nested in AutoMace
+ModuleSupport06	EventTimingSwitchMap	module	switch map for EventTiming used by MaceSpoof
+ModuleSupport39	AutoArmorSwitchMap	module	synthetic enum switch map nested in AutoArmor
+ModuleSupport79	EntityCategorySwitchMap	module	switch map for EntityType.getCategory() used by Shader
+ModuleSupport154	AutoPushSwitchMap	module	synthetic enum switch map nested in AutoPush
+ModuleSupport164	AntiWeakSwitchMap	module	synthetic enum switch map nested in AntiWeak
+ModuleSupport172	AntiPhaseSwitchMap	module	synthetic enum switch map nested in AntiPhase
+ModuleSupport188	FontsStyleItalic	module	FontsStyle enum constant subclass ITALIC
+ModuleSupport194	FontsStylePlain	module	FontsStyle enum constant subclass PLAIN
+ModuleSupport205	FontsStyleBold	module	FontsStyle enum constant subclass BOLD
+ModuleSupport190	ItemStackFilter	module	ItemStack predicate singleton with boolean a(ItemStack) returning false by default
+ModuleSupport15	VoidMaceState	module	VoidMace state enum (ox/ow/oy) switched in module logic
+ModuleSupport73	SkyboxMeshState	module	static float state used by SkyboxMeshBuilder
+ModuleSupport124	CombatAssistantMode	module	internal CombatAssistant mode enum switching Step/Scaffold
+ModuleSupport144	InteractPacketHandler	module	implements ServerboundInteractPacket.Handler with onInteraction/onAttack/action types
+ModuleSupport152	AutoCrystalPlacement	module	AutoCrystal placement: pos/basePos, AutoCrystalTargetInfo, damage
+ModuleSupport165	AutoCrystalTarget	module	AutoCrystal player target + predicted PlayerUtils01 entity
+ModuleSupport174	AutoCrystalTargetInfo	module	AutoCrystal target wrapper: original/predicted LivingEntity, player flag, AutoCrystalTarget
+ClientEvent18	PlayerMoveEndEvent	event	unused payload-free event fired before/after LocalPlayer.move; post-move event

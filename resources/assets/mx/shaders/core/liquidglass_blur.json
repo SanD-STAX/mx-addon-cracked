@@ -1,0 +1,9 @@
+{
+  "vertex": "mx:liquidglass_blur",
+  "fragment": "mx:liquidglass_blur",
+  "attributes": ["Position"],
+  "samplers": [{ "name": "InputSampler" }],
+  "uniforms": [
+    { "name": "TexelStep", "type": "float", "count": 2, "values": [0, 0] }
+  ]
+}

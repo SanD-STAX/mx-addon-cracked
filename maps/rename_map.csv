@@ -1,0 +1,971 @@
+old_fqcn,old_package,new_fqcn,new_package,new_simple_segment,is_inner,role
+a.a.a.a.a.a,a.a.a.a.a,mx.addon.event.Event,mx.addon.event,Event,False,手工语义命名
+a.a.a.a.a.a.A,a.a.a.a.a.a,mx.addon.event.EntityVelocityEvent,mx.addon.event,EntityVelocityEvent,False,事件对象（EntityEvent）
+a.a.a.a.a.a.A$G,a.a.a.a.a.a,mx.addon.event.EntityVelocityEvent.SyntheticFiller,mx.addon.event,EntityVelocityEvent$SyntheticFiller,True,inner class of a.a.a.a.a.a.A
+a.a.a.a.a.a.B,a.a.a.a.a.a,mx.addon.event.PlayerTickMovementEvent,mx.addon.event,PlayerTickMovementEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.C,a.a.a.a.a.a,mx.addon.event.PlayerPositionEvent,mx.addon.event,PlayerPositionEvent,False,事件对象（MovementEvent）
+a.a.a.a.a.a.D,a.a.a.a.a.a,mx.addon.event.PlayerRotationEvent,mx.addon.event,PlayerRotationEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.E,a.a.a.a.a.a,mx.addon.event.AttackEvent,mx.addon.event,AttackEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.F,a.a.a.a.a.a,mx.addon.event.PlayerSprintEvent,mx.addon.event,PlayerSprintEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.G,a.a.a.a.a.a,mx.addon.event.EntityTickEvent,mx.addon.event,EntityTickEvent,False,事件对象（EntityEvent）
+a.a.a.a.a.a.H,a.a.a.a.a.a,mx.addon.event.BlockBreakProgressEvent,mx.addon.event,BlockBreakProgressEvent,False,事件对象（BlockEvent）
+a.a.a.a.a.a.I,a.a.a.a.a.a,mx.addon.event.FireworkRotationEvent,mx.addon.event,FireworkRotationEvent,False,事件对象（EntityEvent）
+a.a.a.a.a.a.J,a.a.a.a.a.a,mx.addon.event.PlayerJumpEvent,mx.addon.event,PlayerJumpEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.K,a.a.a.a.a.a,mx.addon.event.EntityPositionEvent,mx.addon.event,EntityPositionEvent,False,事件对象（EntityEvent）
+a.a.a.a.a.a.L,a.a.a.a.a.a,mx.addon.event.ItemEntityEvent,mx.addon.event,ItemEntityEvent,False,手工语义命名
+a.a.a.a.a.a.M,a.a.a.a.a.a,mx.addon.event.PlayerDeathEvent,mx.addon.event,PlayerDeathEvent,False,事件对象（PlayerEvent）
+a.a.a.a.a.a.M$y,a.a.a.a.a.a,mx.addon.event.PlayerDeathEvent.SyntheticFiller,mx.addon.event,PlayerDeathEvent$SyntheticFiller,True,inner class of a.a.a.a.a.a.M
+a.a.a.a.a.a.N,a.a.a.a.a.a,mx.addon.event.BlockStateEvent,mx.addon.event,BlockStateEvent,False,事件对象（BlockEvent）
+a.a.a.a.a.a.O,a.a.a.a.a.a,mx.addon.event.ScreenChangeEvent,mx.addon.event,ScreenChangeEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.P,a.a.a.a.a.a,mx.addon.event.HandSwingEvent,mx.addon.event,HandSwingEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.P$F,a.a.a.a.a.a,mx.addon.event.HandSwingEvent.SyntheticFiller,mx.addon.event,HandSwingEvent$SyntheticFiller,True,inner class of a.a.a.a.a.a.P
+a.a.a.a.a.a.Q,a.a.a.a.a.a,mx.addon.event.PacketSendEvent,mx.addon.event,PacketSendEvent,False,事件对象（PacketEvent）
+a.a.a.a.a.a.R,a.a.a.a.a.a,mx.addon.event.TimerEvent,mx.addon.event,TimerEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.R$t,a.a.a.a.a.a,mx.addon.event.TimerEvent.SyntheticFiller,mx.addon.event,TimerEvent$SyntheticFiller,True,inner class of a.a.a.a.a.a.R
+a.a.a.a.a.a.S,a.a.a.a.a.a,mx.addon.event.SoundPlayEvent,mx.addon.event,SoundPlayEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.S$K,a.a.a.a.a.a,mx.addon.event.SoundPlayEvent.SyntheticFiller,mx.addon.event,SoundPlayEvent$SyntheticFiller,True,inner class of a.a.a.a.a.a.S
+a.a.a.a.a.a.T,a.a.a.a.a.a,mx.addon.event.GuiRenderEvent,mx.addon.event,GuiRenderEvent,False,事件对象（RenderEvent）
+a.a.a.a.a.a.U,a.a.a.a.a.a,mx.addon.event.ClientUpdateEvent,mx.addon.event,ClientUpdateEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.V,a.a.a.a.a.a,mx.addon.event.PlayerMoveEvent,mx.addon.event,PlayerMoveEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.W,a.a.a.a.a.a,mx.addon.event.RotationApplyEvent,mx.addon.event,RotationApplyEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.X,a.a.a.a.a.a,mx.addon.event.WindowResizeEvent,mx.addon.event,WindowResizeEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.Y,a.a.a.a.a.a,mx.addon.event.ChatReceiveEvent,mx.addon.event,ChatReceiveEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.Z,a.a.a.a.a.a,mx.addon.event.TotemParticleEvent,mx.addon.event,TotemParticleEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.a,a.a.a.a.a.a,mx.addon.event.EventMarker,mx.addon.event,EventMarker,False,手工语义命名
+a.a.a.a.a.a.aa,a.a.a.a.a.a,mx.addon.event.RotationRequestEvent,mx.addon.event,RotationRequestEvent,False,事件对象（MovementEvent）
+a.a.a.a.a.a.aa$T,a.a.a.a.a.a,mx.addon.event.RotationRequestEvent.SyntheticFiller,mx.addon.event,RotationRequestEvent$SyntheticFiller,True,inner class of a.a.a.a.a.a.aa
+a.a.a.a.a.a.ab,a.a.a.a.a.a,mx.addon.event.PacketSendPostEvent,mx.addon.event,PacketSendPostEvent,False,事件对象（PacketEvent）
+a.a.a.a.a.a.ac,a.a.a.a.a.a,mx.addon.event.RenderHudEvent,mx.addon.event,RenderHudEvent,False,手工语义命名
+a.a.a.a.a.a.ad,a.a.a.a.a.a,mx.addon.event.ContainerContentEvent,mx.addon.event,ContainerContentEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.ae,a.a.a.a.a.a,mx.addon.event.WorldChangeEvent,mx.addon.event,WorldChangeEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.b,a.a.a.a.a.a,mx.addon.event.RenderHandEvent,mx.addon.event,RenderHandEvent,False,手工语义命名
+a.a.a.a.a.a.c,a.a.a.a.a.a,mx.addon.event.PacketReceiveEvent,mx.addon.event,PacketReceiveEvent,False,事件对象（PacketEvent）
+a.a.a.a.a.a.d,a.a.a.a.a.a,mx.addon.event.PlayerMoveEndEvent,mx.addon.event,PlayerMoveEndEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.e,a.a.a.a.a.a,mx.addon.event.EntityRenderEvent,mx.addon.event,EntityRenderEvent,False,事件对象（EntityEvent）
+a.a.a.a.a.a.f,a.a.a.a.a.a,mx.addon.event.BlockPlaceEvent,mx.addon.event,BlockPlaceEvent,False,事件对象（BlockEvent）
+a.a.a.a.a.a.g,a.a.a.a.a.a,mx.addon.event.WorldRenderEvent,mx.addon.event,WorldRenderEvent,False,事件对象（RenderEvent）
+a.a.a.a.a.a.g$y,a.a.a.a.a.a,mx.addon.event.WorldRenderEvent.SyntheticFiller,mx.addon.event,WorldRenderEvent$SyntheticFiller,True,inner class of a.a.a.a.a.a.g
+a.a.a.a.a.a.h,a.a.a.a.a.a,mx.addon.event.BlockEntityRenderEvent,mx.addon.event,BlockEntityRenderEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.i,a.a.a.a.a.a,mx.addon.event.ChangeLookDirectionEvent,mx.addon.event,ChangeLookDirectionEvent,False,手工语义命名
+a.a.a.a.a.a.i$i,a.a.a.a.a.a,mx.addon.event.ChangeLookDirectionEvent.SyntheticFiller,mx.addon.event,ChangeLookDirectionEvent$SyntheticFiller,True,inner class of a.a.a.a.a.a.i
+a.a.a.a.a.a.j,a.a.a.a.a.a,mx.addon.event.ItemUseEvent,mx.addon.event,ItemUseEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.k,a.a.a.a.a.a,mx.addon.event.ServerConnectEvent,mx.addon.event,ServerConnectEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.k$a,a.a.a.a.a.a,mx.addon.event.ServerConnectEvent.SyntheticFiller,mx.addon.event,ServerConnectEvent$SyntheticFiller,True,inner class of a.a.a.a.a.a.k
+a.a.a.a.a.a.l,a.a.a.a.a.a,mx.addon.event.PacketEvent,mx.addon.event,PacketEvent,False,事件对象（PacketEvent）
+a.a.a.a.a.a.m,a.a.a.a.a.a,mx.addon.event.VisGraphEvent,mx.addon.event,VisGraphEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.n,a.a.a.a.a.a,mx.addon.event.EntityAddEvent,mx.addon.event,EntityAddEvent,False,事件对象（EntityEvent）
+a.a.a.a.a.a.n$n,a.a.a.a.a.a,mx.addon.event.EntityAddEvent.SyntheticFiller,mx.addon.event,EntityAddEvent$SyntheticFiller,True,inner class of a.a.a.a.a.a.n
+a.a.a.a.a.a.o,a.a.a.a.a.a,mx.addon.event.EntityRemoveEvent,mx.addon.event,EntityRemoveEvent,False,手工语义命名
+a.a.a.a.a.a.p,a.a.a.a.a.a,mx.addon.event.PlayerTravelEvent,mx.addon.event,PlayerTravelEvent,False,事件对象（PlayerEvent）
+a.a.a.a.a.a.q,a.a.a.a.a.a,mx.addon.event.KeyboardInputEvent,mx.addon.event,KeyboardInputEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.r,a.a.a.a.a.a,mx.addon.event.ClientChatMessageEvent,mx.addon.event,ClientChatMessageEvent,False,手工语义命名
+a.a.a.a.a.a.s,a.a.a.a.a.a,mx.addon.event.PlayerTickEvent,mx.addon.event,PlayerTickEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.t,a.a.a.a.a.a,mx.addon.event.PlayerKillEvent,mx.addon.event,PlayerKillEvent,False,事件对象（PlayerEvent）
+a.a.a.a.a.a.u,a.a.a.a.a.a,mx.addon.event.BlockDestroyEvent,mx.addon.event,BlockDestroyEvent,False,事件对象（BlockEvent）
+a.a.a.a.a.a.v,a.a.a.a.a.a,mx.addon.event.MinecraftTickEvent,mx.addon.event,MinecraftTickEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.v$b,a.a.a.a.a.a,mx.addon.event.MinecraftTickEvent.SyntheticFiller,mx.addon.event,MinecraftTickEvent$SyntheticFiller,True,inner class of a.a.a.a.a.a.v
+a.a.a.a.a.a.w,a.a.a.a.a.a,mx.addon.event.ClientTickEvent,mx.addon.event,ClientTickEvent,False,手工语义命名
+a.a.a.a.a.a.x,a.a.a.a.a.a,mx.addon.event.BlockAmbientLightEvent,mx.addon.event,BlockAmbientLightEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.y,a.a.a.a.a.a,mx.addon.event.ParticleAddEvent,mx.addon.event,ParticleAddEvent,False,事件对象（ClientEvent）
+a.a.a.a.a.a.z,a.a.a.a.a.a,mx.addon.event.EntityAddedEvent,mx.addon.event,EntityAddedEvent,False,事件对象（EntityEvent）
+a.a.a.a.a.a.z$v,a.a.a.a.a.a,mx.addon.event.EntityAddedEvent.SyntheticFiller,mx.addon.event,EntityAddedEvent$SyntheticFiller,True,inner class of a.a.a.a.a.a.z
+a.a.a.a.a.b,a.a.a.a.a,mx.addon.event.EventPhase,mx.addon.event,EventPhase,False,手工语义命名
+a.a.a.a.a.b.a,a.a.a.a.a.b,mx.addon.eventbus.Cancellable,mx.addon.eventbus,Cancellable,False,手工语义命名
+a.a.a.a.a.b.b,a.a.a.a.a.b,mx.addon.eventbus.EventSubscribe,mx.addon.eventbus,EventSubscribe,False,手工语义命名
+a.a.a.a.a.b.c,a.a.a.a.a.b,mx.addon.eventbus.Listener,mx.addon.eventbus,Listener,False,手工语义命名
+a.a.a.a.a.b.c$P,a.a.a.a.a.b,mx.addon.eventbus.Listener.SyntheticFiller,mx.addon.eventbus,Listener$SyntheticFiller,True,inner class of a.a.a.a.a.b.c
+a.a.a.a.a.b.d,a.a.a.a.a.b,mx.addon.eventbus.LambdaFactory,mx.addon.eventbus,LambdaFactory,False,手工语义命名
+a.a.a.a.a.b.e,a.a.a.a.a.b,mx.addon.eventbus.ListenerFactoryHolder,mx.addon.eventbus,ListenerFactoryHolder,False,手工语义命名
+a.a.a.a.a.b.f,a.a.a.a.a.b,mx.addon.eventbus.LambdaListener,mx.addon.eventbus,LambdaListener,False,EventBusLookup/EventBusSupport - 提供 privateLookupIn 与 accept 回调，配合事件总线
+a.a.a.a.a.b.g,a.a.a.a.a.b,mx.addon.eventbus.EventPriority,mx.addon.eventbus,EventPriority,False,手工语义命名
+a.a.a.a.a.b.h,a.a.a.a.a.b,mx.addon.eventbus.EventBus,mx.addon.eventbus,EventBus,False,EventBus - 以注解/反射分发事件的发布订阅总线（Pre/Post/事件对象）
+a.a.a.a.a.b.i,a.a.a.a.a.b,mx.addon.eventbus.NoLambdaListenerException,mx.addon.eventbus,NoLambdaListenerException,False,手工语义命名
+a.a.a.a.a.b.j,a.a.a.a.a.b,mx.addon.eventbus.EventBusApi,mx.addon.eventbus,EventBusApi,False,手工语义命名
+a.a.a.a.b.a,a.a.a.a.b,mx.addon.render.MinecraftHolder,mx.addon.render,MinecraftHolder,False,fallback helper in mx.addon.render
+a.a.a.a.b.a.A,a.a.a.a.b.a,mx.addon.math.EasingCurve01,mx.addon.math,EasingCurve01,False,缓动曲线实现
+a.a.a.a.b.a.B,a.a.a.a.b.a,mx.addon.math.EasingCurve02,mx.addon.math,EasingCurve02,False,缓动曲线实现
+a.a.a.a.b.a.C,a.a.a.a.b.a,mx.addon.math.EasingCurve03,mx.addon.math,EasingCurve03,False,缓动曲线实现
+a.a.a.a.b.a.C$N,a.a.a.a.b.a,mx.addon.math.EasingCurve03.SyntheticFiller,mx.addon.math,EasingCurve03$SyntheticFiller,True,inner class of a.a.a.a.b.a.C
+a.a.a.a.b.a.D,a.a.a.a.b.a,mx.addon.math.EasingCurve04,mx.addon.math,EasingCurve04,False,缓动曲线实现
+a.a.a.a.b.a.E,a.a.a.a.b.a,mx.addon.math.EasingCurve05,mx.addon.math,EasingCurve05,False,缓动曲线实现
+a.a.a.a.b.a.F,a.a.a.a.b.a,mx.addon.math.EasingCurve06,mx.addon.math,EasingCurve06,False,缓动曲线实现
+a.a.a.a.b.a.F$go,a.a.a.a.b.a,mx.addon.math.EasingCurve06.SyntheticFiller,mx.addon.math,EasingCurve06$SyntheticFiller,True,inner class of a.a.a.a.b.a.F
+a.a.a.a.b.a.G,a.a.a.a.b.a,mx.addon.math.EasingCurve07,mx.addon.math,EasingCurve07,False,缓动曲线实现
+a.a.a.a.b.a.H,a.a.a.a.b.a,mx.addon.math.LineSegment,mx.addon.math,LineSegment,False,MathHelper helper
+a.a.a.a.b.a.I,a.a.a.a.b.a,mx.addon.math.AnimationTimer,mx.addon.math,AnimationTimer,False,MathHelper helper
+a.a.a.a.b.a.J,a.a.a.a.b.a,mx.addon.math.Triple,mx.addon.math,Triple,False,MathHelper helper
+a.a.a.a.b.a.K,a.a.a.a.b.a,mx.addon.math.RaycastFactory,mx.addon.math,RaycastFactory,False,MathHelper helper
+a.a.a.a.b.a.a,a.a.a.a.b.a,mx.addon.math.GeometryUtils,mx.addon.math,GeometryUtils,False,手工语义命名
+a.a.a.a.b.a.b,a.a.a.a.b.a,mx.addon.math.CooldownTimer,mx.addon.math,CooldownTimer,False,MathHelper helper
+a.a.a.a.b.a.c,a.a.a.a.b.a,mx.addon.math.EasingCurve08,mx.addon.math,EasingCurve08,False,缓动曲线实现
+a.a.a.a.b.a.d,a.a.a.a.b.a,mx.addon.math.EasingCurve09,mx.addon.math,EasingCurve09,False,缓动曲线实现
+a.a.a.a.b.a.e,a.a.a.a.b.a,mx.addon.math.Pair,mx.addon.math,Pair,False,MathHelper helper
+a.a.a.a.b.a.f,a.a.a.a.b.a,mx.addon.math.NativeMathUtils,mx.addon.math,NativeMathUtils,False,手工语义命名
+a.a.a.a.b.a.g,a.a.a.a.b.a,mx.addon.math.EasingCurve10,mx.addon.math,EasingCurve10,False,缓动曲线实现
+a.a.a.a.b.a.h,a.a.a.a.b.a,mx.addon.math.EasingCurve11,mx.addon.math,EasingCurve11,False,缓动曲线实现
+a.a.a.a.b.a.i,a.a.a.a.b.a,mx.addon.math.EasingCurve12,mx.addon.math,EasingCurve12,False,缓动曲线实现
+a.a.a.a.b.a.j,a.a.a.a.b.a,mx.addon.math.DifficultySwitchMap,mx.addon.math,DifficultySwitchMap,False,MathHelper helper
+a.a.a.a.b.a.k,a.a.a.a.b.a,mx.addon.math.MovementPredictor,mx.addon.math,MovementPredictor,False,MathHelper helper
+a.a.a.a.b.a.l,a.a.a.a.b.a,mx.addon.math.EasingCurve13,mx.addon.math,EasingCurve13,False,缓动曲线实现
+a.a.a.a.b.a.m,a.a.a.a.b.a,mx.addon.math.EasingCurve14,mx.addon.math,EasingCurve14,False,缓动曲线实现
+a.a.a.a.b.a.n,a.a.a.a.b.a,mx.addon.math.ExplosionPredictor,mx.addon.math,ExplosionPredictor,False,MathHelper helper
+a.a.a.a.b.a.o,a.a.a.a.b.a,mx.addon.math.EasingAnimator,mx.addon.math,EasingAnimator,False,MathHelper helper
+a.a.a.a.b.a.p,a.a.a.a.b.a,mx.addon.math.EasingCurve15,mx.addon.math,EasingCurve15,False,缓动曲线实现
+a.a.a.a.b.a.q,a.a.a.a.b.a,mx.addon.math.EasingCurve16,mx.addon.math,EasingCurve16,False,缓动曲线实现
+a.a.a.a.b.a.q$K,a.a.a.a.b.a,mx.addon.math.EasingCurve16.SyntheticFiller,mx.addon.math,EasingCurve16$SyntheticFiller,True,inner class of a.a.a.a.b.a.q
+a.a.a.a.b.a.r,a.a.a.a.b.a,mx.addon.math.EasingCurve17,mx.addon.math,EasingCurve17,False,缓动曲线实现
+a.a.a.a.b.a.s,a.a.a.a.b.a,mx.addon.math.EasingCurve18,mx.addon.math,EasingCurve18,False,缓动曲线实现
+a.a.a.a.b.a.t,a.a.a.a.b.a,mx.addon.math.EasingFunction,mx.addon.math,EasingFunction,False,手工语义命名
+a.a.a.a.b.a.u,a.a.a.a.b.a,mx.addon.math.EasingCurve19,mx.addon.math,EasingCurve19,False,缓动曲线实现
+a.a.a.a.b.a.v,a.a.a.a.b.a,mx.addon.math.EasingCurve20,mx.addon.math,EasingCurve20,False,缓动曲线实现
+a.a.a.a.b.a.w,a.a.a.a.b.a,mx.addon.math.InterpolationUtils,mx.addon.math,InterpolationUtils,False,MathHelper helper
+a.a.a.a.b.a.x,a.a.a.a.b.a,mx.addon.math.DirectionSwitchMap,mx.addon.math,DirectionSwitchMap,False,MathHelper helper
+a.a.a.a.b.a.x$B,a.a.a.a.b.a,mx.addon.math.DirectionSwitchMap.SyntheticFillerA,mx.addon.math,DirectionSwitchMap$SyntheticFillerA,True,inner class of a.a.a.a.b.a.x
+a.a.a.a.b.a.x$q,a.a.a.a.b.a,mx.addon.math.DirectionSwitchMap.SyntheticFillerB,mx.addon.math,DirectionSwitchMap$SyntheticFillerB,True,inner class of a.a.a.a.b.a.x
+a.a.a.a.b.a.y,a.a.a.a.b.a,mx.addon.math.EasingCurve21,mx.addon.math,EasingCurve21,False,缓动曲线实现
+a.a.a.a.b.a.z,a.a.a.a.b.a,mx.addon.math.EasingCurve22,mx.addon.math,EasingCurve22,False,缓动曲线实现
+a.a.a.a.b.b.a,a.a.a.a.b.b,mx.addon.render.DynamicFontTexture,mx.addon.render,DynamicFontTexture,False,RenderHelper helper
+a.a.a.a.b.b.a.a,a.a.a.a.b.b.a,mx.addon.render.pipeline.RenderPipeline01,mx.addon.render.pipeline,RenderPipeline01,False,RenderPipeline helper
+a.a.a.a.b.b.a.b,a.a.a.a.b.b.a,mx.addon.render.pipeline.RenderPipeline02,mx.addon.render.pipeline,RenderPipeline02,False,RenderPipeline helper
+a.a.a.a.b.b.a.c,a.a.a.a.b.b.a,mx.addon.render.pipeline.RenderPipeline03,mx.addon.render.pipeline,RenderPipeline03,False,RenderPipeline helper
+a.a.a.a.b.b.a.d,a.a.a.a.b.b.a,mx.addon.render.pipeline.RenderPipeline04,mx.addon.render.pipeline,RenderPipeline04,False,RenderPipeline helper
+a.a.a.a.b.b.a.e,a.a.a.a.b.b.a,mx.addon.render.pipeline.RenderPipeline05,mx.addon.render.pipeline,RenderPipeline05,False,RenderPipeline helper
+a.a.a.a.b.b.a.f,a.a.a.a.b.b.a,mx.addon.render.pipeline.RenderPipeline06,mx.addon.render.pipeline,RenderPipeline06,False,RenderPipeline helper
+a.a.a.a.b.b.b,a.a.a.a.b.b,mx.addon.render.PlaceStyle,mx.addon.render,PlaceStyle,False,RenderHelper helper
+a.a.a.a.b.b.c,a.a.a.a.b.b,mx.addon.render.RenderUtils,mx.addon.render,RenderUtils,False,手工语义命名
+a.a.a.a.b.b.d,a.a.a.a.b.b,mx.addon.render.WindowResizeCallback,mx.addon.render,WindowResizeCallback,False,RenderHelper helper
+a.a.a.a.b.b.e,a.a.a.a.b.b,mx.addon.render.ElytraRenderHelper,mx.addon.render,ElytraRenderHelper,False,RenderHelper helper
+a.a.a.a.b.b.f,a.a.a.a.b.b,mx.addon.render.WindowTitleBuilder,mx.addon.render,WindowTitleBuilder,False,RenderHelper helper
+a.a.a.a.b.b.g,a.a.a.a.b.b,mx.addon.render.TargetRingRenderer,mx.addon.render,TargetRingRenderer,False,RenderHelper helper
+a.a.a.a.b.b.h,a.a.a.a.b.b,mx.addon.render.CustomBakedModel,mx.addon.render,CustomBakedModel,False,RenderHelper helper
+a.a.a.a.b.b.h$K,a.a.a.a.b.b,mx.addon.render.CustomBakedModel.SyntheticFiller,mx.addon.render,CustomBakedModel$SyntheticFiller,True,inner class of a.a.a.a.b.b.h
+a.a.a.a.b.b.i,a.a.a.a.b.b,mx.addon.render.ColorMultiplier,mx.addon.render,ColorMultiplier,False,RenderHelper helper
+a.a.a.a.b.b.j,a.a.a.a.b.b,mx.addon.render.ImageBlurFilter,mx.addon.render,ImageBlurFilter,False,RenderHelper helper
+a.a.a.a.b.b.k,a.a.a.a.b.b,mx.addon.render.PlaceStyleRenderer,mx.addon.render,PlaceStyleRenderer,False,RenderHelper helper
+a.a.a.a.b.b.l,a.a.a.a.b.b,mx.addon.render.ColorGradientUtils,mx.addon.render,ColorGradientUtils,False,RenderHelper helper
+a.a.a.a.b.b.m,a.a.a.a.b.b,mx.addon.render.PlayerChamsRenderer,mx.addon.render,PlayerChamsRenderer,False,RenderHelper helper
+a.a.a.a.b.b.m$G,a.a.a.a.b.b,mx.addon.render.PlayerChamsRenderer.SyntheticFiller,mx.addon.render,PlayerChamsRenderer$SyntheticFiller,True,inner class of a.a.a.a.b.b.m
+a.a.a.a.b.b.n,a.a.a.a.b.b,mx.addon.render.TextRenderer,mx.addon.render,TextRenderer,False,RenderHelper helper
+a.a.a.a.b.b.o,a.a.a.a.b.b,mx.addon.render.WorldRenderHelper,mx.addon.render,WorldRenderHelper,False,RenderHelper helper
+a.a.a.a.b.b.p,a.a.a.a.b.b,mx.addon.render.ScreenRect,mx.addon.render,ScreenRect,False,RenderHelper helper
+a.a.a.a.b.c.a,a.a.a.a.b.c,mx.addon.render.text.TextStyle,mx.addon.render.text,TextStyle,False,手工语义命名
+a.a.a.a.b.c.b,a.a.a.a.b.c,mx.addon.render.text.FontFileLoader,mx.addon.render.text,FontFileLoader,False,手工语义命名
+a.a.a.a.b.c.c,a.a.a.a.b.c,mx.addon.render.text.FontRenderer,mx.addon.render.text,FontRenderer,False,手工语义命名
+a.a.a.a.b.c.d,a.a.a.a.b.c,mx.addon.render.text.TextRenderState,mx.addon.render.text,TextRenderState,False,手工语义命名
+a.a.a.a.b.c.d$E,a.a.a.a.b.c,mx.addon.render.text.TextRenderState.SyntheticFiller,mx.addon.render.text,TextRenderState$SyntheticFiller,True,inner class of a.a.a.a.b.c.d
+a.a.a.a.b.c.e,a.a.a.a.b.c,mx.addon.render.text.FontRegistry,mx.addon.render.text,FontRegistry,False,手工语义命名
+a.a.a.a.b.c.e$mx,a.a.a.a.b.c,mx.addon.render.text.FontRegistry.SyntheticFiller,mx.addon.render.text,FontRegistry$SyntheticFiller,True,inner class of a.a.a.a.b.c.e
+a.a.a.a.b.c.f,a.a.a.a.b.c,mx.addon.render.text.TextWidthMap,mx.addon.render.text,TextWidthMap,False,手工语义命名
+a.a.a.a.b.c.f$L,a.a.a.a.b.c,mx.addon.render.text.TextWidthMap.SyntheticFiller,mx.addon.render.text,TextWidthMap$SyntheticFiller,True,inner class of a.a.a.a.b.c.f
+a.a.a.a.b.c.g,a.a.a.a.b.c,mx.addon.render.text.FontResource,mx.addon.render.text,FontResource,False,手工语义命名
+a.a.a.a.b.c.h,a.a.a.a.b.c,mx.addon.render.text.TextLayout,mx.addon.render.text,TextLayout,False,手工语义命名
+a.a.a.a.b.c.h$g,a.a.a.a.b.c,mx.addon.render.text.TextLayout.SyntheticFiller,mx.addon.render.text,TextLayout$SyntheticFiller,True,inner class of a.a.a.a.b.c.h
+a.a.a.a.b.c.i,a.a.a.a.b.c,mx.addon.render.text.TextMetrics,mx.addon.render.text,TextMetrics,False,手工语义命名
+a.a.a.a.b.d.a,a.a.a.a.b.d,mx.addon.nativebridge.NativeBridge01,mx.addon.nativebridge,NativeBridge01,False,NativeBridge helper
+a.a.a.a.b.d.b,a.a.a.a.b.d,mx.addon.nativebridge.NativeBridge02,mx.addon.nativebridge,NativeBridge02,False,NativeBridge helper
+a.a.a.a.b.d.c,a.a.a.a.b.d,mx.addon.nativebridge.NativeBridge03,mx.addon.nativebridge,NativeBridge03,False,NativeBridge helper
+a.a.a.a.b.d.d,a.a.a.a.b.d,mx.addon.nativebridge.NativeBridge04,mx.addon.nativebridge,NativeBridge04,False,NativeBridge helper
+a.a.a.a.b.d.e,a.a.a.a.b.d,mx.addon.nativebridge.NativeBridge05,mx.addon.nativebridge,NativeBridge05,False,NativeBridge helper
+a.a.a.a.b.d.f,a.a.a.a.b.d,mx.addon.nativebridge.NativeBridge06,mx.addon.nativebridge,NativeBridge06,False,NativeBridge helper
+a.a.a.a.b.e.a,a.a.a.a.b.e,mx.addon.render.NamedToggle,mx.addon.render,NamedToggle,False,RenderSupport helper
+a.a.a.a.b.e.b,a.a.a.a.b.e,mx.addon.render.EnemyNameList,mx.addon.render,EnemyNameList,False,RenderSupport helper
+a.a.a.a.b.f.a,a.a.a.a.b.f,mx.addon.render.CameraRotationState,mx.addon.render,CameraRotationState,False,RenderSupport helper
+a.a.a.a.b.g.a,a.a.a.a.b.g,mx.addon.compat.InteractionCallback,mx.addon.compat,InteractionCallback,False,CompatHelper helper
+a.a.a.a.b.g.b,a.a.a.a.b.g,mx.addon.compat.FriendGroupEntry,mx.addon.compat,FriendGroupEntry,False,CompatHelper helper
+a.a.a.a.b.g.c,a.a.a.a.b.g,mx.addon.compat.InteractPacketFilter,mx.addon.compat,InteractPacketFilter,False,CompatHelper helper
+a.a.a.a.b.g.d,a.a.a.a.b.g,mx.addon.compat.NamedBooleanFlag,mx.addon.compat,NamedBooleanFlag,False,CompatHelper helper
+a.a.a.a.b.h.a,a.a.a.a.b.h,mx.addon.compat.BaritonePathfinder,mx.addon.compat,BaritonePathfinder,False,BaritoneCompat helper
+a.a.a.a.b.h.b,a.a.a.a.b.h,mx.addon.compat.BaritonePathType,mx.addon.compat,BaritonePathType,False,BaritoneCompat helper
+a.a.a.a.b.h.c,a.a.a.a.b.h,mx.addon.compat.BaritoneGoalController,mx.addon.compat,BaritoneGoalController,False,BaritoneCompat helper
+a.a.a.a.b.h.d,a.a.a.a.b.h,mx.addon.compat.AStarPathFinder,mx.addon.compat,AStarPathFinder,False,BaritoneCompat helper
+a.a.a.a.b.h.e,a.a.a.a.b.h,mx.addon.compat.PathVec3,mx.addon.compat,PathVec3,False,BaritoneCompat helper
+a.a.a.a.b.h.e$H,a.a.a.a.b.h,mx.addon.compat.PathVec3.SyntheticFiller,mx.addon.compat,PathVec3$SyntheticFiller,True,inner class of a.a.a.a.b.h.e
+a.a.a.a.b.h.f,a.a.a.a.b.h,mx.addon.compat.BaritoneBridge,mx.addon.compat,BaritoneBridge,False,BaritoneCompat helper
+a.a.a.a.b.h.g,a.a.a.a.b.h,mx.addon.compat.PathNodeComparator,mx.addon.compat,PathNodeComparator,False,BaritoneCompat helper
+a.a.a.a.b.h.g$y,a.a.a.a.b.h,mx.addon.compat.PathNodeComparator.SyntheticFiller,mx.addon.compat,PathNodeComparator$SyntheticFiller,True,inner class of a.a.a.a.b.h.g
+a.a.a.a.b.h.h,a.a.a.a.b.h,mx.addon.compat.PathNode,mx.addon.compat,PathNode,False,BaritoneCompat helper
+a.a.a.a.b.i.a,a.a.a.a.b.i,mx.addon.world.WorldUtils01,mx.addon.world,WorldUtils01,False,WorldUtils helper
+a.a.a.a.b.i.b,a.a.a.a.b.i,mx.addon.world.WorldUtils02,mx.addon.world,WorldUtils02,False,WorldUtils helper
+a.a.a.a.b.i.c,a.a.a.a.b.i,mx.addon.world.WorldUtils03,mx.addon.world,WorldUtils03,False,WorldUtils helper
+a.a.a.a.b.i.d,a.a.a.a.b.i,mx.addon.world.WorldUtils04,mx.addon.world,WorldUtils04,False,WorldUtils helper
+a.a.a.a.b.i.e,a.a.a.a.b.i,mx.addon.world.WorldUtils05,mx.addon.world,WorldUtils05,False,WorldUtils helper
+a.a.a.a.b.i.f,a.a.a.a.b.i,mx.addon.world.WorldUtils06,mx.addon.world,WorldUtils06,False,WorldUtils helper
+a.a.a.a.b.j.a,a.a.a.a.b.j,mx.addon.world.PlayerUtils01,mx.addon.world,PlayerUtils01,False,PlayerUtils helper
+a.a.a.a.b.j.b,a.a.a.a.b.j,mx.addon.world.PlayerUtils02,mx.addon.world,PlayerUtils02,False,PlayerUtils helper
+a.a.a.a.b.k.a,a.a.a.a.b.k,mx.addon.hardware.HardwareIdProvider,mx.addon.hardware,HardwareIdProvider,False,手工语义命名
+a.a.a.a.b.l.a,a.a.a.a.b.l,mx.addon.support.BlockStatePos,mx.addon.support,BlockStatePos,False,ColorHelper helper
+a.a.a.a.b.l.b,a.a.a.a.b.l,mx.addon.support.CombatTargetUtils,mx.addon.support,CombatTargetUtils,False,ColorHelper helper
+a.a.a.a.c.a,a.a.a.a.c,mx.addon.bridge.MixinBridge01,mx.addon.bridge,MixinBridge01,False,MixinBridge helper
+a.a.a.a.c.b,a.a.a.a.c,mx.addon.bridge.MixinBridge02,mx.addon.bridge,MixinBridge02,False,MixinBridge helper
+a.a.a.a.c.c,a.a.a.a.c,mx.addon.bridge.ShaderHookAccess,mx.addon.bridge,ShaderHookAccess,False,手工语义命名
+a.a.a.a.c.d,a.a.a.a.c,mx.addon.bridge.MixinBridge03,mx.addon.bridge,MixinBridge03,False,MixinBridge helper
+a.a.a.a.c.e,a.a.a.a.c,mx.addon.bridge.MixinBridge04,mx.addon.bridge,MixinBridge04,False,MixinBridge helper
+a.a.a.a.c.f,a.a.a.a.c,mx.addon.bridge.RenderBackendMode,mx.addon.bridge,RenderBackendMode,False,手工语义命名
+a.a.a.a.c.g,a.a.a.a.c,mx.addon.bridge.GuiMessageExtension,mx.addon.bridge,GuiMessageExtension,False,手工语义命名
+a.a.a.b.a,a.a.a.b,mx.addon.module.NamedObject,mx.addon.module,NamedObject,False,手工语义命名
+a.a.a.b.a.a,a.a.a.b.a,mx.addon.module.ClientCategory,mx.addon.module,ClientCategory,False,"ClientVersion - 枚举/常量，j() 返回 ""7"""
+a.a.a.b.a.a.a.a,a.a.a.b.a.a.a,mx.addon.module.VoidHammerMode,mx.addon.module,VoidHammerMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.a.b,a.a.a.b.a.a.a,mx.addon.module.AutoMaceSwitchMap,mx.addon.module,AutoMaceSwitchMap,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.a.c,a.a.a.b.a.a.a,mx.addon.module.AutoMace,mx.addon.module,AutoMace,False,Mace 分类模块类（真实模块名: AutoMace）
+a.a.a.b.a.a.a.d,a.a.a.b.a.a.a,mx.addon.module.MaceSpoofMode,mx.addon.module,MaceSpoofMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.a.e,a.a.a.b.a.a.a,mx.addon.module.VoidMace,mx.addon.module,VoidMace,False,Mace 分类模块类（真实模块名: VoidMace）
+a.a.a.b.a.a.a.f,a.a.a.b.a.a.a,mx.addon.module.VClipMace,mx.addon.module,VClipMace,False,Mace 分类模块类（真实模块名: VClipMace）
+a.a.a.b.a.a.a.g,a.a.a.b.a.a.a,mx.addon.module.MaceSpoof,mx.addon.module,MaceSpoof,False,Mace 分类模块类（真实模块名: MaceSpoof）
+a.a.a.b.a.a.a.h,a.a.a.b.a.a.a,mx.addon.module.MaceSequenceTracker,mx.addon.module,MaceSequenceTracker,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.a.i,a.a.a.b.a.a.a,mx.addon.module.CrystalHammer,mx.addon.module,CrystalHammer,False,Mace 分类模块类（真实模块名: CrystalHammer）
+a.a.a.b.a.a.a.i$q,a.a.a.b.a.a.a,mx.addon.module.CrystalHammer.SyntheticFiller,mx.addon.module,CrystalHammer$SyntheticFiller,True,inner class of a.a.a.b.a.a.a.i
+a.a.a.b.a.a.a.j,a.a.a.b.a.a.a,mx.addon.module.MaceSpoofAction,mx.addon.module,MaceSpoofAction,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.a.k,a.a.a.b.a.a.a,mx.addon.module.EventTimingSwitchMap,mx.addon.module,EventTimingSwitchMap,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.a.l,a.a.a.b.a.a.a,mx.addon.module.VClipMacePhase,mx.addon.module,VClipMacePhase,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.a.m,a.a.a.b.a.a.a,mx.addon.module.MaceGodLalaMode,mx.addon.module,MaceGodLalaMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.a.n,a.a.a.b.a.a.a,mx.addon.module.AutoMaceAction,mx.addon.module,AutoMaceAction,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.a.o,a.a.a.b.a.a.a,mx.addon.module.FlightHammer,mx.addon.module,FlightHammer,False,Mace 分类模块类（真实模块名: FlightHammer）
+a.a.a.b.a.a.a.p,a.a.a.b.a.a.a,mx.addon.module.MaceGodPlus,mx.addon.module,MaceGodPlus,False,Mace 分类模块类（真实模块名: MaceGodPlus）
+a.a.a.b.a.a.a.q,a.a.a.b.a.a.a,mx.addon.module.VoidHammerPhase,mx.addon.module,VoidHammerPhase,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.a.r,a.a.a.b.a.a.a,mx.addon.module.AutoMaceState,mx.addon.module,AutoMaceState,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.a.s,a.a.a.b.a.a.a,mx.addon.module.MaceGodLala,mx.addon.module,MaceGodLala,False,Mace 分类模块类（真实模块名: MaceGodLala）
+a.a.a.b.a.a.a.s$i,a.a.a.b.a.a.a,mx.addon.module.MaceGodLala.SyntheticFiller,mx.addon.module,MaceGodLala$SyntheticFiller,True,inner class of a.a.a.b.a.a.a.s
+a.a.a.b.a.a.a.t,a.a.a.b.a.a.a,mx.addon.module.VoidHammer,mx.addon.module,VoidHammer,False,Mace 分类模块类（真实模块名: VoidHammer）
+a.a.a.b.a.a.a.u,a.a.a.b.a.a.a,mx.addon.module.MaceGodPlusMode,mx.addon.module,MaceGodPlusMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.a.v,a.a.a.b.a.a.a,mx.addon.module.AutoMaceTargetMode,mx.addon.module,AutoMaceTargetMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.a.w,a.a.a.b.a.a.a,mx.addon.module.CrystalHammerPosition,mx.addon.module,CrystalHammerPosition,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.a.x,a.a.a.b.a.a.a,mx.addon.module.VoidMaceState,mx.addon.module,VoidMaceState,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.a.y,a.a.a.b.a.a.a,mx.addon.module.AutoMaceMode,mx.addon.module,AutoMaceMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.a.y$A,a.a.a.b.a.a.a,mx.addon.module.AutoMaceMode.SyntheticFiller,mx.addon.module,AutoMaceMode$SyntheticFiller,True,inner class of a.a.a.b.a.a.a.y
+a.a.a.b.a.a.b.A,a.a.a.b.a.a.b,mx.addon.module.ChatPrefix,mx.addon.module,ChatPrefix,False,Misc 分类模块类（真实模块名: ChatPrefix）
+a.a.a.b.a.a.b.B,a.a.a.b.a.a.b,mx.addon.module.Nuker,mx.addon.module,Nuker,False,Misc 分类模块类（真实模块名: Nuker）
+a.a.a.b.a.a.b.B$l,a.a.a.b.a.a.b,mx.addon.module.Nuker.SyntheticFillerA,mx.addon.module,Nuker$SyntheticFillerA,True,inner class of a.a.a.b.a.a.b.B
+a.a.a.b.a.a.b.B$v,a.a.a.b.a.a.b,mx.addon.module.Nuker.SyntheticFillerB,mx.addon.module,Nuker$SyntheticFillerB,True,inner class of a.a.a.b.a.a.b.B
+a.a.a.b.a.a.b.C,a.a.a.b.a.a.b,mx.addon.module.ShulkerViewer,mx.addon.module,ShulkerViewer,False,Misc 分类模块类（真实模块名: ShulkerViewer）
+a.a.a.b.a.a.b.D,a.a.a.b.a.a.b,mx.addon.module.EnemyMisc,mx.addon.module,EnemyMisc,False,"Misc 分类模块类（真实模块名: Enemy）；duplicate module name ""Enemy"" disambiguated by category Misc"
+a.a.a.b.a.a.b.E,a.a.a.b.a.a.b,mx.addon.module.AutoSign,mx.addon.module,AutoSign,False,Misc 分类模块类（真实模块名: AutoSign）
+a.a.a.b.a.a.b.F,a.a.a.b.a.a.b,mx.addon.module.ChatAppend,mx.addon.module,ChatAppend,False,Misc 分类模块类（真实模块名: ChatAppend）
+a.a.a.b.a.a.b.G,a.a.a.b.a.a.b,mx.addon.module.WindChargeBreaker,mx.addon.module,WindChargeBreaker,False,Misc 分类模块类（真实模块名: WindChargeBreaker）
+a.a.a.b.a.a.b.G$a,a.a.a.b.a.a.b,mx.addon.module.WindChargeBreaker.SyntheticFiller,mx.addon.module,WindChargeBreaker$SyntheticFiller,True,inner class of a.a.a.b.a.a.b.G
+a.a.a.b.a.a.b.H,a.a.a.b.a.a.b,mx.addon.module.BedCrafter,mx.addon.module,BedCrafter,False,Misc 分类模块类（真实模块名: BedCrafter）
+a.a.a.b.a.a.b.I,a.a.a.b.a.a.b,mx.addon.module.NoTerrainScreen,mx.addon.module,NoTerrainScreen,False,Misc 分类模块类（真实模块名: NoTerrainScreen）
+a.a.a.b.a.a.b.J,a.a.a.b.a.a.b,mx.addon.module.Punctuation,mx.addon.module,Punctuation,False,Misc 分类模块类（真实模块名: Punctuation）
+a.a.a.b.a.a.b.K,a.a.a.b.a.a.b,mx.addon.module.AutoPearlBot,mx.addon.module,AutoPearlBot,False,Misc 分类模块类（真实模块名: AutoPearlBot）
+a.a.a.b.a.a.b.L,a.a.a.b.a.a.b,mx.addon.module.PacketLoggerMode,mx.addon.module,PacketLoggerMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.b.M,a.a.a.b.a.a.b,mx.addon.module.AlienPunctuation,mx.addon.module,AlienPunctuation,False,Misc 分类模块类（真实模块名: AlienPunctuation）
+a.a.a.b.a.a.b.N,a.a.a.b.a.a.b,mx.addon.module.ExtraTab,mx.addon.module,ExtraTab,False,Misc 分类模块类（真实模块名: ExtraTab）
+a.a.a.b.a.a.b.O,a.a.a.b.a.a.b,mx.addon.module.NoSound,mx.addon.module,NoSound,False,Misc 分类模块类（真实模块名: NoSound）
+a.a.a.b.a.a.b.P,a.a.a.b.a.a.b,mx.addon.module.FakePlayerEntity,mx.addon.module,FakePlayerEntity,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.b.Q,a.a.a.b.a.a.b,mx.addon.module.EnemyAlertSound,mx.addon.module,EnemyAlertSound,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.b.R,a.a.a.b.a.a.b,mx.addon.module.AutoReconnect,mx.addon.module,AutoReconnect,False,Misc 分类模块类（真实模块名: AutoReconnect）
+a.a.a.b.a.a.b.S,a.a.a.b.a.a.b,mx.addon.module.ShulkerViewerEntry,mx.addon.module,ShulkerViewerEntry,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.b.a,a.a.a.b.a.a.b,mx.addon.module.ServerConnectListener,mx.addon.module,ServerConnectListener,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.b.b,a.a.a.b.a.a.b,mx.addon.module.AutoEZType,mx.addon.module,AutoEZType,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.b.c,a.a.a.b.a.a.b,mx.addon.module.FriendMisc,mx.addon.module,FriendMisc,False,"Misc 分类模块类（真实模块名: Friend）；duplicate module name ""Friend"" disambiguated by category Misc"
+a.a.a.b.a.a.b.d,a.a.a.b.a.a.b,mx.addon.module.PacketLogger,mx.addon.module,PacketLogger,False,Misc 分类模块类（真实模块名: PacketLogger）
+a.a.a.b.a.a.b.e,a.a.a.b.a.a.b,mx.addon.module.Tips,mx.addon.module,Tips,False,Misc 分类模块类（真实模块名: Tips）
+a.a.a.b.a.a.b.f,a.a.a.b.a.a.b,mx.addon.module.AutoWitherStage,mx.addon.module,AutoWitherStage,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.b.g,a.a.a.b.a.a.b,mx.addon.module.PunctuationMarker,mx.addon.module,PunctuationMarker,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.b.h,a.a.a.b.a.a.b,mx.addon.module.DeathVideo,mx.addon.module,DeathVideo,False,Misc 分类模块类（真实模块名: DeathVideo）
+a.a.a.b.a.a.b.i,a.a.a.b.a.a.b,mx.addon.module.AutoKit,mx.addon.module,AutoKit,False,Misc 分类模块类（真实模块名: AutoKit）
+a.a.a.b.a.a.b.j,a.a.a.b.a.a.b,mx.addon.module.KillEffectMode,mx.addon.module,KillEffectMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.b.k,a.a.a.b.a.a.b,mx.addon.module.TimedPosition,mx.addon.module,TimedPosition,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.b.l,a.a.a.b.a.a.b,mx.addon.module.AutoDupe,mx.addon.module,AutoDupe,False,Misc 分类模块类（真实模块名: AutoDupe）
+a.a.a.b.a.a.b.m,a.a.a.b.a.a.b,mx.addon.module.KillEffect,mx.addon.module,KillEffect,False,Misc 分类模块类（真实模块名: KillEffect）
+a.a.a.b.a.a.b.n,a.a.a.b.a.a.b,mx.addon.module.FakePlayer,mx.addon.module,FakePlayer,False,Misc 分类模块类（真实模块名: FakePlayer）
+a.a.a.b.a.a.b.o,a.a.a.b.a.a.b,mx.addon.module.AutoLog,mx.addon.module,AutoLog,False,Misc 分类模块类（真实模块名: AutoLog）
+a.a.a.b.a.a.b.p,a.a.a.b.a.a.b,mx.addon.module.AutoLogMode,mx.addon.module,AutoLogMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.b.q,a.a.a.b.a.a.b,mx.addon.module.EnemyAlert,mx.addon.module,EnemyAlert,False,Misc 分类模块类（真实模块名: EnemyAlert）
+a.a.a.b.a.a.b.r,a.a.a.b.a.a.b,mx.addon.module.AutoWither,mx.addon.module,AutoWither,False,Misc 分类模块类（真实模块名: AutoWither）
+a.a.a.b.a.a.b.s,a.a.a.b.a.a.b,mx.addon.module.Spammer,mx.addon.module,Spammer,False,Misc 分类模块类（真实模块名: Spammer）
+a.a.a.b.a.a.b.t,a.a.a.b.a.a.b,mx.addon.module.AlienPunctuationMarker,mx.addon.module,AlienPunctuationMarker,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.b.u,a.a.a.b.a.a.b,mx.addon.module.AutoDupeStage,mx.addon.module,AutoDupeStage,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.b.u$sl,a.a.a.b.a.a.b,mx.addon.module.AutoDupeMode.SyntheticFillerA,mx.addon.module,AutoDupeMode$SyntheticFillerA,True,inner class of a.a.a.b.a.a.b.u
+a.a.a.b.a.a.b.u$w,a.a.a.b.a.a.b,mx.addon.module.AutoDupeMode.SyntheticFillerB,mx.addon.module,AutoDupeMode$SyntheticFillerB,True,inner class of a.a.a.b.a.a.b.u
+a.a.a.b.a.a.b.v,a.a.a.b.a.a.b,mx.addon.module.AntiDismount,mx.addon.module,AntiDismount,False,Misc 分类模块类（真实模块名: AntiDismount）
+a.a.a.b.a.a.b.w,a.a.a.b.a.a.b,mx.addon.module.AutoEZ,mx.addon.module,AutoEZ,False,Misc 分类模块类（真实模块名: AutoEZ）
+a.a.a.b.a.a.b.x,a.a.a.b.a.a.b,mx.addon.module.MinecraftTriviaMap,mx.addon.module,MinecraftTriviaMap,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.b.y,a.a.a.b.a.a.b,mx.addon.module.FakePlayerPose,mx.addon.module,FakePlayerPose,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.b.z,a.a.a.b.a.a.b,mx.addon.module.LavaFiller,mx.addon.module,LavaFiller,False,Misc 分类模块类（真实模块名: LavaFiller）
+a.a.a.b.a.a.c.A,a.a.a.b.a.a.c,mx.addon.module.AutoTool,mx.addon.module,AutoTool,False,Player 分类模块类（真实模块名: AutoTool）
+a.a.a.b.a.a.c.B,a.a.a.b.a.a.c,mx.addon.module.XCarryMode,mx.addon.module,XCarryMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.c.B$g,a.a.a.b.a.a.c,mx.addon.module.XCarryMode.SyntheticFiller,mx.addon.module,XCarryMode$SyntheticFiller,True,inner class of a.a.a.b.a.a.c.B
+a.a.a.b.a.a.c.C,a.a.a.b.a.a.c,mx.addon.module.AutoPotTickHandler,mx.addon.module,AutoPotTickHandler,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.c.D,a.a.a.b.a.a.c,mx.addon.module.FreeLook,mx.addon.module,FreeLook,False,Player 分类模块类（真实模块名: FreeLook）
+a.a.a.b.a.a.c.a,a.a.a.b.a.a.c,mx.addon.module.ReplenishMode,mx.addon.module,ReplenishMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.c.b,a.a.a.b.a.a.c,mx.addon.module.Freecam,mx.addon.module,Freecam,False,Player 分类模块类（真实模块名: Freecam）
+a.a.a.b.a.a.c.c,a.a.a.b.a.a.c,mx.addon.module.PacketMineAnimation,mx.addon.module,PacketMineAnimation,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.c.d,a.a.a.b.a.a.c,mx.addon.module.AntiEffects,mx.addon.module,AntiEffects,False,Player 分类模块类（真实模块名: AntiEffects）
+a.a.a.b.a.a.c.e,a.a.a.b.a.a.c,mx.addon.module.AutoPot,mx.addon.module,AutoPot,False,Player 分类模块类（真实模块名: AutoPot）
+a.a.a.b.a.a.c.f,a.a.a.b.a.a.c,mx.addon.module.Sorter,mx.addon.module,Sorter,False,Player 分类模块类（真实模块名: Sorter）
+a.a.a.b.a.a.c.f$he,a.a.a.b.a.a.c,mx.addon.module.Sorter.SyntheticFiller,mx.addon.module,Sorter$SyntheticFiller,True,inner class of a.a.a.b.a.a.c.f
+a.a.a.b.a.a.c.g,a.a.a.b.a.a.c,mx.addon.module.InteractTweaks,mx.addon.module,InteractTweaks,False,Player 分类模块类（真实模块名: InteractTweaks）
+a.a.a.b.a.a.c.h,a.a.a.b.a.a.c,mx.addon.module.Yaw,mx.addon.module,Yaw,False,Player 分类模块类（真实模块名: Yaw）
+a.a.a.b.a.a.c.i,a.a.a.b.a.a.c,mx.addon.module.MaceDodge,mx.addon.module,MaceDodge,False,Player 分类模块类（真实模块名: MaceDodge）
+a.a.a.b.a.a.c.j,a.a.a.b.a.a.c,mx.addon.module.HotbarSwap,mx.addon.module,HotbarSwap,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.c.k,a.a.a.b.a.a.c,mx.addon.module.ClientsideSpear,mx.addon.module,ClientsideSpear,False,Player 分类模块类（真实模块名: ClientsideSpear）
+a.a.a.b.a.a.c.l,a.a.a.b.a.a.c,mx.addon.module.Timer,mx.addon.module,Timer,False,Player 分类模块类（真实模块名: Timer）
+a.a.a.b.a.a.c.m,a.a.a.b.a.a.c,mx.addon.module.PacketMine,mx.addon.module,PacketMine,False,Player 分类模块类（真实模块名: PacketMine）
+a.a.a.b.a.a.c.m$r,a.a.a.b.a.a.c,mx.addon.module.PacketMine.SyntheticFiller,mx.addon.module,PacketMine$SyntheticFiller,True,inner class of a.a.a.b.a.a.c.m
+a.a.a.b.a.a.c.n,a.a.a.b.a.a.c,mx.addon.module.NoFall,mx.addon.module,NoFall,False,Player 分类模块类（真实模块名: NoFall）
+a.a.a.b.a.a.c.o,a.a.a.b.a.a.c,mx.addon.module.WindChargeSelf,mx.addon.module,WindChargeSelf,False,Player 分类模块类（真实模块名: WindChargeSelf）
+a.a.a.b.a.a.c.p,a.a.a.b.a.a.c,mx.addon.module.AutoArmorArmorPart,mx.addon.module,AutoArmorArmorPart,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.c.q,a.a.a.b.a.a.c,mx.addon.module.NoFallMode,mx.addon.module,NoFallMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.c.q$c,a.a.a.b.a.a.c,mx.addon.module.NoFallMode.SyntheticFiller,mx.addon.module,NoFallMode$SyntheticFiller,True,inner class of a.a.a.b.a.a.c.q
+a.a.a.b.a.a.c.r,a.a.a.b.a.a.c,mx.addon.module.AutoArmorSwitchMap,mx.addon.module,AutoArmorSwitchMap,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.c.r$i,a.a.a.b.a.a.c,mx.addon.module.AutoArmorSwitchMap.SyntheticFiller,mx.addon.module,AutoArmorSwitchMap$SyntheticFiller,True,inner class of a.a.a.b.a.a.c.r
+a.a.a.b.a.a.c.s,a.a.a.b.a.a.c,mx.addon.module.PacketMinePage,mx.addon.module,PacketMinePage,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.c.t,a.a.a.b.a.a.c,mx.addon.module.AirPlace,mx.addon.module,AirPlace,False,Player 分类模块类（真实模块名: AirPlace）
+a.a.a.b.a.a.c.u,a.a.a.b.a.a.c,mx.addon.module.AutoPearl,mx.addon.module,AutoPearl,False,Player 分类模块类（真实模块名: AutoPearl）
+a.a.a.b.a.a.c.v,a.a.a.b.a.a.c,mx.addon.module.Replenish,mx.addon.module,Replenish,False,Player 分类模块类（真实模块名: Replenish）
+a.a.a.b.a.a.c.w,a.a.a.b.a.a.c,mx.addon.module.AutoArmor,mx.addon.module,AutoArmor,False,Player 分类模块类（真实模块名: AutoArmor）
+a.a.a.b.a.a.c.x,a.a.a.b.a.a.c,mx.addon.module.InventorySwap,mx.addon.module,InventorySwap,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.c.x$a,a.a.a.b.a.a.c,mx.addon.module.InventorySwap.SyntheticFiller,mx.addon.module,InventorySwap$SyntheticFiller,True,inner class of a.a.a.b.a.a.c.x
+a.a.a.b.a.a.c.y,a.a.a.b.a.a.c,mx.addon.module.LowHealthTP,mx.addon.module,LowHealthTP,False,Player 分类模块类（真实模块名: LowHealthTP）
+a.a.a.b.a.a.c.z,a.a.a.b.a.a.c,mx.addon.module.PacketEat,mx.addon.module,PacketEat,False,Player 分类模块类（真实模块名: PacketEat）
+a.a.a.b.a.a.d.A,a.a.a.b.a.a.d,mx.addon.module.ServerLagger,mx.addon.module,ServerLagger,False,Exploit 分类模块类（真实模块名: ServerLagger）
+a.a.a.b.a.a.d.B,a.a.a.b.a.a.d,mx.addon.module.PingSpoof,mx.addon.module,PingSpoof,False,Exploit 分类模块类（真实模块名: PingSpoof）
+a.a.a.b.a.a.d.C,a.a.a.b.a.a.d,mx.addon.module.DetectMode,mx.addon.module,DetectMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.d.a,a.a.a.b.a.a.d,mx.addon.module.NoResourcePack,mx.addon.module,NoResourcePack,False,Exploit 分类模块类（真实模块名: NoResourcePack）
+a.a.a.b.a.a.d.a$X,a.a.a.b.a.a.d,mx.addon.module.NoResourcePack.SyntheticFiller,mx.addon.module,NoResourcePack$SyntheticFiller,True,inner class of a.a.a.b.a.a.d.a
+a.a.a.b.a.a.d.b,a.a.a.b.a.a.d,mx.addon.module.ClipMode,mx.addon.module,ClipMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.d.c,a.a.a.b.a.a.d,mx.addon.module.MegaTP,mx.addon.module,MegaTP,False,Exploit 分类模块类（真实模块名: MegaTP）
+a.a.a.b.a.a.d.d,a.a.a.b.a.a.d,mx.addon.module.AntiHunger,mx.addon.module,AntiHunger,False,Exploit 分类模块类（真实模块名: AntiHunger）
+a.a.a.b.a.a.d.e,a.a.a.b.a.a.d,mx.addon.module.BedrockPhase,mx.addon.module,BedrockPhase,False,Exploit 分类模块类（真实模块名: BedrockPhase）
+a.a.a.b.a.a.d.f,a.a.a.b.a.a.d,mx.addon.module.TeleportLogEntry,mx.addon.module,TeleportLogEntry,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.d.g,a.a.a.b.a.a.d,mx.addon.module.InfiniteTrident,mx.addon.module,InfiniteTrident,False,Exploit 分类模块类（真实模块名: InfiniteTrident）
+a.a.a.b.a.a.d.h,a.a.a.b.a.a.d,mx.addon.module.PacketControl,mx.addon.module,PacketControl,False,Exploit 分类模块类（真实模块名: PacketControl）
+a.a.a.b.a.a.d.i,a.a.a.b.a.a.d,mx.addon.module.PhaseMode,mx.addon.module,PhaseMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.d.j,a.a.a.b.a.a.d,mx.addon.module.SkinFlickerMode,mx.addon.module,SkinFlickerMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.d.k,a.a.a.b.a.a.d,mx.addon.module.SkinFlicker,mx.addon.module,SkinFlicker,False,Exploit 分类模块类（真实模块名: SkinFlicker）
+a.a.a.b.a.a.d.l,a.a.a.b.a.a.d,mx.addon.module.ChorusControl,mx.addon.module,ChorusControl,False,Exploit 分类模块类（真实模块名: ChorusControl）
+a.a.a.b.a.a.d.m,a.a.a.b.a.a.d,mx.addon.module.Clip,mx.addon.module,Clip,False,Exploit 分类模块类（真实模块名: Clip）
+a.a.a.b.a.a.d.n,a.a.a.b.a.a.d,mx.addon.module.RocketExtend,mx.addon.module,RocketExtend,False,Exploit 分类模块类（真实模块名: RocketExtend）
+a.a.a.b.a.a.d.o,a.a.a.b.a.a.d,mx.addon.module.AntiPacket,mx.addon.module,AntiPacket,False,Exploit 分类模块类（真实模块名: AntiPacket）
+a.a.a.b.a.a.d.p,a.a.a.b.a.a.d,mx.addon.module.ChunkESP,mx.addon.module,ChunkESP,False,Exploit 分类模块类（真实模块名: ChunkESP）
+a.a.a.b.a.a.d.q,a.a.a.b.a.a.d,mx.addon.module.BowBombExploit,mx.addon.module,BowBombExploit,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.d.r,a.a.a.b.a.a.d,mx.addon.module.Blink,mx.addon.module,Blink,False,Exploit 分类模块类（真实模块名: Blink）
+a.a.a.b.a.a.d.s,a.a.a.b.a.a.d,mx.addon.module.BowBomb,mx.addon.module,BowBomb,False,Exploit 分类模块类（真实模块名: BowBomb）
+a.a.a.b.a.a.d.t,a.a.a.b.a.a.d,mx.addon.module.PingSpoofEntry,mx.addon.module,PingSpoofEntry,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.d.t$h,a.a.a.b.a.a.d,mx.addon.module.PingSpoofEntry.SyntheticFiller,mx.addon.module,PingSpoofEntry$SyntheticFiller,True,inner class of a.a.a.b.a.a.d.t
+a.a.a.b.a.a.d.u,a.a.a.b.a.a.d,mx.addon.module.TeleportLogger,mx.addon.module,TeleportLogger,False,Exploit 分类模块类（真实模块名: TeleportLogger）
+a.a.a.b.a.a.d.v,a.a.a.b.a.a.d,mx.addon.module.XCarry,mx.addon.module,XCarry,False,Exploit 分类模块类（真实模块名: XCarry）
+a.a.a.b.a.a.d.w,a.a.a.b.a.a.d,mx.addon.module.MegaTPMode,mx.addon.module,MegaTPMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.d.x,a.a.a.b.a.a.d,mx.addon.module.CrossbowSpam,mx.addon.module,CrossbowSpam,False,Exploit 分类模块类（真实模块名: CrossbowSpam）
+a.a.a.b.a.a.d.y,a.a.a.b.a.a.d,mx.addon.module.ServerLaggerMode,mx.addon.module,ServerLaggerMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.d.z,a.a.a.b.a.a.d,mx.addon.module.Phase,mx.addon.module,Phase,False,Exploit 分类模块类（真实模块名: Phase）
+a.a.a.b.a.a.e.a,a.a.a.b.a.a.e,mx.addon.module.LeftHandMode,mx.addon.module,LeftHandMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.e.a$f,a.a.a.b.a.a.e,mx.addon.module.LeftHandMode.SyntheticFiller,mx.addon.module,LeftHandMode$SyntheticFiller,True,inner class of a.a.a.b.a.a.e.a
+a.a.a.b.a.a.e.b,a.a.a.b.a.a.e,mx.addon.module.WaterMark,mx.addon.module,WaterMark,False,HUD 分类模块类（真实模块名: WaterMark）
+a.a.a.b.a.a.e.c,a.a.a.b.a.a.e,mx.addon.module.Potions,mx.addon.module,Potions,False,HUD 分类模块类（真实模块名: Potions）
+a.a.a.b.a.a.e.d,a.a.a.b.a.a.e,mx.addon.module.Hotbar,mx.addon.module,Hotbar,False,HUD 分类模块类（真实模块名: Hotbar）
+a.a.a.b.a.a.e.e,a.a.a.b.a.a.e,mx.addon.module.NotificationType,mx.addon.module,NotificationType,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.e.f,a.a.a.b.a.a.e,mx.addon.module.Armor,mx.addon.module,Armor,False,HUD 分类模块类（真实模块名: Armor）
+a.a.a.b.a.a.e.g,a.a.a.b.a.a.e,mx.addon.module.Totem,mx.addon.module,Totem,False,HUD 分类模块类（真实模块名: Totem）
+a.a.a.b.a.a.e.h,a.a.a.b.a.a.e,mx.addon.module.Turtle,mx.addon.module,Turtle,False,HUD 分类模块类（真实模块名: Turtle）
+a.a.a.b.a.a.e.i,a.a.a.b.a.a.e,mx.addon.module.InventoryViewer,mx.addon.module,InventoryViewer,False,HUD 分类模块类（真实模块名: InventoryViewer）
+a.a.a.b.a.a.e.j,a.a.a.b.a.a.e,mx.addon.module.PlayerInfo,mx.addon.module,PlayerInfo,False,HUD 分类模块类（真实模块名: PlayerInfo）
+a.a.a.b.a.a.e.k,a.a.a.b.a.a.e,mx.addon.module.DynamicIsland,mx.addon.module,DynamicIsland,False,HUD 分类模块类（真实模块名: DynamicIsland）
+a.a.a.b.a.a.e.l,a.a.a.b.a.a.e,mx.addon.module.TargetHudStyle,mx.addon.module,TargetHudStyle,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.e.m,a.a.a.b.a.a.e,mx.addon.module.TargetHud,mx.addon.module,TargetHud,False,HUD 分类模块类（真实模块名: TargetHud）
+a.a.a.b.a.a.e.n,a.a.a.b.a.a.e,mx.addon.module.PotionStatus,mx.addon.module,PotionStatus,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.e.n$v,a.a.a.b.a.a.e,mx.addon.module.PotionStatus.SyntheticFiller,mx.addon.module,PotionStatus$SyntheticFiller,True,inner class of a.a.a.b.a.a.e.n
+a.a.a.b.a.a.e.o,a.a.a.b.a.a.e,mx.addon.module.WaterMarkMode,mx.addon.module,WaterMarkMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.e.p,a.a.a.b.a.a.e,mx.addon.module.NotificationEntry,mx.addon.module,NotificationEntry,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.e.q,a.a.a.b.a.a.e,mx.addon.module.TargetHudBackAnimation,mx.addon.module,TargetHudBackAnimation,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.e.r,a.a.a.b.a.a.e,mx.addon.module.InGameHud,mx.addon.module,InGameHud,False,HUD 分类模块类（真实模块名: InGameHud）
+a.a.a.b.a.a.e.s,a.a.a.b.a.a.e,mx.addon.module.Radar,mx.addon.module,Radar,False,HUD 分类模块类（真实模块名: Radar）
+a.a.a.b.a.a.e.t,a.a.a.b.a.a.e,mx.addon.module.PlayerDoll,mx.addon.module,PlayerDoll,False,HUD 分类模块类（真实模块名: PlayerDoll）
+a.a.a.b.a.a.e.u,a.a.a.b.a.a.e,mx.addon.module.TargetHudSmoothAnimation,mx.addon.module,TargetHudSmoothAnimation,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.A,a.a.a.b.a.a.f,mx.addon.module.NoRender,mx.addon.module,NoRender,False,Render 分类模块类（真实模块名: NoRender）
+a.a.a.b.a.a.f.B,a.a.a.b.a.a.f,mx.addon.module.PhaseESP,mx.addon.module,PhaseESP,False,Render 分类模块类（真实模块名: PhaseESP）
+a.a.a.b.a.a.f.C,a.a.a.b.a.a.f,mx.addon.module.TargetESPTarget,mx.addon.module,TargetESPTarget,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.D,a.a.a.b.a.a.f,mx.addon.module.Tracers,mx.addon.module,Tracers,False,Render 分类模块类（真实模块名: Tracers）
+a.a.a.b.a.a.f.E,a.a.a.b.a.a.f,mx.addon.module.ZoomRenderListener,mx.addon.module,ZoomRenderListener,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.E$at,a.a.a.b.a.a.f,mx.addon.module.ZoomRenderListener.SyntheticFiller,mx.addon.module,ZoomRenderListener$SyntheticFiller,True,inner class of a.a.a.b.a.a.f.E
+a.a.a.b.a.a.f.F,a.a.a.b.a.a.f,mx.addon.module.JumpCirclePhase,mx.addon.module,JumpCirclePhase,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.G,a.a.a.b.a.a.f,mx.addon.module.PlaceRenderMode,mx.addon.module,PlaceRenderMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.H,a.a.a.b.a.a.f,mx.addon.module.PopChamsAnimator,mx.addon.module,PopChamsAnimator,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.I,a.a.a.b.a.a.f,mx.addon.module.Trajectories,mx.addon.module,Trajectories,False,Render 分类模块类（真实模块名: Trajectories）
+a.a.a.b.a.a.f.J,a.a.a.b.a.a.f,mx.addon.module.CameraClip,mx.addon.module,CameraClip,False,Render 分类模块类（真实模块名: CameraClip）
+a.a.a.b.a.a.f.K,a.a.a.b.a.a.f,mx.addon.module.PlacementBlockMode,mx.addon.module,PlacementBlockMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.L,a.a.a.b.a.a.f,mx.addon.module.LogoutSpotEntry,mx.addon.module,LogoutSpotEntry,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.M,a.a.a.b.a.a.f,mx.addon.module.CrystalESPMode,mx.addon.module,CrystalESPMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.N,a.a.a.b.a.a.f,mx.addon.module.NameTags,mx.addon.module,NameTags,False,Render 分类模块类（真实模块名: NameTags）
+a.a.a.b.a.a.f.O,a.a.a.b.a.a.f,mx.addon.module.LogoutSpots,mx.addon.module,LogoutSpots,False,Render 分类模块类（真实模块名: LogoutSpots）
+a.a.a.b.a.a.f.P,a.a.a.b.a.a.f,mx.addon.module.BreakESP,mx.addon.module,BreakESP,False,Render 分类模块类（真实模块名: BreakESP）
+a.a.a.b.a.a.f.Q,a.a.a.b.a.a.f,mx.addon.module.HighLight,mx.addon.module,HighLight,False,Render 分类模块类（真实模块名: HighLight）
+a.a.a.b.a.a.f.R,a.a.a.b.a.a.f,mx.addon.module.HoleESPBlockType,mx.addon.module,HoleESPBlockType,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.S,a.a.a.b.a.a.f,mx.addon.module.PlaceRender,mx.addon.module,PlaceRender,False,Render 分类模块类（真实模块名: PlaceRender）
+a.a.a.b.a.a.f.a,a.a.a.b.a.a.f,mx.addon.module.JumpCircleEffect,mx.addon.module,JumpCircleEffect,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.a.a,a.a.a.b.a.a.f.a,mx.addon.module.SkyboxStarField,mx.addon.module,SkyboxStarField,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.a.b,a.a.a.b.a.a.f.a,mx.addon.module.SkyboxStyle,mx.addon.module,SkyboxStyle,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.a.c,a.a.a.b.a.a.f.a,mx.addon.module.SkyboxRenderer,mx.addon.module,SkyboxRenderer,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.a.d,a.a.a.b.a.a.f.a,mx.addon.module.SkyboxMeshBuilder,mx.addon.module,SkyboxMeshBuilder,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.a.e,a.a.a.b.a.a.f.a,mx.addon.module.SkyboxMeshState,mx.addon.module,SkyboxMeshState,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.a.f,a.a.a.b.a.a.f.a,mx.addon.module.Skybox,mx.addon.module,Skybox,False,Render 分类模块类（真实模块名: Skybox）
+a.a.a.b.a.a.f.a.g,a.a.a.b.a.a.f.a,mx.addon.module.SkyboxShaderRenderer,mx.addon.module,SkyboxShaderRenderer,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.a.g$a,a.a.a.b.a.a.f.a,mx.addon.module.SkyboxShaderRenderer.SyntheticFiller,mx.addon.module,SkyboxShaderRenderer$SyntheticFiller,True,inner class of a.a.a.b.a.a.f.a.g
+a.a.a.b.a.a.f.b,a.a.a.b.a.a.f,mx.addon.module.Fov,mx.addon.module,Fov,False,Render 分类模块类（真实模块名: Fov）
+a.a.a.b.a.a.f.c,a.a.a.b.a.a.f,mx.addon.module.BreedTips,mx.addon.module,BreedTips,False,Render 分类模块类（真实模块名: BreedTips）
+a.a.a.b.a.a.f.d,a.a.a.b.a.a.f,mx.addon.module.PlaceRenderEntry,mx.addon.module,PlaceRenderEntry,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.e,a.a.a.b.a.a.f,mx.addon.module.HoleESP,mx.addon.module,HoleESP,False,Render 分类模块类（真实模块名: HoleESP）
+a.a.a.b.a.a.f.f,a.a.a.b.a.a.f,mx.addon.module.ShaderPage,mx.addon.module,ShaderPage,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.g,a.a.a.b.a.a.f,mx.addon.module.MobType,mx.addon.module,MobType,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.h,a.a.a.b.a.a.f,mx.addon.module.TargetESP,mx.addon.module,TargetESP,False,Render 分类模块类（真实模块名: TargetESP）
+a.a.a.b.a.a.f.h$aV,a.a.a.b.a.a.f,mx.addon.module.TargetESP.SyntheticFiller,mx.addon.module,TargetESP$SyntheticFiller,True,inner class of a.a.a.b.a.a.f.h
+a.a.a.b.a.a.f.i,a.a.a.b.a.a.f,mx.addon.module.CrystalESPEntry,mx.addon.module,CrystalESPEntry,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.j,a.a.a.b.a.a.f,mx.addon.module.EntityCategorySwitchMap,mx.addon.module,EntityCategorySwitchMap,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.k,a.a.a.b.a.a.f,mx.addon.module.MotionCamera,mx.addon.module,MotionCamera,False,Render 分类模块类（真实模块名: MotionCamera）
+a.a.a.b.a.a.f.l,a.a.a.b.a.a.f,mx.addon.module.ViewModel,mx.addon.module,ViewModel,False,Render 分类模块类（真实模块名: ViewModel）
+a.a.a.b.a.a.f.l$aD,a.a.a.b.a.a.f,mx.addon.module.ViewModel.SyntheticFiller,mx.addon.module,ViewModel$SyntheticFiller,True,inner class of a.a.a.b.a.a.f.l
+a.a.a.b.a.a.f.m,a.a.a.b.a.a.f,mx.addon.module.Chams,mx.addon.module,Chams,False,Render 分类模块类（真实模块名: Chams）
+a.a.a.b.a.a.f.n,a.a.a.b.a.a.f,mx.addon.module.ModelSwap,mx.addon.module,ModelSwap,False,Render 分类模块类（真实模块名: ModelSwap）
+a.a.a.b.a.a.f.o,a.a.a.b.a.a.f,mx.addon.module.JumpCircle,mx.addon.module,JumpCircle,False,Render 分类模块类（真实模块名: JumpCircle）
+a.a.a.b.a.a.f.p,a.a.a.b.a.a.f,mx.addon.module.ESP,mx.addon.module,ESP,False,Render 分类模块类（真实模块名: ESP）
+a.a.a.b.a.a.f.q,a.a.a.b.a.a.f,mx.addon.module.PopChams,mx.addon.module,PopChams,False,Render 分类模块类（真实模块名: PopChams）
+a.a.a.b.a.a.f.r,a.a.a.b.a.a.f,mx.addon.module.AspectRatio,mx.addon.module,AspectRatio,False,Render 分类模块类（真实模块名: AspectRatio）
+a.a.a.b.a.a.f.s,a.a.a.b.a.a.f,mx.addon.module.ESPMode,mx.addon.module,ESPMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.f.t,a.a.a.b.a.a.f,mx.addon.module.Zoom,mx.addon.module,Zoom,False,Render 分类模块类（真实模块名: Zoom）
+a.a.a.b.a.a.f.u,a.a.a.b.a.a.f,mx.addon.module.BedrockClip,mx.addon.module,BedrockClip,False,Render 分类模块类（真实模块名: BedrockClip）
+a.a.a.b.a.a.f.v,a.a.a.b.a.a.f,mx.addon.module.CrystalESP,mx.addon.module,CrystalESP,False,Render 分类模块类（真实模块名: CrystalESP）
+a.a.a.b.a.a.f.w,a.a.a.b.a.a.f,mx.addon.module.Shader,mx.addon.module,Shader,False,Render 分类模块类（真实模块名: Shader）
+a.a.a.b.a.a.f.x,a.a.a.b.a.a.f,mx.addon.module.Crosshair,mx.addon.module,Crosshair,False,Render 分类模块类（真实模块名: Crosshair）
+a.a.a.b.a.a.f.y,a.a.a.b.a.a.f,mx.addon.module.Ambience,mx.addon.module,Ambience,False,Render 分类模块类（真实模块名: Ambience）
+a.a.a.b.a.a.f.y$g,a.a.a.b.a.a.f,mx.addon.module.Ambience.SyntheticFiller,mx.addon.module,Ambience$SyntheticFiller,True,inner class of a.a.a.b.a.a.f.y
+a.a.a.b.a.a.f.z,a.a.a.b.a.a.f,mx.addon.module.TotemParticle,mx.addon.module,TotemParticle,False,Render 分类模块类（真实模块名: TotemParticle）
+a.a.a.b.a.a.g.A,a.a.a.b.a.a.g,mx.addon.module.PearlTrackerMode,mx.addon.module,PearlTrackerMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.B,a.a.a.b.a.a.g,mx.addon.module.EntityControl,mx.addon.module,EntityControl,False,Movement 分类模块类（真实模块名: EntityControl）
+a.a.a.b.a.a.g.B$a,a.a.a.b.a.a.g,mx.addon.module.EntityControl.SyntheticFiller,mx.addon.module,EntityControl$SyntheticFiller,True,inner class of a.a.a.b.a.a.g.B
+a.a.a.b.a.a.g.C,a.a.a.b.a.a.g,mx.addon.module.SafeWalk,mx.addon.module,SafeWalk,False,Movement 分类模块类（真实模块名: SafeWalk）
+a.a.a.b.a.a.g.D,a.a.a.b.a.a.g,mx.addon.module.SpeedMode,mx.addon.module,SpeedMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.E,a.a.a.b.a.a.g,mx.addon.module.PacketFlyTypeXZ,mx.addon.module,PacketFlyTypeXZ,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.F,a.a.a.b.a.a.g,mx.addon.module.AutoWalk,mx.addon.module,AutoWalk,False,Movement 分类模块类（真实模块名: AutoWalk）
+a.a.a.b.a.a.g.G,a.a.a.b.a.a.g,mx.addon.module.PacketFlyPosition,mx.addon.module,PacketFlyPosition,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.H,a.a.a.b.a.a.g,mx.addon.module.ElytraFlyTickHandler,mx.addon.module,ElytraFlyTickHandler,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.I,a.a.a.b.a.a.g,mx.addon.module.LongJumpMode,mx.addon.module,LongJumpMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.J,a.a.a.b.a.a.g,mx.addon.module.ElytraFly,mx.addon.module,ElytraFly,False,Movement 分类模块类（真实模块名: ElytraFly）
+a.a.a.b.a.a.g.K,a.a.a.b.a.a.g,mx.addon.module.MountFly,mx.addon.module,MountFly,False,Movement 分类模块类（真实模块名: MountFly）
+a.a.a.b.a.a.g.L,a.a.a.b.a.a.g,mx.addon.module.AutoWalkMode,mx.addon.module,AutoWalkMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.M,a.a.a.b.a.a.g,mx.addon.module.VelocityMode,mx.addon.module,VelocityMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.N,a.a.a.b.a.a.g,mx.addon.module.NoJumpDelay,mx.addon.module,NoJumpDelay,False,Movement 分类模块类（真实模块名: NoJumpDelay）
+a.a.a.b.a.a.g.O,a.a.a.b.a.a.g,mx.addon.module.FastFallMode,mx.addon.module,FastFallMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.P,a.a.a.b.a.a.g,mx.addon.module.JiaFei,mx.addon.module,JiaFei,False,Movement 分类模块类（真实模块名: JiaFei）
+a.a.a.b.a.a.g.Q,a.a.a.b.a.a.g,mx.addon.module.Fly,mx.addon.module,Fly,False,Movement 分类模块类（真实模块名: Fly）
+a.a.a.b.a.a.g.R,a.a.a.b.a.a.g,mx.addon.module.HighJump,mx.addon.module,HighJump,False,Movement 分类模块类（真实模块名: HighJump）
+a.a.a.b.a.a.g.R$g,a.a.a.b.a.a.g,mx.addon.module.HighJump.SyntheticFiller,mx.addon.module,HighJump$SyntheticFiller,True,inner class of a.a.a.b.a.a.g.R
+a.a.a.b.a.a.g.S,a.a.a.b.a.a.g,mx.addon.module.ExplosionFly,mx.addon.module,ExplosionFly,False,Movement 分类模块类（真实模块名: ExplosionFly）
+a.a.a.b.a.a.g.T,a.a.a.b.a.a.g,mx.addon.module.FastWebMode,mx.addon.module,FastWebMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.U,a.a.a.b.a.a.g,mx.addon.module.PacketFlyTypeUp,mx.addon.module,PacketFlyTypeUp,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.V,a.a.a.b.a.a.g,mx.addon.module.FastWeb,mx.addon.module,FastWeb,False,Movement 分类模块类（真实模块名: FastWeb）
+a.a.a.b.a.a.g.W,a.a.a.b.a.a.g,mx.addon.module.AntiVoid,mx.addon.module,AntiVoid,False,Movement 分类模块类（真实模块名: AntiVoid）
+a.a.a.b.a.a.g.X,a.a.a.b.a.a.g,mx.addon.module.NoSlow,mx.addon.module,NoSlow,False,Movement 分类模块类（真实模块名: NoSlow）
+a.a.a.b.a.a.g.Y,a.a.a.b.a.a.g,mx.addon.module.FastSwim,mx.addon.module,FastSwim,False,Movement 分类模块类（真实模块名: FastSwim）
+a.a.a.b.a.a.g.Y$g,a.a.a.b.a.a.g,mx.addon.module.FastSwim.SyntheticFiller,mx.addon.module,FastSwim$SyntheticFiller,True,inner class of a.a.a.b.a.a.g.Y
+a.a.a.b.a.a.g.Z,a.a.a.b.a.a.g,mx.addon.module.JiaFeiMode,mx.addon.module,JiaFeiMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.a,a.a.a.b.a.a.g,mx.addon.module.Strafe,mx.addon.module,Strafe,False,Movement 分类模块类（真实模块名: Strafe）
+a.a.a.b.a.a.g.aa,a.a.a.b.a.a.g,mx.addon.module.AntiSlowFallingMode,mx.addon.module,AntiSlowFallingMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.ab,a.a.a.b.a.a.g,mx.addon.module.PacketFlyTypeDown,mx.addon.module,PacketFlyTypeDown,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.ac,a.a.a.b.a.a.g,mx.addon.module.PacketFlyMode,mx.addon.module,PacketFlyMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.ad,a.a.a.b.a.a.g,mx.addon.module.NoSlowMode,mx.addon.module,NoSlowMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.ae,a.a.a.b.a.a.g,mx.addon.module.PacketFlyTypeZ,mx.addon.module,PacketFlyTypeZ,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.af,a.a.a.b.a.a.g,mx.addon.module.PacketFlyTypeSwitch,mx.addon.module,PacketFlyTypeSwitch,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.ag,a.a.a.b.a.a.g,mx.addon.module.StepMode,mx.addon.module,StepMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.ah,a.a.a.b.a.a.g,mx.addon.module.JiaFeiTickHandler,mx.addon.module,JiaFeiTickHandler,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.ai,a.a.a.b.a.a.g,mx.addon.module.ElytraFlyMode,mx.addon.module,ElytraFlyMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.aj,a.a.a.b.a.a.g,mx.addon.module.Sprint,mx.addon.module,Sprint,False,Movement 分类模块类（真实模块名: Sprint）
+a.a.a.b.a.a.g.b,a.a.a.b.a.a.g,mx.addon.module.PacketFlyType,mx.addon.module,PacketFlyType,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.c,a.a.a.b.a.a.g,mx.addon.module.PacketFlyTypeX,mx.addon.module,PacketFlyTypeX,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.d,a.a.a.b.a.a.g,mx.addon.module.GuiMoveBypass,mx.addon.module,GuiMoveBypass,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.e,a.a.a.b.a.a.g,mx.addon.module.VClip,mx.addon.module,VClip,False,Movement 分类模块类（真实模块名: VClip）
+a.a.a.b.a.a.g.f,a.a.a.b.a.a.g,mx.addon.module.Flatten,mx.addon.module,Flatten,False,Movement 分类模块类（真实模块名: Flatten）
+a.a.a.b.a.a.g.g,a.a.a.b.a.a.g,mx.addon.module.SprintMode,mx.addon.module,SprintMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.h,a.a.a.b.a.a.g,mx.addon.module.PacketFlyPhase,mx.addon.module,PacketFlyPhase,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.i,a.a.a.b.a.a.g,mx.addon.module.PearlTrackerResult,mx.addon.module,PearlTrackerResult,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.j,a.a.a.b.a.a.g,mx.addon.module.PacketFlyTypePreserve,mx.addon.module,PacketFlyTypePreserve,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.k,a.a.a.b.a.a.g,mx.addon.module.Speed,mx.addon.module,Speed,False,Movement 分类模块类（真实模块名: Speed）
+a.a.a.b.a.a.g.l,a.a.a.b.a.a.g,mx.addon.module.MovementSync,mx.addon.module,MovementSync,False,Movement 分类模块类（真实模块名: MovementSync）
+a.a.a.b.a.a.g.m,a.a.a.b.a.a.g,mx.addon.module.LongJump,mx.addon.module,LongJump,False,Movement 分类模块类（真实模块名: LongJump）
+a.a.a.b.a.a.g.n,a.a.a.b.a.a.g,mx.addon.module.Velocity,mx.addon.module,Velocity,False,Movement 分类模块类（真实模块名: Velocity）
+a.a.a.b.a.a.g.o,a.a.a.b.a.a.g,mx.addon.module.FastFall,mx.addon.module,FastFall,False,Movement 分类模块类（真实模块名: FastFall）
+a.a.a.b.a.a.g.p,a.a.a.b.a.a.g,mx.addon.module.Scaffold,mx.addon.module,Scaffold,False,Movement 分类模块类（真实模块名: Scaffold）
+a.a.a.b.a.a.g.q,a.a.a.b.a.a.g,mx.addon.module.ElytraReplace,mx.addon.module,ElytraReplace,False,Movement 分类模块类（真实模块名: ElytraReplace）
+a.a.a.b.a.a.g.r,a.a.a.b.a.a.g,mx.addon.module.VClipMode,mx.addon.module,VClipMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.s,a.a.a.b.a.a.g,mx.addon.module.BlockStrafe,mx.addon.module,BlockStrafe,False,Movement 分类模块类（真实模块名: BlockStrafe）
+a.a.a.b.a.a.g.t,a.a.a.b.a.a.g,mx.addon.module.PearlTracker,mx.addon.module,PearlTracker,False,Movement 分类模块类（真实模块名: PearlTracker）
+a.a.a.b.a.a.g.u,a.a.a.b.a.a.g,mx.addon.module.PacketFly,mx.addon.module,PacketFly,False,Movement 分类模块类（真实模块名: PacketFly）
+a.a.a.b.a.a.g.v,a.a.a.b.a.a.g,mx.addon.module.HoleSnap,mx.addon.module,HoleSnap,False,Movement 分类模块类（真实模块名: HoleSnap）
+a.a.a.b.a.a.g.w,a.a.a.b.a.a.g,mx.addon.module.EntityFly,mx.addon.module,EntityFly,False,Movement 分类模块类（真实模块名: EntityFly）
+a.a.a.b.a.a.g.x,a.a.a.b.a.a.g,mx.addon.module.HighJumpMode,mx.addon.module,HighJumpMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.g.y,a.a.a.b.a.a.g,mx.addon.module.AntiSlowFalling,mx.addon.module,AntiSlowFalling,False,Movement 分类模块类（真实模块名: AntiSlowFalling）
+a.a.a.b.a.a.g.z,a.a.a.b.a.a.g,mx.addon.module.Step,mx.addon.module,Step,False,Movement 分类模块类（真实模块名: Step）
+a.a.a.b.a.a.h.A,a.a.a.b.a.a.h,mx.addon.module.CombatAssistantState,mx.addon.module,CombatAssistantState,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.B,a.a.a.b.a.a.h,mx.addon.module.TrackedEntityBounds,mx.addon.module,TrackedEntityBounds,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.C,a.a.a.b.a.a.h,mx.addon.module.BowAssistPrefer,mx.addon.module,BowAssistPrefer,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.C$H,a.a.a.b.a.a.h,mx.addon.module.BowAssistPrefer.SyntheticFiller,mx.addon.module,BowAssistPrefer$SyntheticFiller,True,inner class of a.a.a.b.a.a.h.C
+a.a.a.b.a.a.h.D,a.a.a.b.a.a.h,mx.addon.module.AutoCrystal,mx.addon.module,AutoCrystal,False,Combat 分类模块类（真实模块名: AutoCrystal）
+a.a.a.b.a.a.h.E,a.a.a.b.a.a.h,mx.addon.module.Blocker,mx.addon.module,Blocker,False,Combat 分类模块类（真实模块名: Blocker）
+a.a.a.b.a.a.h.F,a.a.a.b.a.a.h,mx.addon.module.AntiRegearPlusStage,mx.addon.module,AntiRegearPlusStage,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.G,a.a.a.b.a.a.h,mx.addon.module.AutoCrystalPlusPlacement,mx.addon.module,AutoCrystalPlusPlacement,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.H,a.a.a.b.a.a.h,mx.addon.module.AutoCrystalPlusPage,mx.addon.module,AutoCrystalPlusPage,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.I,a.a.a.b.a.a.h,mx.addon.module.AutoCrystalPage,mx.addon.module,AutoCrystalPage,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.J,a.a.a.b.a.a.h,mx.addon.module.SwitchMode,mx.addon.module,SwitchMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.K,a.a.a.b.a.a.h,mx.addon.module.AntiCrawl,mx.addon.module,AntiCrawl,False,Combat 分类模块类（真实模块名: AntiCrawl）
+a.a.a.b.a.a.h.K$g,a.a.a.b.a.a.h,mx.addon.module.AntiCrawl.SyntheticFiller,mx.addon.module,AntiCrawl$SyntheticFiller,True,inner class of a.a.a.b.a.a.h.K
+a.a.a.b.a.a.h.L,a.a.a.b.a.a.h,mx.addon.module.AutoCrystalPlusTickMode,mx.addon.module,AutoCrystalPlusTickMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.M,a.a.a.b.a.a.h,mx.addon.module.Panic,mx.addon.module,Panic,False,Combat 分类模块类（真实模块名: Panic）
+a.a.a.b.a.a.h.N,a.a.a.b.a.a.h,mx.addon.module.AutoAnchor,mx.addon.module,AutoAnchor,False,Combat 分类模块类（真实模块名: AutoAnchor）
+a.a.a.b.a.a.h.O,a.a.a.b.a.a.h,mx.addon.module.AutoPush,mx.addon.module,AutoPush,False,Combat 分类模块类（真实模块名: AutoPush）
+a.a.a.b.a.a.h.P,a.a.a.b.a.a.h,mx.addon.module.BowAssist,mx.addon.module,BowAssist,False,Combat 分类模块类（真实模块名: BowAssist）
+a.a.a.b.a.a.h.Q,a.a.a.b.a.a.h,mx.addon.module.AuraTargetESP,mx.addon.module,AuraTargetESP,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.R,a.a.a.b.a.a.h,mx.addon.module.Offhand,mx.addon.module,Offhand,False,Combat 分类模块类（真实模块名: Offhand）
+a.a.a.b.a.a.h.S,a.a.a.b.a.a.h,mx.addon.module.OffhandItem,mx.addon.module,OffhandItem,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.T,a.a.a.b.a.a.h,mx.addon.module.TpChase,mx.addon.module,TpChase,False,Combat 分类模块类（真实模块名: TpChase）
+a.a.a.b.a.a.h.U,a.a.a.b.a.a.h,mx.addon.module.AntiRegear,mx.addon.module,AntiRegear,False,Combat 分类模块类（真实模块名: AntiRegear）
+a.a.a.b.a.a.h.U$f,a.a.a.b.a.a.h,mx.addon.module.AntiRegear.SyntheticFiller,mx.addon.module,AntiRegear$SyntheticFiller,True,inner class of a.a.a.b.a.a.h.U
+a.a.a.b.a.a.h.V,a.a.a.b.a.a.h,mx.addon.module.AutoCrystalPlusSwing,mx.addon.module,AutoCrystalPlusSwing,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.V$i,a.a.a.b.a.a.h,mx.addon.module.AutoCrystalPlusSwing.SyntheticFiller,mx.addon.module,AutoCrystalPlusSwing$SyntheticFiller,True,inner class of a.a.a.b.a.a.h.V
+a.a.a.b.a.a.h.W,a.a.a.b.a.a.h,mx.addon.module.AutoSpearDirection,mx.addon.module,AutoSpearDirection,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.X,a.a.a.b.a.a.h,mx.addon.module.Quiver,mx.addon.module,Quiver,False,Combat 分类模块类（真实模块名: Quiver）
+a.a.a.b.a.a.h.Y,a.a.a.b.a.a.h,mx.addon.module.Follower,mx.addon.module,Follower,False,Combat 分类模块类（真实模块名: Follower）
+a.a.a.b.a.a.h.Z,a.a.a.b.a.a.h,mx.addon.module.CombatAssistantMode,mx.addon.module,CombatAssistantMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.Z$v,a.a.a.b.a.a.h,mx.addon.module.CombatAssistantMode.SyntheticFiller,mx.addon.module,CombatAssistantMode$SyntheticFiller,True,inner class of a.a.a.b.a.a.h.Z
+a.a.a.b.a.a.h.a,a.a.a.b.a.a.h,mx.addon.module.SelfTrapTickHandler,mx.addon.module,SelfTrapTickHandler,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.aA,a.a.a.b.a.a.h,mx.addon.module.MoveFix,mx.addon.module,MoveFix,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.aB,a.a.a.b.a.a.h,mx.addon.module.Burrow,mx.addon.module,Burrow,False,Combat 分类模块类（真实模块名: Burrow）
+a.a.a.b.a.a.h.aC,a.a.a.b.a.a.h,mx.addon.module.AntiWeak,mx.addon.module,AntiWeak,False,Combat 分类模块类（真实模块名: AntiWeak）
+a.a.a.b.a.a.h.aD,a.a.a.b.a.a.h,mx.addon.module.PlacementFacePair,mx.addon.module,PlacementFacePair,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.aE,a.a.a.b.a.a.h,mx.addon.module.BurrowLagMode,mx.addon.module,BurrowLagMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.aF,a.a.a.b.a.a.h,mx.addon.module.AutoSwap,mx.addon.module,AutoSwap,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.aG,a.a.a.b.a.a.h,mx.addon.module.AutoMend,mx.addon.module,AutoMend,False,Combat 分类模块类（真实模块名: AutoMend）
+a.a.a.b.a.a.h.aH,a.a.a.b.a.a.h,mx.addon.module.WeaponType,mx.addon.module,WeaponType,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.aI,a.a.a.b.a.a.h,mx.addon.module.AntiRegearMode,mx.addon.module,AntiRegearMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.aJ,a.a.a.b.a.a.h,mx.addon.module.WorldRenderListener,mx.addon.module,WorldRenderListener,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.aK,a.a.a.b.a.a.h,mx.addon.module.AuraFilter,mx.addon.module,AuraFilter,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.aL,a.a.a.b.a.a.h,mx.addon.module.AuraPage,mx.addon.module,AuraPage,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.aM,a.a.a.b.a.a.h,mx.addon.module.AutoSpearPhase,mx.addon.module,AutoSpearPhase,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.aN,a.a.a.b.a.a.h,mx.addon.module.HoleFiller,mx.addon.module,HoleFiller,False,Combat 分类模块类（真实模块名: HoleFiller）
+a.a.a.b.a.a.h.aN$d,a.a.a.b.a.a.h,mx.addon.module.HoleFiller.SyntheticFiller,mx.addon.module,HoleFiller$SyntheticFiller,True,inner class of a.a.a.b.a.a.h.aN
+a.a.a.b.a.a.h.aO,a.a.a.b.a.a.h,mx.addon.module.AutoWebPage,mx.addon.module,AutoWebPage,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.aO$s,a.a.a.b.a.a.h,mx.addon.module.AutoWebPage.SyntheticFiller,mx.addon.module,AutoWebPage$SyntheticFiller,True,inner class of a.a.a.b.a.a.h.aO
+a.a.a.b.a.a.h.aP,a.a.a.b.a.a.h,mx.addon.module.Aura,mx.addon.module,Aura,False,Combat 分类模块类（真实模块名: Aura）
+a.a.a.b.a.a.h.aP$d,a.a.a.b.a.a.h,mx.addon.module.Aura.SyntheticFiller,mx.addon.module,Aura$SyntheticFiller,True,inner class of a.a.a.b.a.a.h.aP
+a.a.a.b.a.a.h.aQ,a.a.a.b.a.a.h,mx.addon.module.AutoTrap,mx.addon.module,AutoTrap,False,Combat 分类模块类（真实模块名: AutoTrap）
+a.a.a.b.a.a.h.aR,a.a.a.b.a.a.h,mx.addon.module.CriticalsMode,mx.addon.module,CriticalsMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.aS,a.a.a.b.a.a.h,mx.addon.module.AntiPhase,mx.addon.module,AntiPhase,False,Combat 分类模块类（真实模块名: AntiPhase）
+a.a.a.b.a.a.h.aT,a.a.a.b.a.a.h,mx.addon.module.SwapMode,mx.addon.module,SwapMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.aT$at,a.a.a.b.a.a.h,mx.addon.module.SwapMode.SyntheticFiller,mx.addon.module,SwapMode$SyntheticFiller,True,inner class of a.a.a.b.a.a.h.aT
+a.a.a.b.a.a.h.aU,a.a.a.b.a.a.h,mx.addon.module.TargetMode,mx.addon.module,TargetMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.aU$aN,a.a.a.b.a.a.h,mx.addon.module.TargetMode.SyntheticFiller,mx.addon.module,TargetMode$SyntheticFiller,True,inner class of a.a.a.b.a.a.h.aU
+a.a.a.b.a.a.h.aV,a.a.a.b.a.a.h,mx.addon.module.ExtrapolateTicks,mx.addon.module,ExtrapolateTicks,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.aa,a.a.a.b.a.a.h,mx.addon.module.RotateMode,mx.addon.module,RotateMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.ab,a.a.a.b.a.a.h,mx.addon.module.AntiRegearPlusMode,mx.addon.module,AntiRegearPlusMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.ab$d,a.a.a.b.a.a.h,mx.addon.module.AntiRegearPlusMode.SyntheticFiller,mx.addon.module,AntiRegearPlusMode$SyntheticFiller,True,inner class of a.a.a.b.a.a.h.ab
+a.a.a.b.a.a.h.ac,a.a.a.b.a.a.h,mx.addon.module.OffhandSwapMode,mx.addon.module,OffhandSwapMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.ad,a.a.a.b.a.a.h,mx.addon.module.InteractPacketHandler,mx.addon.module,InteractPacketHandler,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.ae,a.a.a.b.a.a.h,mx.addon.module.BlockerPage,mx.addon.module,BlockerPage,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.af,a.a.a.b.a.a.h,mx.addon.module.SurroundPage,mx.addon.module,SurroundPage,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.ag,a.a.a.b.a.a.h,mx.addon.module.AutoRegearLalaSwitchMode,mx.addon.module,AutoRegearLalaSwitchMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.ah,a.a.a.b.a.a.h,mx.addon.module.AutoCrystalAutoSwap,mx.addon.module,AutoCrystalAutoSwap,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.ai,a.a.a.b.a.a.h,mx.addon.module.AntiRegearPlus,mx.addon.module,AntiRegearPlus,False,Combat 分类模块类（真实模块名: AntiRegearPlus）
+a.a.a.b.a.a.h.aj,a.a.a.b.a.a.h,mx.addon.module.AutoSpear,mx.addon.module,AutoSpear,False,Combat 分类模块类（真实模块名: AutoSpear）
+a.a.a.b.a.a.h.ak,a.a.a.b.a.a.h,mx.addon.module.Criticals,mx.addon.module,Criticals,False,Combat 分类模块类（真实模块名: Criticals）
+a.a.a.b.a.a.h.al,a.a.a.b.a.a.h,mx.addon.module.AutoRegearLalaStage,mx.addon.module,AutoRegearLalaStage,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.am,a.a.a.b.a.a.h,mx.addon.module.AutoCrystalTargetESP,mx.addon.module,AutoCrystalTargetESP,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.an,a.a.a.b.a.a.h,mx.addon.module.AutoAnchorRenderListener,mx.addon.module,AutoAnchorRenderListener,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.ao,a.a.a.b.a.a.h,mx.addon.module.Breaker,mx.addon.module,Breaker,False,Combat 分类模块类（真实模块名: Breaker）
+a.a.a.b.a.a.h.ao$o,a.a.a.b.a.a.h,mx.addon.module.Breaker.SyntheticFiller,mx.addon.module,Breaker$SyntheticFiller,True,inner class of a.a.a.b.a.a.h.ao
+a.a.a.b.a.a.h.ap,a.a.a.b.a.a.h,mx.addon.module.AutoCrystalPlacement,mx.addon.module,AutoCrystalPlacement,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.aq,a.a.a.b.a.a.h,mx.addon.module.WebCleaner,mx.addon.module,WebCleaner,False,Combat 分类模块类（真实模块名: WebCleaner）
+a.a.a.b.a.a.h.ar,a.a.a.b.a.a.h,mx.addon.module.AutoPushRotateMode,mx.addon.module,AutoPushRotateMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.as,a.a.a.b.a.a.h,mx.addon.module.AutoPushSwitchMap,mx.addon.module,AutoPushSwitchMap,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.at,a.a.a.b.a.a.h,mx.addon.module.AutoAnchorPage,mx.addon.module,AutoAnchorPage,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.au,a.a.a.b.a.a.h,mx.addon.module.AutoCrystalPlusAutoSwap,mx.addon.module,AutoCrystalPlusAutoSwap,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.av,a.a.a.b.a.a.h,mx.addon.module.RenderMode,mx.addon.module,RenderMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.aw,a.a.a.b.a.a.h,mx.addon.module.CevBreaker,mx.addon.module,CevBreaker,False,Combat 分类模块类（真实模块名: CevBreaker）
+a.a.a.b.a.a.h.ax,a.a.a.b.a.a.h,mx.addon.module.AimBot,mx.addon.module,AimBot,False,Combat 分类模块类（真实模块名: AimBot）
+a.a.a.b.a.a.h.ay,a.a.a.b.a.a.h,mx.addon.module.AutoRegearLalaSwing,mx.addon.module,AutoRegearLalaSwing,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.az,a.a.a.b.a.a.h,mx.addon.module.CombatAssistant,mx.addon.module,CombatAssistant,False,Combat 分类模块类（真实模块名: CombatAssistant）
+a.a.a.b.a.a.h.b,a.a.a.b.a.a.h,mx.addon.module.SelfTrapPage,mx.addon.module,SelfTrapPage,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.c,a.a.a.b.a.a.h,mx.addon.module.CooldownMode,mx.addon.module,CooldownMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.d,a.a.a.b.a.a.h,mx.addon.module.AutoPushPlacement,mx.addon.module,AutoPushPlacement,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.e,a.a.a.b.a.a.h,mx.addon.module.BlockForHead,mx.addon.module,BlockForHead,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.e$a,a.a.a.b.a.a.h,mx.addon.module.BlockForHead.SyntheticFillerA,mx.addon.module,BlockForHead$SyntheticFillerA,True,inner class of a.a.a.b.a.a.h.e
+a.a.a.b.a.a.h.e$h,a.a.a.b.a.a.h,mx.addon.module.BlockForHead.SyntheticFillerB,mx.addon.module,BlockForHead$SyntheticFillerB,True,inner class of a.a.a.b.a.a.h.e
+a.a.a.b.a.a.h.f,a.a.a.b.a.a.h,mx.addon.module.TpChasePriority,mx.addon.module,TpChasePriority,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.g,a.a.a.b.a.a.h,mx.addon.module.AutoWeb,mx.addon.module,AutoWeb,False,Combat 分类模块类（真实模块名: AutoWeb）
+a.a.a.b.a.a.h.h,a.a.a.b.a.a.h,mx.addon.module.AntiWeakSwitchMap,mx.addon.module,AntiWeakSwitchMap,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.i,a.a.a.b.a.a.h,mx.addon.module.AutoRegearLala,mx.addon.module,AutoRegearLala,False,Combat 分类模块类（真实模块名: AutoRegearLala）
+a.a.a.b.a.a.h.j,a.a.a.b.a.a.h,mx.addon.module.Surround,mx.addon.module,Surround,False,Combat 分类模块类（真实模块名: Surround）
+a.a.a.b.a.a.h.k,a.a.a.b.a.a.h,mx.addon.module.AutoCrystalTarget,mx.addon.module,AutoCrystalTarget,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.l,a.a.a.b.a.a.h,mx.addon.module.WebCleanerPage,mx.addon.module,WebCleanerPage,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.m,a.a.a.b.a.a.h,mx.addon.module.AntiCrawlWhile,mx.addon.module,AntiCrawlWhile,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.n,a.a.a.b.a.a.h,mx.addon.module.BowAssistPage,mx.addon.module,BowAssistPage,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.o,a.a.a.b.a.a.h,mx.addon.module.TrackedEntityBox,mx.addon.module,TrackedEntityBox,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.p,a.a.a.b.a.a.h,mx.addon.module.AutoCrystalPlus,mx.addon.module,AutoCrystalPlus,False,"Combat 分类模块类（真实模块名: AutoCrystal+）；sanitized from ""AutoCrystal+"""
+a.a.a.b.a.a.h.q,a.a.a.b.a.a.h,mx.addon.module.CombatAssistantPage,mx.addon.module,CombatAssistantPage,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.r,a.a.a.b.a.a.h,mx.addon.module.AutoCrystalInfo,mx.addon.module,AutoCrystalInfo,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.s,a.a.a.b.a.a.h,mx.addon.module.AntiPhaseSwitchMap,mx.addon.module,AntiPhaseSwitchMap,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.t,a.a.a.b.a.a.h,mx.addon.module.SelfTrap,mx.addon.module,SelfTrap,False,Combat 分类模块类（真实模块名: SelfTrap）
+a.a.a.b.a.a.h.u,a.a.a.b.a.a.h,mx.addon.module.AntiRegearPlusAction,mx.addon.module,AntiRegearPlusAction,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.v,a.a.a.b.a.a.h,mx.addon.module.AutoCrystalTargetInfo,mx.addon.module,AutoCrystalTargetInfo,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.w,a.a.a.b.a.a.h,mx.addon.module.PredictMode,mx.addon.module,PredictMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.w$E,a.a.a.b.a.a.h,mx.addon.module.PredictMode.SyntheticFiller,mx.addon.module,PredictMode$SyntheticFiller,True,inner class of a.a.a.b.a.a.h.w
+a.a.a.b.a.a.h.x,a.a.a.b.a.a.h,mx.addon.module.AutoPushTarget,mx.addon.module,AutoPushTarget,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.y,a.a.a.b.a.a.h,mx.addon.module.AutoCrystalPlusInstant,mx.addon.module,AutoCrystalPlusInstant,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.h.z,a.a.a.b.a.a.h,mx.addon.module.PistonCrystal,mx.addon.module,PistonCrystal,False,Combat 分类模块类（真实模块名: PistonCrystal）
+a.a.a.b.a.a.i.A,a.a.a.b.a.a.i,mx.addon.module.HudArrayListEntry,mx.addon.module,HudArrayListEntry,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.B,a.a.a.b.a.a.i,mx.addon.module.Items,mx.addon.module,Items,False,Client 分类模块类（真实模块名: Items）
+a.a.a.b.a.a.i.C,a.a.a.b.a.a.i,mx.addon.module.BackgroundStyle,mx.addon.module,BackgroundStyle,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.D,a.a.a.b.a.a.i,mx.addon.module.EnemyClient,mx.addon.module,EnemyClient,False,"Client 分类模块类（真实模块名: Enemy）；duplicate module name ""Enemy"" disambiguated by category Client"
+a.a.a.b.a.a.i.E,a.a.a.b.a.a.i,mx.addon.module.ClickGuiStyle,mx.addon.module,ClickGuiStyle,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.F,a.a.a.b.a.a.i,mx.addon.module.HUDPage,mx.addon.module,HUDPage,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.G,a.a.a.b.a.a.i,mx.addon.module.EnvironmentTest,mx.addon.module,EnvironmentTest,False,Client 分类模块类（真实模块名: EnvironmentTest）
+a.a.a.b.a.a.i.H,a.a.a.b.a.a.i,mx.addon.module.Colors,mx.addon.module,Colors,False,Client 分类模块类（真实模块名: Colors）
+a.a.a.b.a.a.i.I,a.a.a.b.a.a.i,mx.addon.module.BannerStack,mx.addon.module,BannerStack,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.J,a.a.a.b.a.a.i,mx.addon.module.ColorMode,mx.addon.module,ColorMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.K,a.a.a.b.a.a.i,mx.addon.module.IRC,mx.addon.module,IRC,False,Client 分类模块类（真实模块名: IRC）
+a.a.a.b.a.a.i.L,a.a.a.b.a.a.i,mx.addon.module.Fonts,mx.addon.module,Fonts,False,Client 分类模块类（真实模块名: Fonts）
+a.a.a.b.a.a.i.M,a.a.a.b.a.a.i,mx.addon.module.EnvironmentTestMode,mx.addon.module,EnvironmentTestMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.N,a.a.a.b.a.a.i,mx.addon.module.ClickGuiHudListener,mx.addon.module,ClickGuiHudListener,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.O,a.a.a.b.a.a.i,mx.addon.module.SnowShape,mx.addon.module,SnowShape,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.P,a.a.a.b.a.a.i,mx.addon.module.ColorsColorMode,mx.addon.module,ColorsColorMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.Q,a.a.a.b.a.a.i,mx.addon.module.AntiCheat,mx.addon.module,AntiCheat,False,Client 分类模块类（真实模块名: AntiCheat）
+a.a.a.b.a.a.i.R,a.a.a.b.a.a.i,mx.addon.module.ClientSetting,mx.addon.module,ClientSetting,False,Client 分类模块类（真实模块名: ClientSetting）
+a.a.a.b.a.a.i.a,a.a.a.b.a.a.i,mx.addon.module.FontsStyleItalic,mx.addon.module,FontsStyleItalic,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.b,a.a.a.b.a.a.i,mx.addon.module.HudStyle,mx.addon.module,HudStyle,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.c,a.a.a.b.a.a.i,mx.addon.module.ItemStackFilter,mx.addon.module,ItemStackFilter,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.d,a.a.a.b.a.a.i,mx.addon.module.ClientSettingAnimator,mx.addon.module,ClientSettingAnimator,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.e,a.a.a.b.a.a.i,mx.addon.module.FontsStyle,mx.addon.module,FontsStyle,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.f,a.a.a.b.a.a.i,mx.addon.module.AntiCheatMotion,mx.addon.module,AntiCheatMotion,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.g,a.a.a.b.a.a.i,mx.addon.module.FontsStylePlain,mx.addon.module,FontsStylePlain,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.h,a.a.a.b.a.a.i,mx.addon.module.TextRadar,mx.addon.module,TextRadar,False,Client 分类模块类（真实模块名: TextRadar）
+a.a.a.b.a.a.i.h$u,a.a.a.b.a.a.i,mx.addon.module.TextRadar.SyntheticFiller,mx.addon.module,TextRadar$SyntheticFiller,True,inner class of a.a.a.b.a.a.i.h
+a.a.a.b.a.a.i.i,a.a.a.b.a.a.i,mx.addon.module.ClientSettingPage,mx.addon.module,ClientSettingPage,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.j,a.a.a.b.a.a.i,mx.addon.module.Kit,mx.addon.module,Kit,False,Client 分类模块类（真实模块名: Kit）
+a.a.a.b.a.a.i.k,a.a.a.b.a.a.i,mx.addon.module.ClickGui,mx.addon.module,ClickGui,False,Client 分类模块类（真实模块名: ClickGui）
+a.a.a.b.a.a.i.l,a.a.a.b.a.a.i,mx.addon.module.ClickGuiColorMode,mx.addon.module,ClickGuiColorMode,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.m,a.a.a.b.a.a.i,mx.addon.module.Baritone,mx.addon.module,Baritone,False,Client 分类模块类（真实模块名: Baritone）
+a.a.a.b.a.a.i.n,a.a.a.b.a.a.i,mx.addon.module.HudEditor,mx.addon.module,HudEditor,False,Client 分类模块类（真实模块名: HudEditor）
+a.a.a.b.a.a.i.o,a.a.a.b.a.a.i,mx.addon.module.HUD,mx.addon.module,HUD,False,Client 分类模块类（真实模块名: HUD）
+a.a.a.b.a.a.i.p,a.a.a.b.a.a.i,mx.addon.module.IrcPosition,mx.addon.module,IrcPosition,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.q,a.a.a.b.a.a.i,mx.addon.module.FakeCoords,mx.addon.module,FakeCoords,False,Client 分类模块类（真实模块名: FakeCoords）
+a.a.a.b.a.a.i.r,a.a.a.b.a.a.i,mx.addon.module.AntiCheatPage,mx.addon.module,AntiCheatPage,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.s,a.a.a.b.a.a.i,mx.addon.module.IrcPlayerData,mx.addon.module,IrcPlayerData,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.t,a.a.a.b.a.a.i,mx.addon.module.FriendClient,mx.addon.module,FriendClient,False,"Client 分类模块类（真实模块名: Friend）；duplicate module name ""Friend"" disambiguated by category Client"
+a.a.a.b.a.a.i.u,a.a.a.b.a.a.i,mx.addon.module.BlurType,mx.addon.module,BlurType,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.v,a.a.a.b.a.a.i,mx.addon.module.ExpandIcon,mx.addon.module,ExpandIcon,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.w,a.a.a.b.a.a.i,mx.addon.module.ClientSettingStyle,mx.addon.module,ClientSettingStyle,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.x,a.a.a.b.a.a.i,mx.addon.module.IrcUserData,mx.addon.module,IrcUserData,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.y,a.a.a.b.a.a.i,mx.addon.module.HudModuleListLoader,mx.addon.module,HudModuleListLoader,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.a.i.z,a.a.a.b.a.a.i,mx.addon.module.FontsStyleBold,mx.addon.module,FontsStyleBold,False,模块包辅助类（非 Module 子类）
+a.a.a.b.a.b,a.a.a.b.a,mx.addon.module.Module,mx.addon.module,Module,False,Module - 所有功能模块的抽象基类，持有名称、分类、设置、启用状态、事件回调
+a.a.a.b.a.b.a,a.a.a.b.a.b,mx.addon.setting.Setting,mx.addon.setting,Setting,False,Setting - 所有设置的抽象基类（name、中文名、可见性条件）
+a.a.a.b.a.b.a.a,a.a.a.b.a.b.a,mx.addon.module.enums.EventSide,mx.addon.module.enums,EventSide,False,手工语义命名
+a.a.a.b.a.b.a.b,a.a.a.b.a.b.a,mx.addon.module.enums.AntiCheatMode,mx.addon.module.enums,AntiCheatMode,False,手工语义命名
+a.a.a.b.a.b.a.c,a.a.a.b.a.b.a,mx.addon.module.enums.EventTiming,mx.addon.module.enums,EventTiming,False,手工语义命名
+a.a.a.b.a.b.a.d,a.a.a.b.a.b.a,mx.addon.module.enums.TickMode,mx.addon.module.enums,TickMode,False,手工语义命名
+a.a.a.b.a.b.b,a.a.a.b.a.b,mx.addon.setting.EnumHelper,mx.addon.setting,EnumHelper,False,手工语义命名
+a.a.a.b.a.b.b.a,a.a.a.b.a.b.b,mx.addon.setting.ColorSetting,mx.addon.setting,ColorSetting,False,ColorSetting - 颜色设置（含 Rainbow 与颜色回调）
+a.a.a.b.a.b.b.b,a.a.a.b.a.b.b,mx.addon.setting.KeybindSetting,mx.addon.setting,KeybindSetting,False,KeybindSetting - 按键绑定设置（GLFW 键码/鼠标键）
+a.a.a.b.a.b.b.c,a.a.a.b.a.b.b,mx.addon.setting.TextChangeCallback,mx.addon.setting,TextChangeCallback,False,手工语义命名
+a.a.a.b.a.b.b.d,a.a.a.b.a.b.b,mx.addon.setting.BooleanSetting,mx.addon.setting,BooleanSetting,False,BooleanSetting - 布尔开关设置
+a.a.a.b.a.b.b.e,a.a.a.b.a.b.b,mx.addon.setting.HoldKeybindSetting,mx.addon.setting,HoldKeybindSetting,False,HoldKeybindSetting - 可 Hold/Toggle 的按键绑定设置
+a.a.a.b.a.b.b.f,a.a.a.b.a.b.b,mx.addon.setting.DoubleSetting,mx.addon.setting,DoubleSetting,False,DoubleSetting - 浮点滑条/数值设置（min/max/step）
+a.a.a.b.a.b.b.g,a.a.a.b.a.b.b,mx.addon.setting.ActionSetting,mx.addon.setting,ActionSetting,False,ActionSetting - 按钮/动作设置（Runnable）
+a.a.a.b.a.b.b.h,a.a.a.b.a.b.b,mx.addon.setting.StringSetting,mx.addon.setting,StringSetting,False,StringSetting - 文本设置（含变更回调）
+a.a.a.b.a.b.b.i,a.a.a.b.a.b.b,mx.addon.setting.EnumSetting,mx.addon.setting,EnumSetting,False,EnumSetting - 枚举选择设置（含 NewStyle/Hologram 兼容）
+a.a.a.b.a.c,a.a.a.b.a,mx.addon.module.CombatCategory,mx.addon.module,CombatCategory,False,手工语义命名
+a.a.a.b.a.d,a.a.a.b.a,mx.addon.module.MaceCategory,mx.addon.module,MaceCategory,False,手工语义命名
+a.a.a.b.a.e,a.a.a.b.a,mx.addon.module.ExploitCategory,mx.addon.module,ExploitCategory,False,手工语义命名
+a.a.a.b.a.f,a.a.a.b.a,mx.addon.module.PlayerCategory,mx.addon.module,PlayerCategory,False,手工语义命名
+a.a.a.b.a.g,a.a.a.b.a,mx.addon.module.RenderCategory,mx.addon.module,RenderCategory,False,手工语义命名
+a.a.a.b.a.h,a.a.a.b.a,mx.addon.module.Category,mx.addon.module,Category,False,Category - 模块分类枚举基类
+a.a.a.b.a.i,a.a.a.b.a,mx.addon.module.CategorySwitchMap,mx.addon.module,CategorySwitchMap,False,手工语义命名
+a.a.a.b.a.j,a.a.a.b.a,mx.addon.module.MiscCategory,mx.addon.module,MiscCategory,False,手工语义命名
+a.a.a.b.a.k,a.a.a.b.a,mx.addon.module.MovementCategory,mx.addon.module,MovementCategory,False,手工语义命名
+a.a.a.b.a.l,a.a.a.b.a,mx.addon.module.HudCategory,mx.addon.module,HudCategory,False,手工语义命名
+a.a.a.b.a.l$G,a.a.a.b.a,mx.addon.module.HudCategory.SyntheticFiller,mx.addon.module,HudCategory$SyntheticFiller,True,inner class of a.a.a.b.a.l
+a.a.a.b.b.a,a.a.a.b.b,mx.addon.command.Command,mx.addon.command,Command,False,手工语义命名
+a.a.a.b.b.a.a,a.a.a.b.b.a,mx.addon.command.FriendCommand,mx.addon.command,FriendCommand,False,手工语义命名
+a.a.a.b.b.a.b,a.a.a.b.b.a,mx.addon.command.PrefixCommand,mx.addon.command,PrefixCommand,False,手工语义命名
+a.a.a.b.b.a.c,a.a.a.b.b.a,mx.addon.command.ModuleCommand,mx.addon.command,ModuleCommand,False,手工语义命名
+a.a.a.b.b.a.d,a.a.a.b.b.a,mx.addon.command.TeleportCommand,mx.addon.command,TeleportCommand,False,手工语义命名
+a.a.a.b.b.a.e,a.a.a.b.b.a,mx.addon.command.BindsCommand,mx.addon.command,BindsCommand,False,手工语义命名
+a.a.a.b.b.a.f,a.a.a.b.b.a,mx.addon.command.SaveCommand,mx.addon.command,SaveCommand,False,手工语义命名
+a.a.a.b.b.a.g,a.a.a.b.b.a,mx.addon.command.SelfKickCommand,mx.addon.command,SelfKickCommand,False,手工语义命名
+a.a.a.b.b.a.h,a.a.a.b.b.a,mx.addon.command.ReloadCommand,mx.addon.command,ReloadCommand,False,手工语义命名
+a.a.a.b.b.a.i,a.a.a.b.b.a,mx.addon.command.GcCommand,mx.addon.command,GcCommand,False,手工语义命名
+a.a.a.b.b.a.j,a.a.a.b.b.a,mx.addon.command.TitleCommand,mx.addon.command,TitleCommand,False,手工语义命名
+a.a.a.b.b.a.k,a.a.a.b.b.a,mx.addon.command.BindCommand,mx.addon.command,BindCommand,False,手工语义命名
+a.a.a.b.b.a.l,a.a.a.b.b.a,mx.addon.command.ChatCommand,mx.addon.command,ChatCommand,False,手工语义命名
+a.a.a.b.b.a.m,a.a.a.b.b.a,mx.addon.command.LoadCommand,mx.addon.command,LoadCommand,False,手工语义命名
+a.a.a.b.b.a.n,a.a.a.b.b.a,mx.addon.command.TradeCommand,mx.addon.command,TradeCommand,False,手工语义命名
+a.a.a.b.b.a.o,a.a.a.b.b.a,mx.addon.command.EnemyCommand,mx.addon.command,EnemyCommand,False,手工语义命名
+a.a.a.b.b.a.p,a.a.a.b.b.a,mx.addon.command.FakePlayerCommand,mx.addon.command,FakePlayerCommand,False,手工语义命名
+a.a.a.b.b.a.q,a.a.a.b.b.a,mx.addon.command.GamemodeCommand,mx.addon.command,GamemodeCommand,False,手工语义命名
+a.a.a.b.b.a.r,a.a.a.b.b.a,mx.addon.command.CleanerCommand,mx.addon.command,CleanerCommand,False,手工语义命名
+a.a.a.b.b.a.s,a.a.a.b.b.a,mx.addon.command.AimCommand,mx.addon.command,AimCommand,False,手工语义命名
+a.a.a.b.b.a.t,a.a.a.b.b.a,mx.addon.command.WatermarkCommand,mx.addon.command,WatermarkCommand,False,手工语义命名
+a.a.a.b.b.a.u,a.a.a.b.b.a,mx.addon.command.FriendGroupCommand,mx.addon.command,FriendGroupCommand,False,手工语义命名
+a.a.a.b.b.a.u$n,a.a.a.b.b.a,mx.addon.command.FriendGroupCommand.SyntheticFiller,mx.addon.command,FriendGroupCommand$SyntheticFiller,True,inner class of a.a.a.b.b.a.u
+a.a.a.b.b.a.v,a.a.a.b.b.a,mx.addon.command.IrcCommand,mx.addon.command,IrcCommand,False,手工语义命名
+a.a.a.b.b.a.w,a.a.a.b.b.a,mx.addon.command.KitCommand,mx.addon.command,KitCommand,False,手工语义命名
+a.a.a.b.b.a.x,a.a.a.b.b.a,mx.addon.command.PeekCommand,mx.addon.command,PeekCommand,False,手工语义命名
+a.a.a.b.b.a.y,a.a.a.b.b.a,mx.addon.command.ClipCommand,mx.addon.command,ClipCommand,False,手工语义命名
+a.a.a.b.b.a.z,a.a.a.b.b.a,mx.addon.command.ToggleCommand,mx.addon.command,ToggleCommand,False,手工语义命名
+a.a.a.b.c.a,a.a.a.b.c,mx.addon.gui.MainMenuScreen,mx.addon.gui,MainMenuScreen,False,手工语义命名
+a.a.a.b.c.a$D,a.a.a.b.c,mx.addon.gui.MainMenuScreen.SyntheticFiller,mx.addon.gui,MainMenuScreen$SyntheticFiller,True,inner class of a.a.a.b.c.a
+a.a.a.b.c.a.a,a.a.a.b.c.a,mx.addon.gui.video.VideoBackground,mx.addon.gui.video,VideoBackground,False,手工语义命名
+a.a.a.b.c.a.b,a.a.a.b.c.a,mx.addon.gui.video.NebulaShaderBackground,mx.addon.gui.video,NebulaShaderBackground,False,手工语义命名
+a.a.a.b.c.a.c,a.a.a.b.c.a,mx.addon.gui.video.GradientShaderBackground,mx.addon.gui.video,GradientShaderBackground,False,手工语义命名
+a.a.a.b.c.b,a.a.a.b.c,mx.addon.gui.GuiParticle,mx.addon.gui,GuiParticle,False,手工语义命名
+a.a.a.b.c.b.a,a.a.a.b.c.b,mx.addon.gui.setting.SettingsPanel,mx.addon.gui.setting,SettingsPanel,False,手工语义命名
+a.a.a.b.c.b.a.a,a.a.a.b.c.b.a,mx.addon.gui.setting.ExpandableSettingWidget,mx.addon.gui.setting,ExpandableSettingWidget,False,手工语义命名
+a.a.a.b.c.b.a.b,a.a.a.b.c.b.a,mx.addon.gui.setting.PageSettingWidget,mx.addon.gui.setting,PageSettingWidget,False,手工语义命名
+a.a.a.b.c.b.a.c,a.a.a.b.c.b.a,mx.addon.gui.setting.ColorSettingWidget,mx.addon.gui.setting,ColorSettingWidget,False,手工语义命名
+a.a.a.b.c.b.a.d,a.a.a.b.c.b.a,mx.addon.gui.setting.SettingBaseWidget,mx.addon.gui.setting,SettingBaseWidget,False,手工语义命名
+a.a.a.b.c.b.a.e,a.a.a.b.c.b.a,mx.addon.gui.setting.NumberSettingWidget,mx.addon.gui.setting,NumberSettingWidget,False,手工语义命名
+a.a.a.b.c.b.a.e$b,a.a.a.b.c.b.a,mx.addon.gui.setting.NumberSettingWidget.SyntheticFiller,mx.addon.gui.setting,NumberSettingWidget$SyntheticFiller,True,inner class of a.a.a.b.c.b.a.e
+a.a.a.b.c.b.a.f,a.a.a.b.c.b.a,mx.addon.gui.setting.SearchSettingWidget,mx.addon.gui.setting,SearchSettingWidget,False,手工语义命名
+a.a.a.b.c.b.a.g,a.a.a.b.c.b.a,mx.addon.gui.setting.SettingSpacer,mx.addon.gui.setting,SettingSpacer,False,手工语义命名
+a.a.a.b.c.b.a.h,a.a.a.b.c.b.a,mx.addon.gui.setting.TextSettingWidget,mx.addon.gui.setting,TextSettingWidget,False,手工语义命名
+a.a.a.b.c.b.a.i,a.a.a.b.c.b.a,mx.addon.gui.setting.KeybindSettingWidget,mx.addon.gui.setting,KeybindSettingWidget,False,手工语义命名
+a.a.a.b.c.b.a.i$hj,a.a.a.b.c.b.a,mx.addon.gui.setting.KeybindSettingWidget.SyntheticFiller,mx.addon.gui.setting,KeybindSettingWidget$SyntheticFiller,True,inner class of a.a.a.b.c.b.a.i
+a.a.a.b.c.b.a.j,a.a.a.b.c.b.a,mx.addon.gui.setting.SliderSettingWidget,mx.addon.gui.setting,SliderSettingWidget,False,手工语义命名
+a.a.a.b.c.b.a.k,a.a.a.b.c.b.a,mx.addon.gui.setting.EnumSettingWidget,mx.addon.gui.setting,EnumSettingWidget,False,手工语义命名
+a.a.a.b.c.b.b,a.a.a.b.c.b,mx.addon.gui.setting.SettingSection,mx.addon.gui.setting,SettingSection,False,手工语义命名
+a.a.a.b.c.c,a.a.a.b.c,mx.addon.gui.LoadingScreen,mx.addon.gui,LoadingScreen,False,手工语义命名
+a.a.a.b.c.c.a,a.a.a.b.c.c,mx.addon.gui.font.GlyphWidthMap,mx.addon.gui.font,GlyphWidthMap,False,手工语义命名
+a.a.a.b.c.c.b,a.a.a.b.c.c,mx.addon.gui.font.ClientFontManager,mx.addon.gui.font,ClientFontManager,False,手工语义命名
+a.a.a.b.c.c.c,a.a.a.b.c.c,mx.addon.gui.font.FontAtlas,mx.addon.gui.font,FontAtlas,False,手工语义命名
+a.a.a.b.c.c.d,a.a.a.b.c.c,mx.addon.gui.font.FontGlyph,mx.addon.gui.font,FontGlyph,False,手工语义命名
+a.a.a.b.c.c.e,a.a.a.b.c.c,mx.addon.gui.font.FontGlyphMetrics,mx.addon.gui.font,FontGlyphMetrics,False,手工语义命名
+a.a.a.b.c.d,a.a.a.b.c,mx.addon.gui.ClickGuiController,mx.addon.gui,ClickGuiController,False,手工语义命名
+a.a.a.b.c.d.a,a.a.a.b.c.d,mx.addon.gui.hud.WatermarkHudConfig,mx.addon.gui.hud,WatermarkHudConfig,False,手工语义命名
+a.a.a.b.c.d.b,a.a.a.b.c.d,mx.addon.gui.hud.InventoryViewerHudConfig,mx.addon.gui.hud,InventoryViewerHudConfig,False,手工语义命名
+a.a.a.b.c.d.c,a.a.a.b.c.d,mx.addon.gui.hud.PlayerInfoHudConfig,mx.addon.gui.hud,PlayerInfoHudConfig,False,手工语义命名
+a.a.a.b.c.d.d,a.a.a.b.c.d,mx.addon.gui.hud.HudKeybindConfig,mx.addon.gui.hud,HudKeybindConfig,False,手工语义命名
+a.a.a.b.c.d.e,a.a.a.b.c.d,mx.addon.gui.hud.TargetHudConfig,mx.addon.gui.hud,TargetHudConfig,False,手工语义命名
+a.a.a.b.c.d.f,a.a.a.b.c.d,mx.addon.gui.hud.TotemHudConfig,mx.addon.gui.hud,TotemHudConfig,False,手工语义命名
+a.a.a.b.c.d.g,a.a.a.b.c.d,mx.addon.gui.hud.PlayerDollHudConfig,mx.addon.gui.hud,PlayerDollHudConfig,False,手工语义命名
+a.a.a.b.c.d.h,a.a.a.b.c.d,mx.addon.gui.hud.PotionHudConfig,mx.addon.gui.hud,PotionHudConfig,False,手工语义命名
+a.a.a.b.c.d.i,a.a.a.b.c.d,mx.addon.gui.hud.ArmorHudConfig,mx.addon.gui.hud,ArmorHudConfig,False,手工语义命名
+a.a.a.b.c.d.j,a.a.a.b.c.d,mx.addon.gui.hud.TurtleHudConfig,mx.addon.gui.hud,TurtleHudConfig,False,手工语义命名
+a.a.a.b.c.d.k,a.a.a.b.c.d,mx.addon.gui.hud.RadarHudConfig,mx.addon.gui.hud,RadarHudConfig,False,手工语义命名
+a.a.a.b.c.e,a.a.a.b.c,mx.addon.gui.FlatButtonWidget,mx.addon.gui,FlatButtonWidget,False,手工语义命名
+a.a.a.b.c.e.a,a.a.a.b.c.e,mx.addon.gui.hud.HudPanelBase,mx.addon.gui.hud,HudPanelBase,False,手工语义命名
+a.a.a.b.c.f,a.a.a.b.c,mx.addon.gui.CategoryPanel,mx.addon.gui,CategoryPanel,False,手工语义命名
+a.a.a.b.c.f.a,a.a.a.b.c.f,mx.addon.gui.screen.CustomWindowsScreen,mx.addon.gui.screen,CustomWindowsScreen,False,手工语义命名
+a.a.a.b.c.f.a.a,a.a.a.b.c.f.a,mx.addon.gui.screen.ItemSearchListWidget,mx.addon.gui.screen,ItemSearchListWidget,False,手工语义命名
+a.a.a.b.c.f.a.b,a.a.a.b.c.f.a,mx.addon.gui.screen.ItemSearchEntry,mx.addon.gui.screen,ItemSearchEntry,False,手工语义命名
+a.a.a.b.c.f.b,a.a.a.b.c.f,mx.addon.gui.screen.CustomWindowsManager,mx.addon.gui.screen,CustomWindowsManager,False,手工语义命名
+a.a.a.b.c.g,a.a.a.b.c,mx.addon.gui.TargetSelector,mx.addon.gui,TargetSelector,False,手工语义命名
+a.a.a.b.c.h,a.a.a.b.c,mx.addon.gui.ShulkerBoxPreviewScreen,mx.addon.gui,ShulkerBoxPreviewScreen,False,手工语义命名
+a.a.a.b.c.i,a.a.a.b.c,mx.addon.gui.ClickGuiScreen,mx.addon.gui,ClickGuiScreen,False,手工语义命名
+a.a.a.c.a,a.a.a.c,mx.addon.config.MxPaths,mx.addon.config,MxPaths,False,手工语义命名
+a.a.a.c.a.A,a.a.a.c.a,mx.addon.manager.HudAnchor,mx.addon.manager,HudAnchor,False,手工语义命名
+a.a.a.c.a.B,a.a.a.c.a,mx.addon.manager.ShaderPostEffect,mx.addon.manager,ShaderPostEffect,False,手工语义命名
+a.a.a.c.a.B$B,a.a.a.c.a,mx.addon.manager.ShaderPostEffect.SyntheticFiller,mx.addon.manager,ShaderPostEffect$SyntheticFiller,True,inner class of a.a.a.c.a.B
+a.a.a.c.a.C,a.a.a.c.a,mx.addon.manager.FriendManager,mx.addon.manager,FriendManager,False,FriendManager - friends.txt / forced_friends.txt / friend 分组管理
+a.a.a.c.a.C$m,a.a.a.c.a,mx.addon.manager.FriendManager.SyntheticFillerA,mx.addon.manager,FriendManager$SyntheticFillerA,True,inner class of a.a.a.c.a.C
+a.a.a.c.a.C$o,a.a.a.c.a,mx.addon.manager.FriendManager.SyntheticFillerB,mx.addon.manager,FriendManager$SyntheticFillerB,True,inner class of a.a.a.c.a.C
+a.a.a.c.a.D,a.a.a.c.a,mx.addon.manager.FriendGroupList,mx.addon.manager,FriendGroupList,False,手工语义命名
+a.a.a.c.a.E,a.a.a.c.a,mx.addon.manager.BlockBreakEntry,mx.addon.manager,BlockBreakEntry,False,ManagerSupport helper
+a.a.a.c.a.F,a.a.a.c.a,mx.addon.manager.HudRect,mx.addon.manager,HudRect,False,手工语义命名
+a.a.a.c.a.G,a.a.a.c.a,mx.addon.manager.CommandManager,mx.addon.manager,CommandManager,False,CommandManager - 命令注册、前缀与 help 分发
+a.a.a.c.a.H,a.a.a.c.a,mx.addon.manager.ServerTpsManager,mx.addon.manager,ServerTpsManager,False,ManagerSupport helper
+a.a.a.c.a.I,a.a.a.c.a,mx.addon.manager.RenderStateHolder,mx.addon.manager,RenderStateHolder,False,手工语义命名
+a.a.a.c.a.J,a.a.a.c.a,mx.addon.manager.BlurShaderConfig,mx.addon.manager,BlurShaderConfig,False,BlurShaderConfig - blurarea 后处理参数与 uniform 配置
+a.a.a.c.a.J$f,a.a.a.c.a,mx.addon.manager.BlurShaderConfig.SyntheticFiller,mx.addon.manager,BlurShaderConfig$SyntheticFiller,True,inner class of a.a.a.c.a.J
+a.a.a.c.a.a,a.a.a.c.a,mx.addon.manager.ConfigStore,mx.addon.manager,ConfigStore,False,手工语义命名
+a.a.a.c.a.b,a.a.a.c.a,mx.addon.manager.RateCounter,mx.addon.manager,RateCounter,False,ManagerSupport helper
+a.a.a.c.a.c,a.a.a.c.a,mx.addon.manager.BlockInteractionUtils,mx.addon.manager,BlockInteractionUtils,False,手工语义命名
+a.a.a.c.a.d,a.a.a.c.a,mx.addon.manager.ShaderStyle,mx.addon.manager,ShaderStyle,False,手工语义命名
+a.a.a.c.a.e,a.a.a.c.a,mx.addon.manager.EntityTracker,mx.addon.manager,EntityTracker,False,ManagerSupport helper
+a.a.a.c.a.f,a.a.a.c.a,mx.addon.manager.CombatEventManager,mx.addon.manager,CombatEventManager,False,手工语义命名
+a.a.a.c.a.g,a.a.a.c.a,mx.addon.manager.DualFontRenderer,mx.addon.manager,DualFontRenderer,False,ManagerSupport helper
+a.a.a.c.a.h,a.a.a.c.a,mx.addon.manager.CompositeFontRenderer,mx.addon.manager,CompositeFontRenderer,False,ManagerSupport helper
+a.a.a.c.a.i,a.a.a.c.a,mx.addon.manager.BlockPlacementManager,mx.addon.manager,BlockPlacementManager,False,手工语义命名
+a.a.a.c.a.j,a.a.a.c.a,mx.addon.manager.ItemTradeManager,mx.addon.manager,ItemTradeManager,False,ItemTradeManager - trades.txt 与物品本地化名映射
+a.a.a.c.a.k,a.a.a.c.a,mx.addon.manager.TradeEntry,mx.addon.manager,TradeEntry,False,手工语义命名
+a.a.a.c.a.l,a.a.a.c.a,mx.addon.manager.FontManager,mx.addon.manager,FontManager,False,FontManager - 系统/资源字体选择与缓存
+a.a.a.c.a.m,a.a.a.c.a,mx.addon.manager.ClientSettingStyleSwitchMap,mx.addon.manager,ClientSettingStyleSwitchMap,False,ManagerSupport helper
+a.a.a.c.a.n,a.a.a.c.a,mx.addon.manager.PlayerStatsManager,mx.addon.manager,PlayerStatsManager,False,PlayerStatsManager - 玩家 ping/计数/信息处理
+a.a.a.c.a.o,a.a.a.c.a,mx.addon.manager.ShaderManager,mx.addon.manager,ShaderManager,False,ShaderManager - Satin/原版后处理着色器与 uniform 管理
+a.a.a.c.a.p,a.a.a.c.a,mx.addon.manager.TimerManager,mx.addon.manager,TimerManager,False,TimerManager - 全局计时倍率 get/set
+a.a.a.c.a.q,a.a.a.c.a,mx.addon.manager.EnemyManager,mx.addon.manager,EnemyManager,False,EnemyManager - enemies.txt / enemy 分组管理
+a.a.a.c.a.r,a.a.a.c.a,mx.addon.manager.TaskScheduler,mx.addon.manager,TaskScheduler,False,TaskScheduler - Runnable 前后置任务调度
+a.a.a.c.a.s,a.a.a.c.a,mx.addon.manager.ResourceFontRenderer,mx.addon.manager,ResourceFontRenderer,False,ManagerSupport helper
+a.a.a.c.a.t,a.a.a.c.a,mx.addon.manager.NamedFontRenderer,mx.addon.manager,NamedFontRenderer,False,ManagerSupport helper
+a.a.a.c.a.u,a.a.a.c.a,mx.addon.manager.LanguageManager,mx.addon.manager,LanguageManager,False,LanguageManager - language.txt 翻译键值加载/保存
+a.a.a.c.a.v,a.a.a.c.a,mx.addon.manager.KitManager,mx.addon.manager,KitManager,False,KitManager - .kit 文件与 kits/cleaner 配置
+a.a.a.c.a.w,a.a.a.c.a,mx.addon.manager.ModuleManager,mx.addon.manager,ModuleManager,False,ModuleManager - 模块注册、按名查找、列表管理、渲染调度
+a.a.a.c.a.w$ac,a.a.a.c.a,mx.addon.manager.ModuleManager.SyntheticFiller,mx.addon.manager,ModuleManager$SyntheticFiller,True,inner class of a.a.a.c.a.w
+a.a.a.c.a.x,a.a.a.c.a,mx.addon.manager.RotationMathManager,mx.addon.manager,RotationMathManager,False,RotationMathManager - Vec3d/角度/射线与朝向计算
+a.a.a.c.a.y,a.a.a.c.a,mx.addon.manager.HudThemeColors,mx.addon.manager,HudThemeColors,False,手工语义命名
+a.a.a.c.a.z,a.a.a.c.a,mx.addon.manager.ConfigManager,mx.addon.manager,ConfigManager,False,ConfigManager - options.txt / bindings.txt 读写与 HUD 坐标键管理
+a.a.a.c.a.z$K,a.a.a.c.a,mx.addon.manager.ConfigManager.SyntheticFiller,mx.addon.manager,ConfigManager$SyntheticFiller,True,inner class of a.a.a.c.a.z
+dev.mx.addon.Addon,dev.mx.addon,mx.addon.MxAddon,mx.addon,MxAddon,False,Addon - Fabric ModInitializer 入口，初始化管理器并向事件总线注册对象
+dev.mx.addon.asm.accessors.aa,dev.mx.addon.asm.accessors,mx.addon.accessor.PlayerModelAccessor,mx.addon.accessor,PlayerModelAccessor,False,Accessor；目标 net/minecraft/client/model/PlayerModel
+dev.mx.addon.asm.accessors.ay,dev.mx.addon.asm.accessors,mx.addon.accessor.ModelPartCubeAccessor,mx.addon.accessor,ModelPartCubeAccessor,False,Accessor；目标 net/minecraft/client/model/geom/ModelPart$Cube
+dev.mx.addon.asm.accessors.gj,dev.mx.addon.asm.accessors,mx.addon.accessor.EntityAccessor,mx.addon.accessor,EntityAccessor,False,Accessor；目标 net/minecraft/world/entity/Entity
+dev.mx.addon.asm.accessors.go,dev.mx.addon.asm.accessors,mx.addon.accessor.ServerboundContainerClosePacketAccessor,mx.addon.accessor,ServerboundContainerClosePacketAccessor,False,Accessor；目标 net/minecraft/network/protocol/game/ServerboundContainerClosePacket
+dev.mx.addon.asm.accessors.gp,dev.mx.addon.asm.accessors,mx.addon.accessor.CreativeModeInventoryScreenAccessor,mx.addon.accessor,CreativeModeInventoryScreenAccessor,False,Accessor；目标 net/minecraft/client/gui/screens/inventory/CreativeModeInventoryScreen
+dev.mx.addon.asm.accessors.gp$kp,dev.mx.addon.asm.accessors,mx.addon.accessor.CreativeModeInventoryScreenAccessor.SyntheticFiller,mx.addon.accessor,CreativeModeInventoryScreenAccessor$SyntheticFiller,True,inner class of dev.mx.addon.asm.accessors.gp
+dev.mx.addon.asm.accessors.gs,dev.mx.addon.asm.accessors,mx.addon.accessor.ServerboundSwingPacketAccessor,mx.addon.accessor,ServerboundSwingPacketAccessor,False,Accessor；目标 net/minecraft/network/protocol/game/ServerboundSwingPacket
+dev.mx.addon.asm.accessors.gs$A,dev.mx.addon.asm.accessors,mx.addon.accessor.ServerboundSwingPacketAccessor.SyntheticFiller,mx.addon.accessor,ServerboundSwingPacketAccessor$SyntheticFiller,True,inner class of dev.mx.addon.asm.accessors.gs
+dev.mx.addon.asm.accessors.hr,dev.mx.addon.asm.accessors,mx.addon.accessor.MinecraftAccessor,mx.addon.accessor,MinecraftAccessor,False,Accessor；目标 net/minecraft/client/Minecraft
+dev.mx.addon.asm.accessors.ht,dev.mx.addon.asm.accessors,mx.addon.accessor.HorseInventoryMenuAccessor,mx.addon.accessor,HorseInventoryMenuAccessor,False,Accessor；目标 net/minecraft/world/inventory/HorseInventoryMenu
+dev.mx.addon.asm.accessors.ib,dev.mx.addon.asm.accessors,mx.addon.accessor.ExplosionAccessor,mx.addon.accessor,ExplosionAccessor,False,Accessor；目标 net/minecraft/world/level/Explosion
+dev.mx.addon.asm.accessors.ib$aL,dev.mx.addon.asm.accessors,mx.addon.accessor.ExplosionAccessor.SyntheticFiller,mx.addon.accessor,ExplosionAccessor$SyntheticFiller,True,inner class of dev.mx.addon.asm.accessors.ib
+dev.mx.addon.asm.accessors.ja,dev.mx.addon.asm.accessors,mx.addon.accessor.ModelPartAccessor,mx.addon.accessor,ModelPartAccessor,False,Accessor；目标 net/minecraft/client/model/geom/ModelPart
+dev.mx.addon.asm.accessors.jh,dev.mx.addon.asm.accessors,mx.addon.accessor.ServerboundPongPacketAccessor,mx.addon.accessor,ServerboundPongPacketAccessor,False,Accessor；目标 net/minecraft/network/protocol/common/ServerboundPongPacket
+dev.mx.addon.asm.accessors.ke,dev.mx.addon.asm.accessors,mx.addon.accessor.PostPassAccessor,mx.addon.accessor,PostPassAccessor,False,Accessor；目标 net/minecraft/client/renderer/PostPass
+dev.mx.addon.asm.accessors.kp,dev.mx.addon.asm.accessors,mx.addon.accessor.ScreenAccessor,mx.addon.accessor,ScreenAccessor,False,Accessor；目标 net/minecraft/client/gui/screens/Screen
+dev.mx.addon.asm.accessors.ln,dev.mx.addon.asm.accessors,mx.addon.accessor.ItemInHandRendererAccessor,mx.addon.accessor,ItemInHandRendererAccessor,False,Accessor；目标 net/minecraft/client/renderer/ItemInHandRenderer
+dev.mx.addon.asm.accessors.lz,dev.mx.addon.asm.accessors,mx.addon.accessor.FireworkRocketEntityAccessor,mx.addon.accessor,FireworkRocketEntityAccessor,False,Accessor；目标 net/minecraft/world/entity/projectile/FireworkRocketEntity
+dev.mx.addon.asm.accessors.mx,dev.mx.addon.asm.accessors,mx.addon.accessor.LocalPlayerAccessor,mx.addon.accessor,LocalPlayerAccessor,False,Accessor；目标 net/minecraft/client/player/LocalPlayer
+dev.mx.addon.asm.accessors.my,dev.mx.addon.asm.accessors,mx.addon.accessor.ServerboundMovePlayerPacketAccessor,mx.addon.accessor,ServerboundMovePlayerPacketAccessor,False,Accessor；目标 net/minecraft/network/protocol/game/ServerboundMovePlayerPacket
+dev.mx.addon.asm.accessors.nb,dev.mx.addon.asm.accessors,mx.addon.accessor.ItemContainerContentsAccessor,mx.addon.accessor,ItemContainerContentsAccessor,False,Accessor；目标 net/minecraft/world/item/component/ItemContainerContents
+dev.mx.addon.asm.accessors.nq,dev.mx.addon.asm.accessors,mx.addon.accessor.ClientboundExplodePacketAccessor,mx.addon.accessor,ClientboundExplodePacketAccessor,False,Accessor；目标 net/minecraft/network/protocol/game/ClientboundExplodePacket
+dev.mx.addon.asm.accessors.oa,dev.mx.addon.asm.accessors,mx.addon.accessor.ChatComponentAccessor,mx.addon.accessor,ChatComponentAccessor,False,Accessor；目标 net/minecraft/client/gui/components/ChatComponent
+dev.mx.addon.asm.accessors.oj,dev.mx.addon.asm.accessors,mx.addon.accessor.LivingEntityAccessor,mx.addon.accessor,LivingEntityAccessor,False,Accessor；目标 net/minecraft/world/entity/LivingEntity
+dev.mx.addon.asm.accessors.po,dev.mx.addon.asm.accessors,mx.addon.accessor.ClientboundPlayerPositionPacketAccessor,mx.addon.accessor,ClientboundPlayerPositionPacketAccessor,False,Accessor；目标 net/minecraft/network/protocol/game/ClientboundPlayerPositionPacket
+dev.mx.addon.asm.accessors.pz,dev.mx.addon.asm.accessors,mx.addon.accessor.Vec3Accessor,mx.addon.accessor,Vec3Accessor,False,Accessor；目标 net/minecraft/world/phys/Vec3
+dev.mx.addon.asm.accessors.qu,dev.mx.addon.asm.accessors,mx.addon.accessor.AbstractContainerMenuAccessor,mx.addon.accessor,AbstractContainerMenuAccessor,False,Accessor；目标 net/minecraft/world/inventory/AbstractContainerMenu
+dev.mx.addon.asm.accessors.qw,dev.mx.addon.asm.accessors,mx.addon.accessor.ServerboundUseItemOnPacketAccessor,mx.addon.accessor,ServerboundUseItemOnPacketAccessor,False,Accessor；目标 net/minecraft/network/protocol/game/ServerboundUseItemOnPacket
+dev.mx.addon.asm.accessors.sb,dev.mx.addon.asm.accessors,mx.addon.accessor.MappedRegistryAccessor,mx.addon.accessor,MappedRegistryAccessor,False,Accessor；目标 net/minecraft/core/MappedRegistry
+dev.mx.addon.asm.accessors.sk,dev.mx.addon.asm.accessors,mx.addon.accessor.GameRendererAccessor,mx.addon.accessor,GameRendererAccessor,False,Accessor；目标 net/minecraft/client/renderer/GameRenderer
+dev.mx.addon.asm.accessors.sx,dev.mx.addon.asm.accessors,mx.addon.accessor.PostChainAccessor,mx.addon.accessor,PostChainAccessor,False,Accessor；目标 net/minecraft/client/renderer/PostChain
+dev.mx.addon.asm.accessors.sx$v,dev.mx.addon.asm.accessors,mx.addon.accessor.PostChainAccessor.SyntheticFiller,mx.addon.accessor,PostChainAccessor$SyntheticFiller,True,inner class of dev.mx.addon.asm.accessors.sx
+dev.mx.addon.asm.accessors.tl,dev.mx.addon.asm.accessors,mx.addon.accessor.ItemRendererAccessor,mx.addon.accessor,ItemRendererAccessor,False,Accessor；目标 net/minecraft/client/renderer/entity/ItemRenderer
+dev.mx.addon.asm.accessors.ug,dev.mx.addon.asm.accessors,mx.addon.accessor.ServerboundUseItemPacketAccessor,mx.addon.accessor,ServerboundUseItemPacketAccessor,False,Accessor；目标 net/minecraft/network/protocol/game/ServerboundUseItemPacket
+dev.mx.addon.asm.accessors.ur,dev.mx.addon.asm.accessors,mx.addon.accessor.ServerboundPlayerActionPacketAccessor,mx.addon.accessor,ServerboundPlayerActionPacketAccessor,False,Accessor；目标 net/minecraft/network/protocol/game/ServerboundPlayerActionPacket
+dev.mx.addon.asm.accessors.vl,dev.mx.addon.asm.accessors,mx.addon.accessor.MultiPlayerGameModeAccessor,mx.addon.accessor,MultiPlayerGameModeAccessor,False,Accessor；目标 net/minecraft/client/multiplayer/MultiPlayerGameMode
+dev.mx.addon.asm.accessors.vv,dev.mx.addon.asm.accessors,mx.addon.accessor.NativeImageAccessor,mx.addon.accessor,NativeImageAccessor,False,Accessor；目标 com/mojang/blaze3d/platform/NativeImage
+dev.mx.addon.asm.accessors.vw,dev.mx.addon.asm.accessors,mx.addon.accessor.ServerboundSetCarriedItemPacketAccessor,mx.addon.accessor,ServerboundSetCarriedItemPacketAccessor,False,Accessor；目标 net/minecraft/network/protocol/game/ServerboundSetCarriedItemPacket
+dev.mx.addon.asm.accessors.yd,dev.mx.addon.asm.accessors,mx.addon.accessor.ClientboundSetEntityMotionPacketAccessor,mx.addon.accessor,ClientboundSetEntityMotionPacketAccessor,False,Accessor；目标 net/minecraft/network/protocol/game/ClientboundSetEntityMotionPacket
+dev.mx.addon.asm.accessors.zm,dev.mx.addon.asm.accessors,mx.addon.accessor.ServerboundInteractPacketAccessor,mx.addon.accessor,ServerboundInteractPacketAccessor,False,Accessor；目标 net/minecraft/network/protocol/game/ServerboundInteractPacket
+dev.mx.addon.asm.mixins.NotebotSignMixin,dev.mx.addon.asm.mixins,mx.addon.mixin.AbstractSignEditScreenMixin,mx.addon.mixin,AbstractSignEditScreenMixin,False,Mixin；目标 net/minecraft/client/gui/screens/inventory/AbstractSignEditScreen
+dev.mx.addon.asm.mixins.ab,dev.mx.addon.asm.mixins,mx.addon.mixin.EntityMixin,mx.addon.mixin,EntityMixin,False,Mixin；目标 net/minecraft/world/entity/Entity
+dev.mx.addon.asm.mixins.af,dev.mx.addon.asm.mixins,mx.addon.mixin.HumanoidModelMixin,mx.addon.mixin,HumanoidModelMixin,False,Mixin；目标 net/minecraft/client/model/HumanoidModel
+dev.mx.addon.asm.mixins.at,dev.mx.addon.asm.mixins,mx.addon.mixin.LightTextureMixin,mx.addon.mixin,LightTextureMixin,False,Mixin；目标 net/minecraft/client/renderer/LightTexture
+dev.mx.addon.asm.mixins.bk,dev.mx.addon.asm.mixins,mx.addon.mixin.ItemEntityRendererMixin,mx.addon.mixin,ItemEntityRendererMixin,False,Mixin；目标 net/minecraft/client/renderer/entity/ItemEntityRenderer
+dev.mx.addon.asm.mixins.bp,dev.mx.addon.asm.mixins,mx.addon.mixin.BlockMixin,mx.addon.mixin,BlockMixin,False,Mixin；目标 net/minecraft/world/level/block/Block
+dev.mx.addon.asm.mixins.bq,dev.mx.addon.asm.mixins,mx.addon.mixin.LivingEntityRendererMixin,mx.addon.mixin,LivingEntityRendererMixin,False,Mixin；目标 net/minecraft/client/renderer/entity/LivingEntityRenderer
+dev.mx.addon.asm.mixins.bq$hm,dev.mx.addon.asm.mixins,mx.addon.mixin.LivingEntityRendererMixin.SyntheticFiller,mx.addon.mixin,LivingEntityRendererMixin$SyntheticFiller,True,inner class of dev.mx.addon.asm.mixins.bq
+dev.mx.addon.asm.mixins.bw,dev.mx.addon.asm.mixins,mx.addon.mixin.ItemRendererMixin,mx.addon.mixin,ItemRendererMixin,False,Mixin；目标 net/minecraft/client/renderer/entity/ItemRenderer
+dev.mx.addon.asm.mixins.ci,dev.mx.addon.asm.mixins,mx.addon.mixin.HumanoidArmorLayerMixin,mx.addon.mixin,HumanoidArmorLayerMixin,False,Mixin；目标 net/minecraft/client/renderer/entity/layers/HumanoidArmorLayer
+dev.mx.addon.asm.mixins.ci$g,dev.mx.addon.asm.mixins,mx.addon.mixin.HumanoidArmorLayerMixin.SyntheticFiller,mx.addon.mixin,HumanoidArmorLayerMixin$SyntheticFiller,True,inner class of dev.mx.addon.asm.mixins.ci
+dev.mx.addon.asm.mixins.ct,dev.mx.addon.asm.mixins,mx.addon.mixin.ScreenMixin,mx.addon.mixin,ScreenMixin,False,Mixin；目标 net/minecraft/client/gui/screens/Screen
+dev.mx.addon.asm.mixins.cz,dev.mx.addon.asm.mixins,mx.addon.mixin.WebBlockMixin,mx.addon.mixin,WebBlockMixin,False,Mixin；目标 net/minecraft/world/level/block/WebBlock
+dev.mx.addon.asm.mixins.dg,dev.mx.addon.asm.mixins,mx.addon.mixin.PlayerMixin,mx.addon.mixin,PlayerMixin,False,Mixin；目标 net/minecraft/world/entity/player/Player
+dev.mx.addon.asm.mixins.dm,dev.mx.addon.asm.mixins,mx.addon.mixin.DeltaTrackerTimerMixin,mx.addon.mixin,DeltaTrackerTimerMixin,False,Mixin；目标 net/minecraft/client/DeltaTracker$Timer
+dev.mx.addon.asm.mixins.eb,dev.mx.addon.asm.mixins,mx.addon.mixin.KeyboardInputMixin,mx.addon.mixin,KeyboardInputMixin,False,Mixin；目标 net/minecraft/client/player/KeyboardInput
+dev.mx.addon.asm.mixins.eb$p,dev.mx.addon.asm.mixins,mx.addon.mixin.KeyboardInputMixin.SyntheticFiller,mx.addon.mixin,KeyboardInputMixin$SyntheticFiller,True,inner class of dev.mx.addon.asm.mixins.eb
+dev.mx.addon.asm.mixins.en,dev.mx.addon.asm.mixins,mx.addon.mixin.ChatComponentMixin,mx.addon.mixin,ChatComponentMixin,False,Mixin；目标 net/minecraft/client/gui/components/ChatComponent
+dev.mx.addon.asm.mixins.et,dev.mx.addon.asm.mixins,mx.addon.mixin.CameraMixin,mx.addon.mixin,CameraMixin,False,Mixin；目标 net/minecraft/client/Camera
+dev.mx.addon.asm.mixins.ey,dev.mx.addon.asm.mixins,mx.addon.mixin.ElytraLayerMixin,mx.addon.mixin,ElytraLayerMixin,False,Mixin；目标 net/minecraft/client/renderer/entity/layers/ElytraLayer
+dev.mx.addon.asm.mixins.fc,dev.mx.addon.asm.mixins,mx.addon.mixin.FireworkRocketEntityMixin,mx.addon.mixin,FireworkRocketEntityMixin,False,Mixin；目标 net/minecraft/world/entity/projectile/FireworkRocketEntity
+dev.mx.addon.asm.mixins.fp,dev.mx.addon.asm.mixins,mx.addon.mixin.PlayerTabOverlayMixin,mx.addon.mixin,PlayerTabOverlayMixin,False,Mixin；目标 net/minecraft/client/gui/components/PlayerTabOverlay
+dev.mx.addon.asm.mixins.gb,dev.mx.addon.asm.mixins,mx.addon.mixin.GameRendererMixin,mx.addon.mixin,GameRendererMixin,False,Mixin；目标 net/minecraft/client/renderer/GameRenderer
+dev.mx.addon.asm.mixins.gb$v,dev.mx.addon.asm.mixins,mx.addon.mixin.GameRendererMixin.SyntheticFiller,mx.addon.mixin,GameRendererMixin$SyntheticFiller,True,inner class of dev.mx.addon.asm.mixins.gb
+dev.mx.addon.asm.mixins.he,dev.mx.addon.asm.mixins,mx.addon.mixin.TitleScreenMixin,mx.addon.mixin,TitleScreenMixin,False,Mixin；目标 net/minecraft/client/gui/screens/TitleScreen
+dev.mx.addon.asm.mixins.hh,dev.mx.addon.asm.mixins,mx.addon.mixin.BiomeMixin,mx.addon.mixin,BiomeMixin,False,Mixin；目标 net/minecraft/world/level/biome/Biome
+dev.mx.addon.asm.mixins.hh$a,dev.mx.addon.asm.mixins,mx.addon.mixin.BiomeMixin.SyntheticFiller,mx.addon.mixin,BiomeMixin$SyntheticFiller,True,inner class of dev.mx.addon.asm.mixins.hh
+dev.mx.addon.asm.mixins.hj,dev.mx.addon.asm.mixins,mx.addon.mixin.MouseHandlerMixin,mx.addon.mixin,MouseHandlerMixin,False,Mixin；目标 net/minecraft/client/MouseHandler
+dev.mx.addon.asm.mixins.hm,dev.mx.addon.asm.mixins,mx.addon.mixin.GuiMessageMixin,mx.addon.mixin,GuiMessageMixin,False,Mixin；目标 net/minecraft/client/GuiMessage
+dev.mx.addon.asm.mixins.ho,dev.mx.addon.asm.mixins,mx.addon.mixin.PaintingRendererMixin,mx.addon.mixin,PaintingRendererMixin,False,Mixin；目标 net/minecraft/client/renderer/entity/PaintingRenderer
+dev.mx.addon.asm.mixins.ho$d,dev.mx.addon.asm.mixins,mx.addon.mixin.PaintingRendererMixin.SyntheticFiller,mx.addon.mixin,PaintingRendererMixin$SyntheticFiller,True,inner class of dev.mx.addon.asm.mixins.ho
+dev.mx.addon.asm.mixins.ie,dev.mx.addon.asm.mixins,mx.addon.mixin.ServerboundPlayerActionPacketMixin,mx.addon.mixin,ServerboundPlayerActionPacketMixin,False,Mixin；目标 net/minecraft/network/protocol/game/ServerboundPlayerActionPacket
+dev.mx.addon.asm.mixins.ig,dev.mx.addon.asm.mixins,mx.addon.mixin.GuiMessageLineMixin,mx.addon.mixin,GuiMessageLineMixin,False,Mixin；目标 net/minecraft/client/GuiMessage$Line
+dev.mx.addon.asm.mixins.jg,dev.mx.addon.asm.mixins,mx.addon.mixin.MultiPlayerGameModeMixin,mx.addon.mixin,MultiPlayerGameModeMixin,False,Mixin；目标 net/minecraft/client/multiplayer/MultiPlayerGameMode
+dev.mx.addon.asm.mixins.jo,dev.mx.addon.asm.mixins,mx.addon.mixin.BlockEntityRenderDispatcherMixin,mx.addon.mixin,BlockEntityRenderDispatcherMixin,False,Mixin；目标 net/minecraft/client/renderer/blockentity/BlockEntityRenderDispatcher
+dev.mx.addon.asm.mixins.kn,dev.mx.addon.asm.mixins,mx.addon.mixin.MainMixin,mx.addon.mixin,MainMixin,False,Mixin；目标 net/minecraft/client/main/Main
+dev.mx.addon.asm.mixins.kq,dev.mx.addon.asm.mixins,mx.addon.mixin.BlockBehaviourMixin,mx.addon.mixin,BlockBehaviourMixin,False,Mixin；目标 net/minecraft/world/level/block/state/BlockBehaviour
+dev.mx.addon.asm.mixins.mm,dev.mx.addon.asm.mixins,mx.addon.mixin.FogRendererMixin,mx.addon.mixin,FogRendererMixin,False,Mixin；目标 net/minecraft/client/renderer/FogRenderer
+dev.mx.addon.asm.mixins.mn,dev.mx.addon.asm.mixins,mx.addon.mixin.MinecraftMixin,mx.addon.mixin,MinecraftMixin,False,Mixin；目标 net/minecraft/client/Minecraft
+dev.mx.addon.asm.mixins.mo,dev.mx.addon.asm.mixins,mx.addon.mixin.EntityRendererMixin,mx.addon.mixin,EntityRendererMixin,False,Mixin；目标 net/minecraft/client/renderer/entity/EntityRenderer
+dev.mx.addon.asm.mixins.np,dev.mx.addon.asm.mixins,mx.addon.mixin.ClientLevelMixin,mx.addon.mixin,ClientLevelMixin,False,Mixin；目标 net/minecraft/client/multiplayer/ClientLevel
+dev.mx.addon.asm.mixins.np$D,dev.mx.addon.asm.mixins,mx.addon.mixin.ClientLevelMixin.SyntheticFiller,mx.addon.mixin,ClientLevelMixin$SyntheticFiller,True,inner class of dev.mx.addon.asm.mixins.np
+dev.mx.addon.asm.mixins.od,dev.mx.addon.asm.mixins,mx.addon.mixin.ClientPacketListenerMixin,mx.addon.mixin,ClientPacketListenerMixin,False,Mixin；目标 net/minecraft/client/multiplayer/ClientPacketListener
+dev.mx.addon.asm.mixins.oi,dev.mx.addon.asm.mixins,mx.addon.mixin.ModelBakeryMixin,mx.addon.mixin,ModelBakeryMixin,False,Mixin；目标 net/minecraft/client/resources/model/ModelBakery
+dev.mx.addon.asm.mixins.oi$aj,dev.mx.addon.asm.mixins,mx.addon.mixin.ModelBakeryMixin.SyntheticFiller,mx.addon.mixin,ModelBakeryMixin$SyntheticFiller,True,inner class of dev.mx.addon.asm.mixins.oi
+dev.mx.addon.asm.mixins.os,dev.mx.addon.asm.mixins,mx.addon.mixin.BlockStateMixin,mx.addon.mixin,BlockStateMixin,False,Mixin；目标 net/minecraft/world/level/block/state/BlockState
+dev.mx.addon.asm.mixins.pb,dev.mx.addon.asm.mixins,mx.addon.mixin.ToastComponentMixin,mx.addon.mixin,ToastComponentMixin,False,Mixin；目标 net/minecraft/client/gui/components/toasts/ToastComponent
+dev.mx.addon.asm.mixins.pl,dev.mx.addon.asm.mixins,mx.addon.mixin.ConnectScreenMixin,mx.addon.mixin,ConnectScreenMixin,False,Mixin；目标 net/minecraft/client/gui/screens/ConnectScreen
+dev.mx.addon.asm.mixins.qa,dev.mx.addon.asm.mixins,mx.addon.mixin.WindowMixin,mx.addon.mixin,WindowMixin,False,Mixin；目标 com/mojang/blaze3d/platform/Window
+dev.mx.addon.asm.mixins.qf,dev.mx.addon.asm.mixins,mx.addon.mixin.PostChainMixin,mx.addon.mixin,PostChainMixin,False,Mixin；目标 net/minecraft/client/renderer/PostChain
+dev.mx.addon.asm.mixins.qk,dev.mx.addon.asm.mixins,mx.addon.mixin.ItemInHandRendererMixin,mx.addon.mixin,ItemInHandRendererMixin,False,Mixin；目标 net/minecraft/client/renderer/ItemInHandRenderer
+dev.mx.addon.asm.mixins.qq,dev.mx.addon.asm.mixins,mx.addon.mixin.BiomeSpecialEffectsMixin,mx.addon.mixin,BiomeSpecialEffectsMixin,False,Mixin；目标 net/minecraft/world/level/biome/BiomeSpecialEffects
+dev.mx.addon.asm.mixins.qq$K,dev.mx.addon.asm.mixins,mx.addon.mixin.BiomeSpecialEffectsMixin.SyntheticFiller,mx.addon.mixin,BiomeSpecialEffectsMixin$SyntheticFiller,True,inner class of dev.mx.addon.asm.mixins.qq
+dev.mx.addon.asm.mixins.qx,dev.mx.addon.asm.mixins,mx.addon.mixin.CommandSuggestionsMixin,mx.addon.mixin,CommandSuggestionsMixin,False,Mixin；目标 net/minecraft/client/gui/components/CommandSuggestions
+dev.mx.addon.asm.mixins.rm,dev.mx.addon.asm.mixins,mx.addon.mixin.DisconnectedScreenMixin,mx.addon.mixin,DisconnectedScreenMixin,False,Mixin；目标 net/minecraft/client/gui/screens/DisconnectedScreen
+dev.mx.addon.asm.mixins.sd,dev.mx.addon.asm.mixins,mx.addon.mixin.PlayerRendererMixin,mx.addon.mixin,PlayerRendererMixin,False,Mixin；目标 net/minecraft/client/renderer/entity/player/PlayerRenderer
+dev.mx.addon.asm.mixins.se,dev.mx.addon.asm.mixins,mx.addon.mixin.LivingEntityMixin,mx.addon.mixin,LivingEntityMixin,False,Mixin；目标 net/minecraft/world/entity/LivingEntity
+dev.mx.addon.asm.mixins.sl,dev.mx.addon.asm.mixins,mx.addon.mixin.GuiGraphicsMixin,mx.addon.mixin,GuiGraphicsMixin,False,Mixin；目标 net/minecraft/client/gui/GuiGraphics
+dev.mx.addon.asm.mixins.tg,dev.mx.addon.asm.mixins,mx.addon.mixin.LevelLightEngineMixin,mx.addon.mixin,LevelLightEngineMixin,False,Mixin；目标 net/minecraft/world/level/lighting/LevelLightEngine
+dev.mx.addon.asm.mixins.tm,dev.mx.addon.asm.mixins,mx.addon.mixin.ParticleMixin,mx.addon.mixin,ParticleMixin,False,Mixin；目标 net/minecraft/client/particle/Particle
+dev.mx.addon.asm.mixins.tq,dev.mx.addon.asm.mixins,mx.addon.mixin.DimensionSpecialEffectsMixin,mx.addon.mixin,DimensionSpecialEffectsMixin,False,Mixin；目标 net/minecraft/client/renderer/DimensionSpecialEffects
+dev.mx.addon.asm.mixins.tr,dev.mx.addon.asm.mixins,mx.addon.mixin.ParticleEngineMixin,mx.addon.mixin,ParticleEngineMixin,False,Mixin；目标 net/minecraft/client/particle/ParticleEngine
+dev.mx.addon.asm.mixins.uk,dev.mx.addon.asm.mixins,mx.addon.mixin.EntityRenderDispatcherMixin,mx.addon.mixin,EntityRenderDispatcherMixin,False,Mixin；目标 net/minecraft/client/renderer/entity/EntityRenderDispatcher
+dev.mx.addon.asm.mixins.uq,dev.mx.addon.asm.mixins,mx.addon.mixin.EndCrystalRendererMixin,mx.addon.mixin,EndCrystalRendererMixin,False,Mixin；目标 net/minecraft/client/renderer/entity/EndCrystalRenderer
+dev.mx.addon.asm.mixins.uu,dev.mx.addon.asm.mixins,mx.addon.mixin.GuiMixin,mx.addon.mixin,GuiMixin,False,Mixin；目标 net/minecraft/client/gui/Gui
+dev.mx.addon.asm.mixins.vg,dev.mx.addon.asm.mixins,mx.addon.mixin.ConnectionMixin,mx.addon.mixin,ConnectionMixin,False,Mixin；目标 net/minecraft/network/Connection
+dev.mx.addon.asm.mixins.vh,dev.mx.addon.asm.mixins,mx.addon.mixin.LevelRendererMixin,mx.addon.mixin,LevelRendererMixin,False,Mixin；目标 net/minecraft/client/renderer/LevelRenderer
+dev.mx.addon.asm.mixins.vh$g,dev.mx.addon.asm.mixins,mx.addon.mixin.LevelRendererMixin.SyntheticFiller,mx.addon.mixin,LevelRendererMixin$SyntheticFiller,True,inner class of dev.mx.addon.asm.mixins.vh
+dev.mx.addon.asm.mixins.vn,dev.mx.addon.asm.mixins,mx.addon.mixin.KeyboardHandlerMixin,mx.addon.mixin,KeyboardHandlerMixin,False,Mixin；目标 net/minecraft/client/KeyboardHandler
+dev.mx.addon.asm.mixins.wt,dev.mx.addon.asm.mixins,mx.addon.mixin.FriendlyByteBufMixin,mx.addon.mixin,FriendlyByteBufMixin,False,Mixin；目标 net/minecraft/network/FriendlyByteBuf
+dev.mx.addon.asm.mixins.wz,dev.mx.addon.asm.mixins,mx.addon.mixin.LevelMixin,mx.addon.mixin,LevelMixin,False,Mixin；目标 net/minecraft/world/level/Level
+dev.mx.addon.asm.mixins.wz$r,dev.mx.addon.asm.mixins,mx.addon.mixin.LevelMixin.SyntheticFiller,mx.addon.mixin,LevelMixin$SyntheticFiller,True,inner class of dev.mx.addon.asm.mixins.wz
+dev.mx.addon.asm.mixins.xb,dev.mx.addon.asm.mixins,mx.addon.mixin.BlockItemMixin,mx.addon.mixin,BlockItemMixin,False,Mixin；目标 net/minecraft/world/item/BlockItem
+dev.mx.addon.asm.mixins.xb$P,dev.mx.addon.asm.mixins,mx.addon.mixin.BlockItemMixin.SyntheticFiller,mx.addon.mixin,BlockItemMixin$SyntheticFiller,True,inner class of dev.mx.addon.asm.mixins.xb
+dev.mx.addon.asm.mixins.xc,dev.mx.addon.asm.mixins,mx.addon.mixin.LocalPlayerMixin,mx.addon.mixin,LocalPlayerMixin,False,Mixin；目标 net/minecraft/client/player/LocalPlayer
+dev.mx.addon.asm.mixins.xz,dev.mx.addon.asm.mixins,mx.addon.mixin.TotemParticleMixin,mx.addon.mixin,TotemParticleMixin,False,Mixin；目标 net/minecraft/client/particle/TotemParticle
+dev.mx.addon.asm.mixins.yq,dev.mx.addon.asm.mixins,mx.addon.mixin.ShulkerBoxBlockMixin,mx.addon.mixin,ShulkerBoxBlockMixin,False,Mixin；目标 net/minecraft/world/level/block/ShulkerBoxBlock
+dev.mx.addon.asm.mixins.yz,dev.mx.addon.asm.mixins,mx.addon.mixin.FlowingFluidMixin,mx.addon.mixin,FlowingFluidMixin,False,Mixin；目标 net/minecraft/world/level/material/FlowingFluid
+dev.mx.addon.asm.mixins.zc,dev.mx.addon.asm.mixins,mx.addon.mixin.SoundEngineMixin,mx.addon.mixin,SoundEngineMixin,False,Mixin；目标 net/minecraft/client/sounds/SoundEngine
+dev.mx.addon.asm.mixins.zk,dev.mx.addon.asm.mixins,mx.addon.mixin.AbstractContainerScreenMixin,mx.addon.mixin,AbstractContainerScreenMixin,False,Mixin；目标 net/minecraft/client/gui/screens/inventory/AbstractContainerScreen
+dev.mx.addon.asm.mixins.zn,dev.mx.addon.asm.mixins,mx.addon.mixin.AbstractHorseMixin,mx.addon.mixin,AbstractHorseMixin,False,Mixin；目标 net/minecraft/world/entity/animal/horse/AbstractHorse
+dev.mx.addon.asm.mixins.zv,dev.mx.addon.asm.mixins,mx.addon.mixin.ScreenEffectRendererMixin,mx.addon.mixin,ScreenEffectRendererMixin,False,Mixin；目标 net/minecraft/client/renderer/ScreenEffectRenderer
+dev.mx.addon.asm.mixins.zw,dev.mx.addon.asm.mixins,mx.addon.mixin.VisGraphMixin,mx.addon.mixin,VisGraphMixin,False,Mixin；目标 net/minecraft/client/renderer/chunk/VisGraph
+dev.mx.addon.asm.mixins.zw$F,dev.mx.addon.asm.mixins,mx.addon.mixin.VisGraphMixin.SyntheticFiller,mx.addon.mixin,VisGraphMixin$SyntheticFiller,True,inner class of dev.mx.addon.asm.mixins.zw
+skidonion.ZZovm.A,skidonion.ZZovm,mx.addon.protection.NativeJsonPrettyWriter,mx.addon.protection,NativeJsonPrettyWriter,False,手工语义命名
+skidonion.ZZovm.B,skidonion.ZZovm,mx.addon.protection.NativeJsonElementWrapper,mx.addon.protection,NativeJsonElementWrapper,False,手工语义命名
+skidonion.ZZovm.C,skidonion.ZZovm,mx.addon.protection.ChaCha20Cipher,mx.addon.protection,ChaCha20Cipher,False,ChaCha20LikeCipher - 16×32-bit state、64-byte block、32-byte key、12-byte nonce；疑似 ChaCha20
+skidonion.ZZovm.D,skidonion.ZZovm,mx.addon.protection.NativeCallbackDispatcher,mx.addon.protection,NativeCallbackDispatcher,False,手工语义命名
+skidonion.ZZovm.D$J,skidonion.ZZovm,mx.addon.protection.NativeCallbackDispatcher.SyntheticFillerB,mx.addon.protection,NativeCallbackDispatcher$SyntheticFillerB,True,inner class of skidonion.ZZovm.D
+skidonion.ZZovm.D$c,skidonion.ZZovm,mx.addon.protection.NativeCallbackDispatcher.SyntheticFillerA,mx.addon.protection,NativeCallbackDispatcher$SyntheticFillerA,True,inner class of skidonion.ZZovm.D
+skidonion.ZZovm.E,skidonion.ZZovm,mx.addon.protection.NativeJsonFactory,mx.addon.protection,NativeJsonFactory,False,手工语义命名
+skidonion.ZZovm.F,skidonion.ZZovm,mx.addon.protection.NativeJsonString,mx.addon.protection,NativeJsonString,False,手工语义命名
+skidonion.ZZovm.G,skidonion.ZZovm,mx.addon.protection.SkidonionLoginPanel,mx.addon.protection,SkidonionLoginPanel,False,SkidonionLoginPanel - Swing 登录/授权面板，native db() 阻塞等待登录结果
+skidonion.ZZovm.H,skidonion.ZZovm,mx.addon.protection.LoginMouseListener1,mx.addon.protection,LoginMouseListener1,False,手工语义命名
+skidonion.ZZovm.I,skidonion.ZZovm,mx.addon.protection.NativeLinkedTreeMap,mx.addon.protection,NativeLinkedTreeMap,False,手工语义命名
+skidonion.ZZovm.I$d,skidonion.ZZovm,mx.addon.protection.NativeLinkedTreeMap.SyntheticFiller,mx.addon.protection,NativeLinkedTreeMap$SyntheticFiller,True,inner class of skidonion.ZZovm.I
+skidonion.ZZovm.J,skidonion.ZZovm,mx.addon.protection.NativeJsonPosition,mx.addon.protection,NativeJsonPosition,False,手工语义命名
+skidonion.ZZovm.K,skidonion.ZZovm,mx.addon.protection.NativeJsonObject,mx.addon.protection,NativeJsonObject,False,NativeJsonObject - Gson 风格 JSON 对象 API 的 native 重打包实现
+skidonion.ZZovm.___,skidonion.ZZovm,mx.addon.protection.NativeLoader,mx.addon.protection,NativeLoader,False,NativeLoader - XOR-1/多态伪装 .diy、临时文件落盘、System.load 与 native 注册入口
+skidonion.ZZovm.a,skidonion.ZZovm,mx.addon.protection.AuthBridge,mx.addon.protection,AuthBridge,False,SkidonionAuthBridge - native int a()，被 ___.___ 调用并进入 G.db()
+skidonion.ZZovm.b,skidonion.ZZovm,mx.addon.protection.NativeJsonNumber,mx.addon.protection,NativeJsonNumber,False,手工语义命名
+skidonion.ZZovm.c,skidonion.ZZovm,mx.addon.protection.NativeJsonElement,mx.addon.protection,NativeJsonElement,False,手工语义命名
+skidonion.ZZovm.c$c,skidonion.ZZovm,mx.addon.protection.NativeJsonElement.SyntheticFiller,mx.addon.protection,NativeJsonElement$SyntheticFiller,True,inner class of skidonion.ZZovm.c
+skidonion.ZZovm.d,skidonion.ZZovm,mx.addon.protection.NativeMarkerD,mx.addon.protection,NativeMarkerD,False,手工语义命名
+skidonion.ZZovm.e,skidonion.ZZovm,mx.addon.protection.NativeJsonNull,mx.addon.protection,NativeJsonNull,False,手工语义命名
+skidonion.ZZovm.f,skidonion.ZZovm,mx.addon.protection.NativeJsonEscapeHelper,mx.addon.protection,NativeJsonEscapeHelper,False,手工语义命名
+skidonion.ZZovm.g,skidonion.ZZovm,mx.addon.protection.NativeJsonSyntaxException,mx.addon.protection,NativeJsonSyntaxException,False,手工语义命名
+skidonion.ZZovm.h,skidonion.ZZovm,mx.addon.protection.NativeJsonScope,mx.addon.protection,NativeJsonScope,False,手工语义命名
+skidonion.ZZovm.i,skidonion.ZZovm,mx.addon.protection.LoginMouseListener3,mx.addon.protection,LoginMouseListener3,False,手工语义命名
+skidonion.ZZovm.j,skidonion.ZZovm,mx.addon.protection.NativeJsonTreeParser,mx.addon.protection,NativeJsonTreeParser,False,手工语义命名
+skidonion.ZZovm.k,skidonion.ZZovm,mx.addon.protection.NativeMarkerK,mx.addon.protection,NativeMarkerK,False,手工语义命名
+skidonion.ZZovm.l,skidonion.ZZovm,mx.addon.protection.NativeJsonFastWriter,mx.addon.protection,NativeJsonFastWriter,False,手工语义命名
+skidonion.ZZovm.m,skidonion.ZZovm,mx.addon.protection.NativeJsonArray,mx.addon.protection,NativeJsonArray,False,NativeJsonArray - Gson 风格 JSON 数组 API 的 native 重打包实现
+skidonion.ZZovm.n,skidonion.ZZovm,mx.addon.protection.NativeJsonReader,mx.addon.protection,NativeJsonReader,False,手工语义命名
+skidonion.ZZovm.o,skidonion.ZZovm,mx.addon.protection.LoginMouseListener2,mx.addon.protection,LoginMouseListener2,False,手工语义命名
+skidonion.ZZovm.p,skidonion.ZZovm,mx.addon.protection.NativeJsonPrimitive,mx.addon.protection,NativeJsonPrimitive,False,手工语义命名
+skidonion.ZZovm.q,skidonion.ZZovm,mx.addon.protection.NativeThreadFactory,mx.addon.protection,NativeThreadFactory,False,手工语义命名
+skidonion.ZZovm.r,skidonion.ZZovm,mx.addon.protection.NativeJsonWriter,mx.addon.protection,NativeJsonWriter,False,手工语义命名
+skidonion.ZZovm.s,skidonion.ZZovm,mx.addon.protection.NativeJsonArrayIterator,mx.addon.protection,NativeJsonArrayIterator,False,手工语义命名
+skidonion.ZZovm.t,skidonion.ZZovm,mx.addon.protection.NativeJsonParser,mx.addon.protection,NativeJsonParser,False,手工语义命名
+skidonion.ZZovm.u,skidonion.ZZovm,mx.addon.protection.NativeJsonLexer,mx.addon.protection,NativeJsonLexer,False,手工语义命名
+skidonion.ZZovm.v,skidonion.ZZovm,mx.addon.protection.NativeJsonEntry,mx.addon.protection,NativeJsonEntry,False,手工语义命名
+skidonion.ZZovm.w,skidonion.ZZovm,mx.addon.protection.NativeStringCodec,mx.addon.protection,NativeStringCodec,False,手工语义命名
+skidonion.ZZovm.x,skidonion.ZZovm,mx.addon.protection.LoginKeyListener,mx.addon.protection,LoginKeyListener,False,手工语义命名
+skidonion.ZZovm.y,skidonion.ZZovm,mx.addon.protection.NativeJsonObjectIterator,mx.addon.protection,NativeJsonObjectIterator,False,手工语义命名
+skidonion.ZZovm.z,skidonion.ZZovm,mx.addon.protection.NativeJsonWriterBase,mx.addon.protection,NativeJsonWriterBase,False,手工语义命名
+tech.skidonion.obfuscator.annotations.NativeObfuscation,tech.skidonion.obfuscator.annotations,mx.addon.protection.annotation.NativeObfuscationAnnotation,mx.addon.protection.annotation,NativeObfuscationAnnotation,False,NativeObfuscation - 原生混淆标记注解

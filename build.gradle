@@ -1,0 +1,117 @@
+plugins {
+    id 'fabric-loom' version '1.9.2'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+repositories {
+    // Local pre-fetched artifacts (mirror of flaky upstream downloads), see
+    // .toolchain/build-notes/tools/fetch_maven_artifact.sh
+    maven {
+        name = 'LocalToolchain'
+        url = uri("${rootDir}/.toolchain/maven-local")
+    }
+    mavenCentral()
+    maven {
+        name = 'Fabric'
+        url = 'https://maven.fabricmc.net/'
+    }
+    maven {
+        name = 'Ladysnake'
+        url = 'https://maven.ladysnake.org/releases'
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings loom.officialMojangMappings()
+
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+
+    // MixinExtras (@Local / LocalIntRef sugar). Fabric Loader 0.16.x bundles
+    // mixinextras-fabric-0.4.1 at runtime, so compileOnly is enough here.
+    compileOnly "io.github.llamalad7:mixinextras-fabric:${project.mixinextras_version}"
+
+    // Satin (shader library mod). Maven artifact is intermediary-mapped; Loom
+    // remaps it to the dev (Mojang) namespace. Include it in the built jar to
+    // mirror the original mod's nested jar list.
+    modImplementation "org.ladysnake:satin:${project.satin_version}"
+
+    // Non-mod libraries originally nested under META-INF/jars/ (extracted to libs/).
+    def bundledLibs = [
+            'libs/okhttp-4.12.0.jar',
+            'libs/okio-jvm-3.6.0.jar',
+            'libs/signalr-7.0.0.jar',
+            'libs/rxjava-3.1.8.jar',
+            'libs/reactive-streams-1.0.4.jar',
+            'libs/javacv-1.5.12.jar',
+            'libs/javacpp-1.5.12.jar',
+            'libs/ffmpeg-7.1.1-1.5.12.jar',
+            'libs/ffmpeg-7.1.1-1.5.12-windows-x86_64.jar',
+    ]
+    bundledLibs.each { lib ->
+        implementation files(lib)
+    }
+
+    // Baritone is referenced only by mx.addon.module.Baritone (baritone.api.*);
+    // compile-only, downloaded from the Baritone GitHub release into libs/.
+    // NOTE: use v1.11.2 (MC 1.21/1.21.1, Java 21 bytecode = class version 65).
+    // The v1.20.0 release (2026-09) is built with JDK 25 (class version 69) and
+    // cannot be read by the JDK 21 compiler.
+    // The published baritone-api jar references *obfuscated* Minecraft names
+    // (e.g. dfy = Block), so it was remapped official -> named with
+    // .toolchain/build-notes/tools/remap_baritone.sh to match Loom's dev jar.
+    compileOnly files('libs/baritone-api-1.11.2-named.jar')
+}
+
+loom {
+    // The original jar ships an intermediary-namespace access widener. Loom 1.9
+    // applies access wideners on the *named* (Mojang-mapped) dev jar and rejects
+    // the intermediary header, so resources/addon.accesswidener was converted
+    // intermediary -> named with .toolchain/build-notes/tools/aw_to_named.py.
+    // Loom will re-remap it to intermediary when building the release jar.
+    accessWidenerPath = file('resources/addon.accesswidener')
+
+    mixin {
+        // Must match the "refmap" value in resources/addon.mixins.json.
+        defaultRefmapName = 'mx-addon-refmap.json'
+    }
+}
+
+sourceSets {
+    main {
+        java.srcDirs = ['src']
+        resources.srcDirs = ['resources']
+        resources.exclude '**/*.class'
+    }
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+    // javac stops after 100 errors by default; deobfuscation WIP needs the
+    // complete list, so raise the diagnostic caps.
+    options.compilerArgs += ['-Xmaxerrs', '10000', '-Xmaxwarns', '1000']
+}
+
+tasks.register('printCompileClasspath') {
+    doLast {
+        println "CP_BEGIN"
+        println sourceSets.main.compileClasspath.asPath
+        println "CP_END"
+    }
+}
